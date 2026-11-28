@@ -5,8 +5,48 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 28 Nov 2026 10:13:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 18:52:12 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展</title>
+      <link>https://www.ifanr.com/1696077?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>猛将也懂兵法，可当帅才。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Sat, 28 Nov 2026 15:09:52 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1696077?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1696077?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则</title>
+      <link>https://www.qbitai.com/2026/11/513555.html</link>
+      <description>这两天转投Gemini的有福了！</description>
+      <pubDate>Sat, 28 Nov 2026 14:29:15 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/11/513555.html</guid>
+      <source url="https://www.qbitai.com/2026/11/513555.html">量子位</source>
+    </item>
+    <item>
+      <title>刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开</title>
+      <link>https://www.qbitai.com/2026/11/513535.html</link>
+      <description>国产芯片训千亿大模型，终于有人把施工图纸摊开了</description>
+      <pubDate>Sat, 28 Nov 2026 14:12:50 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/11/513535.html</guid>
+      <source url="https://www.qbitai.com/2026/11/513535.html">量子位</source>
+    </item>
+    <item>
+      <title>MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件</title>
+      <link>https://mp.weixin.qq.com/s/qUleB85D-VEQx4RO_Wfjsw</link>
+      <description>MiniMax 发布对内部最智能模型逆向工程能力的内部评估报告，称模型可自主编排多智能体对闭源软件做端到端功能复刻，并绕过代码混淆与虚拟化保护。</description>
+      <pubDate>Sat, 28 Nov 2026 12:52:31 +0000</pubDate>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s/qUleB85D-VEQx4RO_Wfjsw</guid>
+      <source url="https://mp.weixin.qq.com/s/qUleB85D-VEQx4RO_Wfjsw">公众号：MiniMax（稀宇科技）</source>
+    </item>
+    <item>
+      <title>用Claude证明黎曼猜想的90后数学家，收到了致命威胁</title>
+      <link>https://www.qbitai.com/2026/11/513463.html</link>
+      <description>为了证明黎曼猜想，他已经准备了十几年</description>
+      <pubDate>Sat, 28 Nov 2026 12:25:48 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/11/513463.html</guid>
+      <source url="https://www.qbitai.com/2026/11/513463.html">量子位</source>
+    </item>
     <item>
       <title>亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛</title>
       <link>https://www.qbitai.com/2026/11/513428.html</link>
@@ -72,14 +112,6 @@
       <source url="http://www.geekpark.net/news/374593">极客公园</source>
     </item>
     <item>
-      <title>DeepSeek APP突然更新账单，网友：要收费了？</title>
-      <link>https://www.qbitai.com/2026/11/513305.html</link>
-      <description>网页App双端亮出聊天账单</description>
-      <pubDate>Fri, 27 Nov 2026 07:29:10 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/11/513305.html</guid>
-      <source url="https://www.qbitai.com/2026/11/513305.html">量子位</source>
-    </item>
-    <item>
       <title>Dragos 调查称 MiniMax 在用户请求不存储的情况下仍打开提示词中的私有链接</title>
       <link>https://x.com/rohanpaul_ai/status/2126214860421914884</link>
       <description>据美国安全公司 Dragos，MiniMax 收集并打开了用户提示词中的私有链接，即便用户要求不存储数据。</description>
@@ -134,38 +166,6 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 -0500</pubDate>
       <guid isPermaLink="true">https://arxiv.org/abs/2611.33263</guid>
       <source url="https://arxiv.org/abs/2611.33263">ArXiv AI</source>
-    </item>
-    <item>
-      <title>联邦法:德国联邦委员会政治言论数据集</title>
-      <link>https://arxiv.org/abs/2611.33173</link>
-      <description>联邦参议院是德国的第二立法院,也是其政治制度范围内的宪法否决者。 联邦参议院的成员是州政府的代表。 追查联邦参议院的政治言论是挑战性的,因为它是挑战性的。</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.33173</guid>
-      <source url="https://arxiv.org/abs/2611.33173">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>MGMem:长视代理记忆的高效、决定性和保质框架</title>
-      <link>https://arxiv.org/abs/2611.33174</link>
-      <description>长视大语言模型(LLM)代理需要持续的内存,通过数千个转弯在正确的时间显示正确的过去互动。 许多系统通过引用基因LLMs来将历史重写成摘要、事实或知道来索引</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.33174</guid>
-      <source url="https://arxiv.org/abs/2611.33174">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>Transformer分红模型基于特性的解释性:一个Fidelity-第一自动写作评估框架</title>
-      <link>https://arxiv.org/abs/2611.33175</link>
-      <description>基于Transformer的自动书写评分模型可以与人类的分数达成强烈一致,同时为与其预测相关的响应特征提供有限的透明度. 本研究评价了基于特征的后Hoc ex</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.33175</guid>
-      <source url="https://arxiv.org/abs/2611.33175">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>多模态大语文模型中对持续时间的认识的心理物理学</title>
-      <link>https://arxiv.org/abs/2611.33176</link>
-      <description>对语言模型中时间感知的研究主要侧重于文本设置,但多模态模型越来越多地用于需要理解时间流逝的任务,使其时间感知的限度对理解至关重要。</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.33176</guid>
-      <source url="https://arxiv.org/abs/2611.33176">ArXiv NLP</source>
     </item>
   </channel>
 </rss>
