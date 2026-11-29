@@ -1,163 +1,97 @@
 {
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T00:00:08.898Z",
-  "windowStart": "2026-11-27T00:00:00.000Z",
-  "windowEnd": "2026-11-28T00:00:00.000Z",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T00:00:37.486Z",
+  "windowStart": "2026-11-28T00:00:00.000Z",
+  "windowEnd": "2026-11-29T00:00:00.000Z",
   "links": {
-    "aihot": "https://aihot.news/daily/2026-11-28"
+    "aihot": "https://aihot.news/daily/2026-11-29"
   },
   "attribution": {
     "name": "AIHOT",
-    "url": "https://aihot.news/daily/2026-11-28"
+    "url": "https://aihot.news/daily/2026-11-29"
   },
   "lead": {
-    "title": "实测支付宝 SkillPay：手把手教你怎么把 Skill 挂上去卖钱",
-    "leadParagraph": "作者完整实测支付宝 SkillPay 平台的 Skill 变现流程，该平台7月上线，支持买断和订阅两种售卖模式。买断制将 Skill 完整内容交付本地，订阅制把 Skill 保留在云端沙盒中、Agent 看不到明文；买断定价 0.01-50 元，订阅按周月季度收费上限 50 元，免费试用最低 5 次。"
+    "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
+    "leadParagraph": "MiniMax 发布对内部最智能模型逆向工程能力的内部评估报告，称模型可自主编排多智能体对闭源软件做端到端功能复刻，并绕过代码混淆与虚拟化保护。"
   },
   "sections": [
     {
-      "label": "行业动态",
+      "label": "论文研究",
       "items": [
         {
-          "id": "l9md8ugx8e2zlm5g1tuqthmaw",
-          "title": "OpenBMB 点评 InternLM 基于 MiniCPM-o 4.5 打造的 Sage-Interaction",
-          "summary": "OpenBMB 转发并点评上海人工智能实验室 InternLM 团队发布的开源全双工语音视频模型 Sage-Interaction，该模型基于 MiniCPM-o 4.5 构建。OpenBMB 称赞其边说边听、在不打断对话的情况下把复杂任务交给后端模型，是迈向更自然 AI 交互的一步，并向 InternLM 团队致意。",
+          "id": "j903zx9d0v80rsxi3aw7yj12s",
+          "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
+          "summary": "MiniMax 发布对内部最智能模型逆向工程能力的内部评估报告，称模型可自主编排多智能体对闭源软件做端到端功能复刻，并绕过代码混淆与虚拟化保护。",
           "source": {
-            "id": "x-account-openbmb",
-            "name": "X：面壁智能 OpenBMB (@OpenBMB)"
+            "id": "mp-account-minimax-hailuo",
+            "name": "公众号：MiniMax（稀宇科技）"
           },
           "links": {
-            "aihot": "https://aihot.news/items/l9md8ugx8e2zlm5g1tuqthmaw",
-            "original": "https://x.com/OpenBMB/status/2126308118741323853"
+            "aihot": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s",
+            "original": "https://mp.weixin.qq.com/s/qUleB85D-VEQx4RO_Wfjsw"
           },
           "attribution": {
             "name": "AIHOT",
-            "url": "https://aihot.news/items/l9md8ugx8e2zlm5g1tuqthmaw"
+            "url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s"
           },
-          "sourceUrl": "https://x.com/OpenBMB/status/2126308118741323853",
-          "sourceName": "X：面壁智能 OpenBMB (@OpenBMB)",
-          "permalink": "https://aihot.news/items/l9md8ugx8e2zlm5g1tuqthmaw"
-        }
-      ]
-    },
-    {
-      "label": "技巧与观点",
-      "items": [
-        {
-          "id": "cdkswjz368inpelrz3f52rekx",
-          "title": "实测支付宝 SkillPay：手把手教你怎么把 Skill 挂上去卖钱",
-          "summary": "作者完整实测支付宝 SkillPay 平台的 Skill 变现流程，该平台7月上线，支持买断和订阅两种售卖模式。买断制将 Skill 完整内容交付本地，订阅制把 Skill 保留在云端沙盒中、Agent 看不到明文；买断定价 0.01-50 元，订阅按周月季度收费上限 50 元，免费试用最低 5 次。",
-          "source": {
-            "id": "mp-account-kazike-digital-life",
-            "name": "公众号：数字生命卡兹克"
-          },
-          "links": {
-            "aihot": "https://aihot.news/items/cdkswjz368inpelrz3f52rekx",
-            "original": "https://mp.weixin.qq.com/s/x7Yt237NPL-sLvkUJlwESw"
-          },
-          "attribution": {
-            "name": "AIHOT",
-            "url": "https://aihot.news/items/cdkswjz368inpelrz3f52rekx"
-          },
-          "sourceUrl": "https://mp.weixin.qq.com/s/x7Yt237NPL-sLvkUJlwESw",
-          "sourceName": "公众号：数字生命卡兹克",
-          "permalink": "https://aihot.news/items/cdkswjz368inpelrz3f52rekx"
-        },
-        {
-          "id": "tiqf353lek6sib8ktn8uvc6nc",
-          "title": "Antigravity 实用技巧：在 GEMINI.md 加一句话让模型边干活边汇报",
-          "summary": "卡兹克分享一个 Antigravity 使用技巧，针对模型长时间闷头干活不输出信息的问题，只需在 GEMINI.md 中加一句话，要求动手前说要做什么、有发现、换方向、卡住或连干四五步时再说一句，即可获得类似 Claude 或 Codex 那种实时汇报进度的交互体验。",
-          "source": {
-            "id": "x-account-khazix0918",
-            "name": "X：卡兹克 (@Khazix0918)"
-          },
-          "links": {
-            "aihot": "https://aihot.news/items/tiqf353lek6sib8ktn8uvc6nc",
-            "original": "https://x.com/Khazix0918/status/2126294658431201385"
-          },
-          "attribution": {
-            "name": "AIHOT",
-            "url": "https://aihot.news/items/tiqf353lek6sib8ktn8uvc6nc"
-          },
-          "sourceUrl": "https://x.com/Khazix0918/status/2126294658431201385",
-          "sourceName": "X：卡兹克 (@Khazix0918)",
-          "permalink": "https://aihot.news/items/tiqf353lek6sib8ktn8uvc6nc"
+          "sourceUrl": "https://mp.weixin.qq.com/s/qUleB85D-VEQx4RO_Wfjsw",
+          "sourceName": "公众号：MiniMax（稀宇科技）",
+          "permalink": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s"
         }
       ]
     }
   ],
-  "flashes": [
-    {
-      "id": "v5fxjqr2vapkk9vn1j9a8ke96",
-      "title": "Dragos 调查称 MiniMax 在用户请求不存储的情况下仍打开提示词中的私有链接",
-      "source": {
-        "id": "x-account-rohanpaulai",
-        "name": "X：Rohan Paul (@rohanpaul_ai)"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/v5fxjqr2vapkk9vn1j9a8ke96",
-        "original": "https://x.com/rohanpaul_ai/status/2126214860421914884"
-      },
-      "publishedAt": "2026-11-27T07:21:40.000Z",
-      "attribution": {
-        "name": "AIHOT",
-        "url": "https://aihot.news/items/v5fxjqr2vapkk9vn1j9a8ke96"
-      },
-      "sourceUrl": "https://x.com/rohanpaul_ai/status/2126214860421914884",
-      "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
-      "permalink": "https://aihot.news/items/v5fxjqr2vapkk9vn1j9a8ke96"
-    }
-  ],
+  "flashes": [],
   "highlights": [
     {
-      "id": "tiqf353lek6sib8ktn8uvc6nc",
-      "title": "Antigravity 实用技巧：在 GEMINI.md 加一句话让模型边干活边汇报",
-      "summary": "卡兹克分享一个 Antigravity 使用技巧，针对模型长时间闷头干活不输出信息的问题，只需在 GEMINI.md 中加一句话，要求动手前说要做什么、有发现、换方向、卡住或连干四五步时再说一句，即可获得类似 Claude 或 Codex 那种实时汇报进度的交互体验。",
+      "id": "d70vofumu4sm1cqxgcf5i2sam",
+      "title": "Hugging Face 上 5 个含隐藏恶意软件的 GGUF 模型累计下载 2428 次",
+      "summary": "安全研究方 Malspark 对 Hugging Face 全部 3273389 个公开模型仓库扫描后，发现 5 个含恶意 GGUF 模型，截至 11 月 27 日累计 2428 次下载，均仍在线。",
       "source": {
-        "id": "x-account-khazix0918",
-        "name": "X：卡兹克 (@Khazix0918)"
+        "id": "json-hn-ai",
+        "name": "Hacker News：AI 热帖"
       },
       "links": {
-        "aihot": "https://aihot.news/items/tiqf353lek6sib8ktn8uvc6nc",
-        "original": "https://x.com/Khazix0918/status/2126294658431201385"
+        "aihot": "https://aihot.news/items/d70vofumu4sm1cqxgcf5i2sam",
+        "original": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
       },
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/tiqf353lek6sib8ktn8uvc6nc"
+        "url": "https://aihot.news/items/d70vofumu4sm1cqxgcf5i2sam"
       }
     },
     {
-      "id": "l9md8ugx8e2zlm5g1tuqthmaw",
-      "title": "OpenBMB 点评 InternLM 基于 MiniCPM-o 4.5 打造的 Sage-Interaction",
-      "summary": "OpenBMB 转发并点评上海人工智能实验室 InternLM 团队发布的开源全双工语音视频模型 Sage-Interaction，该模型基于 MiniCPM-o 4.5 构建。OpenBMB 称赞其边说边听、在不打断对话的情况下把复杂任务交给后端模型，是迈向更自然 AI 交互的一步，并向 InternLM 团队致意。",
+      "id": "lc99iu0jelcthatl8uzkh5uz6",
+      "title": "OpenAI 反诉 Apple 非法施压供应商并窃取商业秘密",
+      "summary": "在 Apple 今年夏天起诉 OpenAI 窃取商业秘密后，OpenAI 提出反诉，指控 Apple 在其筹备进入硬件市场时非法施压供应商拒绝与 OpenAI 合作，并用宽泛的雇佣限制阻碍其招聘工程师，还指控 Apple 窃取商业秘密。",
       "source": {
-        "id": "x-account-openbmb",
-        "name": "X：面壁智能 OpenBMB (@OpenBMB)"
+        "id": "rss-techcrunch-ai",
+        "name": "TechCrunch：AI（RSS）"
       },
       "links": {
-        "aihot": "https://aihot.news/items/l9md8ugx8e2zlm5g1tuqthmaw",
-        "original": "https://x.com/OpenBMB/status/2126308118741323853"
+        "aihot": "https://aihot.news/items/lc99iu0jelcthatl8uzkh5uz6",
+        "original": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
       },
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/l9md8ugx8e2zlm5g1tuqthmaw"
+        "url": "https://aihot.news/items/lc99iu0jelcthatl8uzkh5uz6"
       }
     },
     {
-      "id": "r9zsnuac5zbkuoz3zym9sp4kt",
-      "title": "Microsoft 向 60000 名员工提供自愿离职计划引发争议",
-      "summary": "Microsoft 于 10 月 26 日向 60000 名员工（约占公司 27%）提供自愿离职计划，Nadella 表示团队需重新配置以适应 AI 转型。Microsoft 声称并非裁员，预计少于 5% 会接受；本财年公司营收 3318 亿美元、营业利润 1552 亿美元均增长 18%，Nadella 薪资 9060 万美元，为中位数员工的 421 倍。",
+      "id": "ge5p6jmmvso5dv2ts0i98hrxg",
+      "title": "美国多个学区屏蔽谷歌 AI 功能，并考虑弃用谷歌产品",
+      "summary": "据美联社报道，美国多个学区正在屏蔽谷歌 AI 功能，洛杉矶学区已在配发设备上静默禁用搜索中的 AI 概览，纽约、芝加哥等学区也在评估替代方案。此前谷歌曾表示不会将搜索与教育版 AI 工具拆分，并宣布未来几个月内对 K-12 学校默认关闭 Gemini 和搜索 AI 工具；数百名谷歌员工也请愿要求允许学校关闭 AI 而不影响完整搜索功能。",
       "source": {
-        "id": "x-account-thexpin",
-        "name": "X：X.PIN (@thexpin)"
+        "id": "rss-ithome",
+        "name": "IT之家·人工智能"
       },
       "links": {
-        "aihot": "https://aihot.news/items/r9zsnuac5zbkuoz3zym9sp4kt",
-        "original": "https://x.com/thexpin/status/2126254636999086464"
+        "aihot": "https://aihot.news/items/ge5p6jmmvso5dv2ts0i98hrxg",
+        "original": "https://www.ithome.com/1/033/977.htm"
       },
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/r9zsnuac5zbkuoz3zym9sp4kt"
+        "url": "https://aihot.news/items/ge5p6jmmvso5dv2ts0i98hrxg"
       }
     }
   ]
