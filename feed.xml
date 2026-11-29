@@ -5,7 +5,7 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:39:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 17:42:15 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>审稿人匿名的时代结束了！Claude一句话就能找出谁是谁</title>
@@ -38,14 +38,6 @@
       <pubDate>Sat, 28 Nov 2026 14:29:15 +0000</pubDate>
       <guid isPermaLink="true">https://www.qbitai.com/2026/11/513555.html</guid>
       <source url="https://www.qbitai.com/2026/11/513555.html">量子位</source>
-    </item>
-    <item>
-      <title>刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开</title>
-      <link>https://www.qbitai.com/2026/11/513535.html</link>
-      <description>国产芯片训千亿大模型，终于有人把施工图纸摊开了</description>
-      <pubDate>Sat, 28 Nov 2026 14:12:50 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/11/513535.html</guid>
-      <source url="https://www.qbitai.com/2026/11/513535.html">量子位</source>
     </item>
     <item>
       <title>MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件</title>
@@ -166,6 +158,14 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 -0500</pubDate>
       <guid isPermaLink="true">https://arxiv.org/abs/2611.33263</guid>
       <source url="https://arxiv.org/abs/2611.33263">ArXiv AI</source>
+    </item>
+    <item>
+      <title>联邦法:德国联邦委员会政治言论数据集</title>
+      <link>https://arxiv.org/abs/2611.33173</link>
+      <description>联邦参议院是德国的第二立法院,也是其政治制度范围内的宪法否决者。 联邦参议院的成员是州政府的代表。 追查联邦参议院的政治言论是挑战性的,因为它是挑战性的。</description>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.33173</guid>
+      <source url="https://arxiv.org/abs/2611.33173">ArXiv NLP</source>
     </item>
   </channel>
 </rss>
