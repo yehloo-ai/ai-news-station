@@ -1637,5 +1637,32 @@
     "summary": "蚂蚁 inclusionAI 在 Hugging Face 发布并开源 Ming-Image-0.2-Design，改进复杂构图、光照和文字渲染，可用于电商主图、UI 设计稿和空间效果图。",
     "sourceUrl": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
     "sourceName": "蚂蚁 inclusionAI：HuggingFace 新模型"
+  },
+  {
+    "observedDate": "2026-12-01",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "字节 Seed 发布 Seed Audio 1.5，支持视频参考、音频分轨与 6 分钟长生成",
+    "summary": "字节 Seed 正式发布音频生成模型 Seed Audio 1.5，面向影视、广告、有声书等专业生产场景，已上线即梦、剪映，API 将于本周上线火山引擎。新模型新增视频模态参考并支持 30 多个语种的视频翻配，可独立输出人声、音效、环境声等分轨，单次生成时长从约 2 分钟提升至 6 分钟，时间戳控制扩展到全部音频要素；官方评测显示纯人声分轨可用率超过 96%，各时间戳控制任务可用率均超过 85%。",
+    "sourceUrl": "https://seed.bytedance.com/zh/blog/%E4%BB%8E%E9%9F%B3%E9%A2%91%E5%88%9B%E4%BD%9C%E8%B5%B0%E5%90%91%E4%B8%93%E4%B8%9A%E7%94%9F%E4%BA%A7-seed-audio-1-5-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83",
+    "sourceName": "字节 Seed 研究动态"
+  },
+  {
+    "observedDate": "2026-12-01",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）",
+    "summary": "Mistral 发布开源权重多模态嵌入模型 Mistral Multimodal Embed（Clipstral），参数量 1.24B，将图像、视频和多语言文本统一嵌入共享向量空间，在 4B 参数以内的开放模型中取得最强的图像与视频检索表现。",
+    "sourceUrl": "https://mistral.ai/news/mistral-multimodal-embed/",
+    "sourceName": "Mistral AI：News（网页）"
+  },
+  {
+    "observedDate": "2026-12-01",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸",
+    "summary": "Ai2 发布 Olmicro，一套五个全开源基座语言模型，参数量从 275M 到 2.7B，采用 80% Gated DeltaNet 循环层加 20% 全注意力层的混合架构，支持 64K 上下文，65,536 token 时上下文内存约 1.55 GiB，远低于同等全注意力模型。",
+    "sourceUrl": "https://allenai.org/blog/olmicro",
+    "sourceName": "Ai2 / Allen Institute for AI（RSS）"
   }
 ]
