@@ -5,167 +5,167 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:44:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:50:39 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>后 AI 时代，创造力即生产力</title>
-      <link>https://www.ifanr.com/1697035?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>当制造不再是少数人掌握的手艺，制造就能成为每个人的生产力#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Tue, 01 Dec 2026 09:08:54 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1697035?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1697035?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+      <title>BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码</title>
+      <link>http://bair.berkeley.edu/blog//2026/12/02/fcs2/</link>
+      <description>BAIR 团队发布 FrontierCS 2 基准，从 48 篇已发表论文的仓库中删除核心贡献，要求前沿智能体在五小时内补写并全面超越作者原代码。</description>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
+      <guid isPermaLink="true">http://bair.berkeley.edu/blog//2026/12/02/fcs2/</guid>
+      <source url="http://bair.berkeley.edu/blog//2026/12/02/fcs2/">BAIR：Berkeley AI Research Blog</source>
     </item>
     <item>
-      <title>Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速</title>
-      <link>http://www.geekpark.net/news/374731</link>
-      <description>作者｜宇航猿 编辑｜靖宇 不久前，就在 ChatGPT 迎来四周岁生日的前夕，剑桥词典公布了 2026 年的年度词汇。最终当选的词令人有些意外，没有落在某个前沿技术术语上，直接给了一个最基础的单词： 「human」（人类）。 剑桥词典选出的年度词汇&amp;mdash;&amp;mdash;人类｜图片来源：Cambridge Dictionary 词典编辑部给出的理由很扎实。随着人工智能深度渗透日常，人们在过去一年里开始高频使用「human-made」「human-generated」这类复合词。同时进入年度词汇短名单的，还有代表智能体的「agent」，和代表非数字模拟世界的「analogue」。 当机器的产</description>
-      <pubDate>Tue, 01 Dec 2026 13:58:59 +0800</pubDate>
-      <guid isPermaLink="true">http://www.geekpark.net/news/374731</guid>
-      <source url="http://www.geekpark.net/news/374731">极客公园</source>
+      <title>Addy Osmani：你的雄心才是 AI Agent 的真正瓶颈</title>
+      <link>https://x.com/addyosmani/status/2128026328871952420</link>
+      <description>Addy Osmani 发表长文，认为当下模型能力足以支撑比大多数人设定高 10 到 100 倍的目标，限制往往来自人和模型自身的保守预估。</description>
+      <pubDate>Wed, 02 Dec 2026 07:19:48 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2128026328871952420</guid>
+      <source url="https://x.com/addyosmani/status/2128026328871952420">X：Addy Osmani (@addyosmani)</source>
     </item>
     <item>
-      <title>走向社会世界模式:新兴故事和可播放的电影世界</title>
-      <link>https://arxiv.org/abs/2611.35062</link>
-      <description>我们设想的社会世界模式将维持持续、不断发展的虚拟社会,让自主角色积累经验,发展关系,并创造人们可以观看、进入和影响的故事。</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.35062</guid>
-      <source url="https://arxiv.org/abs/2611.35062">ArXiv AI</source>
+      <title>刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了</title>
+      <link>https://www.qbitai.com/2026/12/514404.html</link>
+      <description>万亿参数，2200 Token/s</description>
+      <pubDate>Wed, 02 Dec 2026 06:22:10 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/514404.html</guid>
+      <source url="https://www.qbitai.com/2026/12/514404.html">量子位</source>
     </item>
     <item>
-      <title>15年后的睡美人:振兴和扩展GPU规划师</title>
-      <link>https://arxiv.org/abs/2611.35069</link>
-      <description>CuDPlan 是成本-最佳古典规划的早期GPU规划者,它结合了一个紧凑的后缀,将被禁动作与图形卡上的批量状态扩展和CPU上的基于散列的重复检测结合起来。经过了很长一段时间</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.35069</guid>
-      <source url="https://arxiv.org/abs/2611.35069">ArXiv AI</source>
+      <title>OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型</title>
+      <link>https://www.qbitai.com/2026/12/514400.html</link>
+      <description>OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地</description>
+      <pubDate>Wed, 02 Dec 2026 06:04:44 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/514400.html</guid>
+      <source url="https://www.qbitai.com/2026/12/514400.html">量子位</source>
     </item>
     <item>
-      <title>三叉戟:用于保障动态代理人工智能系统的三LLM架构</title>
-      <link>https://arxiv.org/abs/2611.35150</link>
-      <description>人工智能代理是无处不在的,并且是许多系统的核心部分,从软件开发到自主载体。它们对于依赖数据的任务最有用,因为外部不信任的数据可以合法地决定其下一步行动。然而,indi</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.35150</guid>
-      <source url="https://arxiv.org/abs/2611.35150">ArXiv AI</source>
+      <title>问,学,自己试试,在AWS Re:Invention上的 OpenAI</title>
+      <link>https://www.youtube.com/shorts/45YGVZc8Rp4</link>
+      <description>请提问。 请在 AWS Re: Invention 上与 OpenAI 顾问进行接触。 https://openai.com/events/aws-reinvent/</description>
+      <pubDate>Wed, 02 Dec 2026 02:22:32 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/45YGVZc8Rp4</guid>
+      <source url="https://www.youtube.com/shorts/45YGVZc8Rp4">OpenAI</source>
     </item>
     <item>
-      <title>Qwen3-4B 上已预先注册的 TreeOPSD 复制</title>
-      <link>https://arxiv.org/abs/2611.35156</link>
-      <description>我们在Quen3-4B-Thinking-2507上预先登记并运行了 TreeOPSD(arXiv:2610.23181)的复制版,在HotpotQA上培训了一个搜索代理,并测量了向浏览器Comp-Plus(BC+,830问题)的转移。</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.35156</guid>
-      <source url="https://arxiv.org/abs/2611.35156">ArXiv AI</source>
+      <title>英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道</title>
+      <link>http://www.geekpark.net/news/374758</link>
+      <description>英伟达联手 SpaceX 开发太空计算平台，计划 2027 年发射 英伟达宣布与 SpaceX 达成合作，双方将基于 Vera Rubin NVL72 系统开发名为 Kyber Galaxy 的太空计算基础设施，计划于 2027 年通过 SpaceX 火箭发射，为航天产业构建新一代轨道计算平台。 Kyber Galaxy 搭载英伟达 Rubin GPU 和 36 颗 Vera CPU，通过 NVLink 技术互联，组成统一的加速计算系统。 搭载该系统的轨道数据中心将集成至 SpaceX 卫星，部署于近地轨道，完全依靠太阳能供电。为适应太空环境，该系统采用紧凑型无缆线设计，具备抗辐射及单粒子翻转</description>
+      <pubDate>Wed, 02 Dec 2026 08:26:51 +0800</pubDate>
+      <guid isPermaLink="true">http://www.geekpark.net/news/374758</guid>
+      <source url="http://www.geekpark.net/news/374758">极客公园</source>
     </item>
     <item>
-      <title>横跨大语言模型的字母顺序逻辑推理</title>
-      <link>https://arxiv.org/abs/2611.35158</link>
-      <description>大语言模型在模拟推理方面的最新进展提出了这样的问题,即这些能力是扩展到模范家庭还是仍然针对特定模型。</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.35158</guid>
-      <source url="https://arxiv.org/abs/2611.35158">ArXiv AI</source>
+      <title>Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文</title>
+      <link>https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/</link>
+      <description>Latent Space 的 AINews 期刊汇总 12 月 1 日动态。</description>
+      <pubDate>Wed, 02 Dec 2026 00:02:51 +0000</pubDate>
+      <guid isPermaLink="true">https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/</guid>
+      <source url="https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/">Latent Space（RSS）</source>
     </item>
     <item>
-      <title>告别读屏「外挂」与按次烧算力，把 AI 塞进操作系统之后发生了什么？</title>
-      <link>https://www.ifanr.com/1696832?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>好的系统基建，本来就该让开发者忘记基建的存在#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Tue, 01 Dec 2026 04:05:05 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1696832?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1696832?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+      <title>OpenRouter 实测 RAG 与 CAG 在三种文档规模下的准确率和成本</title>
+      <link>https://openrouter.ai/blog/insights/rag-vs-cag/</link>
+      <description>OpenRouter 在 9K、66K、330K tokens 三档目录上用 40 个问题实测 RAG 与 CAG。</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://openrouter.ai/blog/insights/rag-vs-cag/</guid>
+      <source url="https://openrouter.ai/blog/insights/rag-vs-cag/">OpenRouter：Announcements（RSS）</source>
     </item>
     <item>
-      <title>密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证</title>
-      <link>https://www.qbitai.com/2026/12/514115.html</link>
-      <description>直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题</description>
-      <pubDate>Tue, 01 Dec 2026 04:01:15 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/514115.html</guid>
-      <source url="https://www.qbitai.com/2026/12/514115.html">量子位</source>
+      <title>OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%</title>
+      <link>https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/</link>
+      <description>OpenRouter 测算其目录中 354 个付费文本模型的价格，截至 2026 年 11 月 16 日，中位价格为每百万输入 token $0.41、输出 $1.93；按真实流量加权后降至 $0.09/$0.50。</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/</guid>
+      <source url="https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/">OpenRouter：Announcements（RSS）</source>
     </item>
     <item>
-      <title>让物理AI走进车间，亿脑万象工业大模型在联合国全球首发</title>
-      <link>https://www.qbitai.com/2026/12/514071.html</link>
-      <description>当大模型开始理解材料、结构与工艺，制造业下一幕正在开场</description>
-      <pubDate>Tue, 01 Dec 2026 03:45:57 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/514071.html</guid>
-      <source url="https://www.qbitai.com/2026/12/514071.html">量子位</source>
+      <title>Google将允许您选择退出人工智能培训,而不失去您的搜索历史</title>
+      <link>https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</link>
+      <description>Google正在推出一个新的设定,允许您在不关闭搜索历史的情况下, 屏蔽其人工智能模型的活动培训, 正如TechCrunch早些时候所报道的那样。 这是今年早些时候策略变化的逆转, 它要求您关闭“搜索服务历史 ” 。</description>
+      <pubDate>Tue, 01 Dec 2026 17:15:33 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</guid>
+      <source url="https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history">The Verge AI</source>
     </item>
     <item>
-      <title>突发！Claude连发4篇密码学论文，揭秘「互联网差点熔化」的48小时</title>
-      <link>https://www.ifanr.com/1696846?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>密码学不存在了？#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Tue, 01 Dec 2026 03:22:39 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1696846?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1696846?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+      <title>Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型</title>
+      <link>https://x.com/ArtificialAnlys/status/2127880592868229498</link>
+      <description>Artificial Analysis 评测 Amazon Ergo，其在 Intelligence Index v5.0.2 得 38 分，领先美国开放权重模型 Inkling 2 Small（31）和 Muse Spark Open（25），与专有模型 GPT-6.1 Terra（medium）持平。</description>
+      <pubDate>Tue, 01 Dec 2026 21:40:42 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2127880592868229498</guid>
+      <source url="https://x.com/ArtificialAnlys/status/2127880592868229498">X：Artificial Analysis (@ArtificialAnlys)</source>
     </item>
     <item>
-      <title>字节上线全模态音频模型 Seed Audio 1.5，作者实测视频翻译、配音与音频分离三大玩法</title>
-      <link>https://mp.weixin.qq.com/s/1g3lF_Dl5Teei1kMnlqDxQ</link>
-      <description>字节上线全模态音频模型 Seed Audio 1.5，作者实测后称其为音频领域的 Seedance。该模型支持视频、音频、图片、文字多模态输入，可一次生成最长 6 分钟的对白、音效、配乐一体的完整音频，并支持原生分轨。</description>
-      <pubDate>Tue, 01 Dec 2026 03:11:07 +0000</pubDate>
-      <guid isPermaLink="true">https://mp.weixin.qq.com/s/1g3lF_Dl5Teei1kMnlqDxQ</guid>
-      <source url="https://mp.weixin.qq.com/s/1g3lF_Dl5Teei1kMnlqDxQ">公众号：数字生命卡兹克</source>
+      <title>代码云更新</title>
+      <link>https://www.youtube.com/watch?v=LmvFi7__9fc</link>
+      <description>Codex 现在可以在 Codex Cloud 中使用浏览器和桌面来构建和测试特性或复制bug。通过私人预览链接或连接到 SSH 上来尝试应用。在默认环境中启动而不重播,或者创建一个带有 GitHub 或 GitLab repo 的环境 。</description>
+      <pubDate>Tue, 01 Dec 2026 21:29:07 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=LmvFi7__9fc</guid>
+      <source url="https://www.youtube.com/watch?v=LmvFi7__9fc">OpenAI</source>
     </item>
     <item>
-      <title>阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构</title>
-      <link>https://x.com/StepFun_ai/status/2127593712020799889</link>
-      <description>阶跃星辰（StepFun）正式发布旗舰模型 Step 5，主打智能体与日常生产力场景，早期版本曾以 HungerG 名称内测。</description>
-      <pubDate>Tue, 01 Dec 2026 02:40:44 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/StepFun_ai/status/2127593712020799889</guid>
-      <source url="https://x.com/StepFun_ai/status/2127593712020799889">X：阶跃星辰 StepFun (@StepFun_ai)</source>
+      <title>破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据</title>
+      <link>https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/</link>
+      <description>破产的 Character.AI 正拍卖约 2100 万美国账户数据，包括对话、IP 地址、位置元数据和内部风险评分，目前唯一已披露买家为出价 1000 万美元的匿名 Smirks and Pangs Acquisition LLC。</description>
+      <pubDate>Tue, 01 Dec 2026 21:21:29 +0000</pubDate>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/</guid>
+      <source url="https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/">TechCrunch：AI（RSS）</source>
     </item>
     <item>
-      <title>Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体</title>
-      <link>https://x.com/rohanpaul_ai/status/2127574901578207365</link>
-      <description>Google Research 宣布 3D Hadwiger 覆盖猜想被解决：8 个更小副本总能覆盖任意 3D 凸体，此前的最优上界为 14，该问题自 1957 年开放至今。</description>
-      <pubDate>Tue, 01 Dec 2026 01:25:59 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2127574901578207365</guid>
-      <source url="https://x.com/rohanpaul_ai/status/2127574901578207365">X：Rohan Paul (@rohanpaul_ai)</source>
+      <title>Anthropic似乎准备结束隐私,</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped</link>
+      <description>数日以来,人工智能世界的谣言弥漫着 — — 不是关于中国间谍或大规模IPO的谣言,而是我们所知的互联网加密的结束。 高调评论家担心一个内部的Anthropic人工智能模型已经破解了2048位的RSA,这是一个对互联网平台至关重要的加密标准。</description>
+      <pubDate>Tue, 01 Dec 2026 16:07:43 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped">The Verge AI</source>
     </item>
     <item>
-      <title>早报｜曝iPhone Duo小幅减产/Claude宣布推迟新模型训练/AI素养将纳入中小学综合素质评价</title>
-      <link>https://www.ifanr.com/1696015?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>· Google 承认误封开发者账号，将扩大短信自助解封范围 · Cursor 桌面版更名为 Grok Build · 奕境汽车与宇树签约，机器人将进店做导购#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Tue, 01 Dec 2026 00:02:34 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1696015?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1696015?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+      <title>Google计划「彻底转变」,</title>
+      <link>https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report</link>
+      <description>Google计划把Search变成一个了解你兴趣并能代表你采取行动的"个人知识智能体",根据Business Insider的一份报告. Google在一份概述2027年及以后计划的内部路线图中,据说Google Search头目Liz Reid表示她想"从根本上说".</description>
+      <pubDate>Tue, 01 Dec 2026 15:45:10 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report</guid>
+      <source url="https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report">The Verge AI</source>
     </item>
     <item>
-      <title>Anthropic说它的人工智能没有违反目前的加密标准。</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world</link>
-      <description>周日清晨(或周六晚间),Anthropic软件工程师Steve Weis在X上发布了加密信息:"计算机事件审查组",之后链接到一个裸骨网站,该网站列出了来自斯坦福,麻省理工学院,IBM Research等机构的"一组密码员".</description>
-      <pubDate>Mon, 30 Nov 2026 18:06:28 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world">The Verge AI</source>
+      <title>The Information：OpenAI 预计今年现金消耗达 450 亿美元，比 2 月预测高出 80%</title>
+      <link>https://x.com/rohanpaul_ai/status/2127863965296595330</link>
+      <description>据 The Information 报道，OpenAI 现预计今年现金消耗 450 亿美元，比 2 月预测的 250 亿美元高出 80%。主要驱动是到 2030 年约 7500 亿美元的计算支出计划，以及 Jalapeno 定制芯片和一款消费设备；营收也在增长，2026 年预测 350 亿美元，2027 年约 1050 亿美元。</description>
+      <pubDate>Tue, 01 Dec 2026 20:34:37 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2127863965296595330</guid>
+      <source url="https://x.com/rohanpaul_ai/status/2127863965296595330">X：Rohan Paul (@rohanpaul_ai)</source>
     </item>
     <item>
-      <title>继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限</title>
-      <link>https://www.ithome.com/1/034/759.htm</link>
-      <description>在 Dario Amodei 提出前沿 AI 发展节奏立法方案数小时后，OpenAI 的 Sam Altman 与 Greg Brockman 发布基调相近的博客，提议针对超级智能设置动态智能上限，并要求企业按能力阈值证明安全保障。</description>
-      <pubDate>Mon, 30 Nov 2026 22:45:15 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ithome.com/1/034/759.htm</guid>
-      <source url="https://www.ithome.com/1/034/759.htm">IT之家·人工智能</source>
+      <title>在Quadrilion的 " 盒子中的研究实验室 " 内</title>
+      <link>https://www.youtube.com/watch?v=rpBDJkxxut8</link>
+      <description>Quadrilion的研究智能体已经运行实验了一个多月,并找到新的洞察力直到最后一天。 E CEO Chi展示了Qualia如何使用OpenAI模型来建议实验,以及其智能体如何分享他们所学的东西来决定下一步要尝试什么。</description>
+      <pubDate>Tue, 01 Dec 2026 20:14:44 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=rpBDJkxxut8</guid>
+      <source url="https://www.youtube.com/watch?v=rpBDJkxxut8">OpenAI</source>
     </item>
     <item>
-      <title>刚刚，Claude 宣布推迟新模型训练，ChatGPT 也开始劝大家别卷了</title>
-      <link>https://www.ifanr.com/1696778?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>「我们宁愿永远不构建超级智能，也不愿以牺牲人类对自身未来的控制权为代价构建它。」#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Mon, 30 Nov 2026 22:16:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1696778?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1696778?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+      <title>来自AWS的你好,Re:Invent QQ</title>
+      <link>https://www.youtube.com/shorts/rO0NibB0lS4</link>
+      <description>(原始内容存档于2017-09-22). Explain. News. https://openai.com/events/aws-reinvent.</description>
+      <pubDate>Tue, 01 Dec 2026 19:33:32 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/rO0NibB0lS4</guid>
+      <source url="https://www.youtube.com/shorts/rO0NibB0lS4">OpenAI</source>
     </item>
     <item>
-      <title>学院董事会说SAT测试摄取器数据 是在人工智能的帮助下被突破的</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach</link>
-      <description>学院董事会表示,如NPR早些时候所报道的,它遭受了数据漏洞,暴露了学生和专业人士与其SAT和高级定位测试有关的姓名和电子邮件地址。 在一篇文章中,学院董事会称袭击者可能使用了"精密的人工智能工具"(Antified intelligence definitional surviews).</description>
-      <pubDate>Mon, 30 Nov 2026 15:32:52 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach">The Verge AI</source>
+      <title>Muse Charm本周推出,</title>
+      <link>https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date</link>
+      <description>Meta透露,它的Muse Charm人工智能装置花费了299美元,现在你可以通过询问你的Muse人工智能代理人来订购它。据Bloomberg说,它将于星期四在Meta的商店里推出。Muse Charm是一个小装置,它有一个屏幕,类似于一个以人工智能为重点的Tamagotchi。</description>
+      <pubDate>Tue, 01 Dec 2026 12:34:13 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date</guid>
+      <source url="https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date">The Verge AI</source>
     </item>
     <item>
-      <title>OpenAI 反击苹果公司涉嫌窃取商业秘密</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit</link>
-      <description>苹果公司起诉OpenAI据称几个月前盗窃了商业秘密,现在OpenAI公司已经作出回应,声称苹果公司通过前OpenAI员工盗取了机密信息. 在星期五于加利福尼亚州提起的反诉中,ChatGPT制作人也指责苹果公司妨碍竞争,</description>
-      <pubDate>Mon, 30 Nov 2026 14:14:07 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit">The Verge AI</source>
+      <title>CellGemma:模拟细胞如何应对毒品</title>
+      <link>https://www.youtube.com/watch?v=OMJP67YRNXc</link>
+      <description>从受孕到批准服用新药物需要10至15年,耗资超过10亿美元. CellGemma是一个开放式人工智能模型,模拟细胞如何在硅酸盐中应对药物和其他生物扰动,将几个月的身体试验和误差转化为一个单一的GPU上的小时.</description>
+      <pubDate>Tue, 01 Dec 2026 17:05:42 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=OMJP67YRNXc</guid>
+      <source url="https://www.youtube.com/watch?v=OMJP67YRNXc">DeepMind</source>
     </item>
   </channel>
 </rss>
