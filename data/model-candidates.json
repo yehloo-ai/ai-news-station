@@ -1664,5 +1664,77 @@
     "summary": "Ai2 发布 Olmicro，一套五个全开源基座语言模型，参数量从 275M 到 2.7B，采用 80% Gated DeltaNet 循环层加 20% 全注意力层的混合架构，支持 64K 上下文，65,536 token 时上下文内存约 1.55 GiB，远低于同等全注意力模型。",
     "sourceUrl": "https://allenai.org/blog/olmicro",
     "sourceName": "Ai2 / Allen Institute for AI（RSS）"
+  },
+  {
+    "observedDate": "2026-12-02",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Google DeepMind 开源 CellGemma 细胞响应预测模型",
+    "summary": "Google DeepMind 发布开源基础模型 CellGemma，用于预测人类细胞对候选治疗的响应，采用 Apache 2.0 许可。模型基于 Gemma 4 E4B 架构，训练超过 5.64 亿个细胞状态，可在单张工作站 GPU 上本地运行，覆盖小分子药物、细胞因子、CRISPR 基因扰动和真实治疗四类干预。",
+    "sourceUrl": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "sourceName": "Google DeepMind：Blog（RSS）"
+  },
+  {
+    "observedDate": "2026-12-02",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+    "summary": "阶跃星辰（StepFun）正式发布旗舰模型 Step 5，主打智能体与日常生产力场景，早期版本曾以 HungerG 名称内测。",
+    "sourceUrl": "https://x.com/StepFun_ai/status/2127593712020799889",
+    "sourceName": "X：阶跃星辰 StepFun (@StepFun_ai)"
+  },
+  {
+    "observedDate": "2026-12-02",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Ai2 发布开源深度研究智能体 DR Tulu 2 及模拟训练框架 DR-Anything",
+    "summary": "Ai2 发布 DR Tulu 2 开源深度研究智能体及自动构建模拟搜索环境的 DR-Anything 框架。",
+    "sourceUrl": "https://allenai.org/blog/dr-tulu2",
+    "sourceName": "Ai2 / Allen Institute for AI（RSS）"
+  },
+  {
+    "observedDate": "2026-12-02",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
+    "summary": "Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（1.1T 总参数 / 55B 激活，面向 agentic coding 与专业工作，1M 上下文），SGLang 与 Miles 当天即支持推理和 RL 后训练。",
+    "sourceUrl": "https://www.lmsys.org/blog/2026-12-01-amazon-ergo",
+    "sourceName": "LMSYS Blog"
+  },
+  {
+    "observedDate": "2026-12-02",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "DeepSeek 开源 DeepInfer 在华为昇腾上的生产级推理代码",
+    "summary": "深度求索开源 DeepInfer 在华为昇腾平台上的生产级推理代码，系统性优化核心算子、通信与内存管理、推理流程与任务调度，并已承接 DeepSeek V4.1 Flash 的大规模用户流量。",
+    "sourceUrl": "https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg",
+    "sourceName": "公众号：DeepSeek（深度求索）"
+  },
+  {
+    "observedDate": "2026-12-03",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Ai2 发布 MolmoWeb 2 开源视觉网页智能体系列，用 RL 提升长程浏览能力",
+    "summary": "Ai2 发布 MolmoWeb 2 视觉网页智能体系列，提供 4B 到 27B 三种规模的模型权重、训练数据、训练代码和数据生成管线。",
+    "sourceUrl": "https://allenai.org/blog/molmoweb2",
+    "sourceName": "Ai2 / Allen Institute for AI（RSS）"
+  },
+  {
+    "observedDate": "2026-12-03",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+    "summary": "Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。",
+    "sourceUrl": "https://x.com/GoogleAI/status/2128176366466093527",
+    "sourceName": "X：Google AI (@GoogleAI)"
+  },
+  {
+    "observedDate": "2026-12-03",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+    "summary": "Latent Space 的 AINews 期刊汇总 12 月 1 日动态。",
+    "sourceUrl": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+    "sourceName": "Latent Space（RSS）"
   }
 ]

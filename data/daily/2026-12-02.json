@@ -1,0 +1,534 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T05:20:48.206Z",
+  "windowStart": "2026-12-01T00:00:00.000Z",
+  "windowEnd": "2026-12-02T00:00:00.000Z",
+  "links": {
+    "aihot": "https://aihot.news/daily/2026-12-02"
+  },
+  "attribution": {
+    "name": "AIHOT",
+    "url": "https://aihot.news/daily/2026-12-02"
+  },
+  "lead": {
+    "title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
+    "leadParagraph": "Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（1.1T 总参数 / 55B 激活，面向 agentic coding 与专业工作，1M 上下文），SGLang 与 Miles 当天即支持推理和 RL 后训练。"
+  },
+  "sections": [
+    {
+      "label": "模型发布/更新",
+      "items": [
+        {
+          "id": "dty6g0cbqyqw94lwnyc6r6qg2",
+          "title": "Google DeepMind 开源 CellGemma 细胞响应预测模型",
+          "summary": "Google DeepMind 发布开源基础模型 CellGemma，用于预测人类细胞对候选治疗的响应，采用 Apache 2.0 许可。模型基于 Gemma 4 E4B 架构，训练超过 5.64 亿个细胞状态，可在单张工作站 GPU 上本地运行，覆盖小分子药物、细胞因子、CRISPR 基因扰动和真实治疗四类干预。",
+          "source": {
+            "id": "web-deepmind-blog",
+            "name": "Google DeepMind：Blog（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2",
+            "original": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2"
+          },
+          "sourceUrl": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+          "sourceName": "Google DeepMind：Blog（RSS）",
+          "permalink": "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2"
+        },
+        {
+          "id": "v3h3v8b98rs158cldei2dgxf4",
+          "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+          "summary": "阶跃星辰（StepFun）正式发布旗舰模型 Step 5，主打智能体与日常生产力场景，早期版本曾以 HungerG 名称内测。",
+          "source": {
+            "id": "x-account-stepfun",
+            "name": "X：阶跃星辰 StepFun (@StepFun_ai)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+            "original": "https://x.com/StepFun_ai/status/2127593712020799889"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4"
+          },
+          "sourceUrl": "https://x.com/StepFun_ai/status/2127593712020799889",
+          "sourceName": "X：阶跃星辰 StepFun (@StepFun_ai)",
+          "permalink": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4"
+        },
+        {
+          "id": "iecwhia75qmpmniw0x32d4rst",
+          "title": "Ai2 发布开源深度研究智能体 DR Tulu 2 及模拟训练框架 DR-Anything",
+          "summary": "Ai2 发布 DR Tulu 2 开源深度研究智能体及自动构建模拟搜索环境的 DR-Anything 框架。",
+          "source": {
+            "id": "rss-allenai-research",
+            "name": "Ai2 / Allen Institute for AI（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/iecwhia75qmpmniw0x32d4rst",
+            "original": "https://allenai.org/blog/dr-tulu2"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/iecwhia75qmpmniw0x32d4rst"
+          },
+          "sourceUrl": "https://allenai.org/blog/dr-tulu2",
+          "sourceName": "Ai2 / Allen Institute for AI（RSS）",
+          "permalink": "https://aihot.news/items/iecwhia75qmpmniw0x32d4rst"
+        }
+      ]
+    },
+    {
+      "label": "产品发布/更新",
+      "items": [
+        {
+          "id": "cgrb73k4azcri6c69f3iu066h",
+          "title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
+          "summary": "Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（1.1T 总参数 / 55B 激活，面向 agentic coding 与专业工作，1M 上下文），SGLang 与 Miles 当天即支持推理和 RL 后训练。",
+          "source": {
+            "id": "web-lmsys-blog",
+            "name": "LMSYS Blog"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/cgrb73k4azcri6c69f3iu066h",
+            "original": "https://www.lmsys.org/blog/2026-12-01-amazon-ergo"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/cgrb73k4azcri6c69f3iu066h"
+          },
+          "sourceUrl": "https://www.lmsys.org/blog/2026-12-01-amazon-ergo",
+          "sourceName": "LMSYS Blog",
+          "permalink": "https://aihot.news/items/cgrb73k4azcri6c69f3iu066h"
+        },
+        {
+          "id": "ad7vg3afd3adoivb1d5xzzqcz",
+          "title": "DeepSeek 开源 DeepInfer 在华为昇腾上的生产级推理代码",
+          "summary": "深度求索开源 DeepInfer 在华为昇腾平台上的生产级推理代码，系统性优化核心算子、通信与内存管理、推理流程与任务调度，并已承接 DeepSeek V4.1 Flash 的大规模用户流量。",
+          "source": {
+            "id": "mp-account-deepseek",
+            "name": "公众号：DeepSeek（深度求索）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/ad7vg3afd3adoivb1d5xzzqcz",
+            "original": "https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/ad7vg3afd3adoivb1d5xzzqcz"
+          },
+          "sourceUrl": "https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg",
+          "sourceName": "公众号：DeepSeek（深度求索）",
+          "permalink": "https://aihot.news/items/ad7vg3afd3adoivb1d5xzzqcz"
+        },
+        {
+          "id": "ffrrvz6zmq5axo865jlny7d6w",
+          "title": "NVIDIA 联合 SpaceX 发布 Vera Rubin NVL72 太空计算平台",
+          "summary": "NVIDIA 在 GTC Washington, D.C. 宣布推出 NVIDIA Space Computing 平台，与 SpaceX 合作设计 Kyber Galaxy 轨道数据中心基础设施，把 Vera Rubin NVL72 计算能力带入轨道。",
+          "source": {
+            "id": "rss-nvidia-newsroom",
+            "name": "NVIDIA：Newsroom（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/ffrrvz6zmq5axo865jlny7d6w",
+            "original": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/ffrrvz6zmq5axo865jlny7d6w"
+          },
+          "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "sourceName": "NVIDIA：Newsroom（RSS）",
+          "permalink": "https://aihot.news/items/ffrrvz6zmq5axo865jlny7d6w"
+        }
+      ]
+    },
+    {
+      "label": "行业动态",
+      "items": [
+        {
+          "id": "sjeh2vj0mhhup2ktj4echfxxp",
+          "title": "OpenAI 200 亿美元融资推进受阻，上季度亏损约 135 亿美元令投资者迟疑",
+          "summary": "据《金融时报》报道，OpenAI 已将本轮融资目标从 300 亿美元下调至最多 200 亿美元，估值从至少 1.4 万亿美元降至 1.25 万亿美元，并延长了投资者的决定期限。",
+          "source": {
+            "id": "rss-the-decoder",
+            "name": "The Decoder：AI News（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/sjeh2vj0mhhup2ktj4echfxxp",
+            "original": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/sjeh2vj0mhhup2ktj4echfxxp"
+          },
+          "sourceUrl": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+          "sourceName": "The Decoder：AI News（RSS）",
+          "permalink": "https://aihot.news/items/sjeh2vj0mhhup2ktj4echfxxp"
+        },
+        {
+          "id": "x2ksebjgu4ea86lagfzjt2rjq",
+          "title": "The Information：OpenAI 预计今年现金消耗达 450 亿美元，比 2 月预测高出 80%",
+          "summary": "据 The Information 报道，OpenAI 现预计今年现金消耗 450 亿美元，比 2 月预测的 250 亿美元高出 80%。主要驱动是到 2030 年约 7500 亿美元的计算支出计划，以及 Jalapeno 定制芯片和一款消费设备；营收也在增长，2026 年预测 350 亿美元，2027 年约 1050 亿美元。",
+          "source": {
+            "id": "x-account-rohanpaulai",
+            "name": "X：Rohan Paul (@rohanpaul_ai)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/x2ksebjgu4ea86lagfzjt2rjq",
+            "original": "https://x.com/rohanpaul_ai/status/2127863965296595330"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/x2ksebjgu4ea86lagfzjt2rjq"
+          },
+          "sourceUrl": "https://x.com/rohanpaul_ai/status/2127863965296595330",
+          "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+          "permalink": "https://aihot.news/items/x2ksebjgu4ea86lagfzjt2rjq"
+        },
+        {
+          "id": "m5k2bdm2cm6fp01pjso1w4hxi",
+          "title": "NVIDIA 与 Cerebras 达成多年期合作，用分离式推理加速 Agent",
+          "summary": "NVIDIA 与 Cerebras 宣布多年期战略合作，将 NVIDIA 加速计算与 Dynamo 推理软件同 Cerebras Wafer Scale Engine 结合，通过分离式推理加速 Agent。",
+          "source": {
+            "id": "rss-nvidia-newsroom",
+            "name": "NVIDIA：Newsroom（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/m5k2bdm2cm6fp01pjso1w4hxi",
+            "original": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/m5k2bdm2cm6fp01pjso1w4hxi"
+          },
+          "sourceUrl": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+          "sourceName": "NVIDIA：Newsroom（RSS）",
+          "permalink": "https://aihot.news/items/m5k2bdm2cm6fp01pjso1w4hxi"
+        }
+      ]
+    },
+    {
+      "label": "论文研究",
+      "items": [
+        {
+          "id": "ealhuizdzcr8zma4n3sb315qg",
+          "title": "AISI：GPT-6 Astra 与 GPT-6.2 Astra 攻破迄今最难网络靶场 Zero Energy",
+          "summary": "英国 AI Security Institute 发布博客称，GPT-6 Astra 和 GPT-6.2 Astra 在所有完成的运行中攻破其迄今最难的仿真网络靶场 Zero Energy，该靶场无预设攻击路径并与 NCSC 协商设计，GPT-5.6 Sol 则全部尝试失败。",
+          "source": {
+            "id": "web-aisi-blog",
+            "name": "英国 AI Security Institute：Blog（网页）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/ealhuizdzcr8zma4n3sb315qg",
+            "original": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/ealhuizdzcr8zma4n3sb315qg"
+          },
+          "sourceUrl": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+          "sourceName": "英国 AI Security Institute：Blog（网页）",
+          "permalink": "https://aihot.news/items/ealhuizdzcr8zma4n3sb315qg"
+        },
+        {
+          "id": "z4eqhh1qy74gpxp4ipt3pk2yo",
+          "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+          "summary": "Google Research 宣布 3D Hadwiger 覆盖猜想被解决：8 个更小副本总能覆盖任意 3D 凸体，此前的最优上界为 14，该问题自 1957 年开放至今。",
+          "source": {
+            "id": "x-account-rohanpaulai",
+            "name": "X：Rohan Paul (@rohanpaul_ai)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+            "original": "https://x.com/rohanpaul_ai/status/2127574901578207365"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo"
+          },
+          "sourceUrl": "https://x.com/rohanpaul_ai/status/2127574901578207365",
+          "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+          "permalink": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo"
+        },
+        {
+          "id": "ozkgyrhgjproaq8kp1mpin5gf",
+          "title": "Cloudflare 解释 Anthropic 格密码研究为何不影响现有后量子加密安全",
+          "summary": "Cloudflare 发文解释 Anthropic 关于格密码的四篇论文与 Lean 形式化结果为何不构成现实威胁，指出相关研究纯属理论，不影响已部署的 ML-KEM 和 ML-DSA 等后量子密码系统安全。",
+          "source": {
+            "id": "rss-cloudflare-blog",
+            "name": "Cloudflare AI 博客"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/ozkgyrhgjproaq8kp1mpin5gf",
+            "original": "https://blog.cloudflare.com/pq-is-still-safe/"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/ozkgyrhgjproaq8kp1mpin5gf"
+          },
+          "sourceUrl": "https://blog.cloudflare.com/pq-is-still-safe/",
+          "sourceName": "Cloudflare AI 博客",
+          "permalink": "https://aihot.news/items/ozkgyrhgjproaq8kp1mpin5gf"
+        }
+      ]
+    }
+  ],
+  "flashes": [
+    {
+      "id": "znhd2p3gkcwkj15qljf9115wx",
+      "title": "OpenRouter 实测如何降低 AI Agent 的 token 用量",
+      "source": {
+        "id": "rss-openrouter-announcements",
+        "name": "OpenRouter：Announcements（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/znhd2p3gkcwkj15qljf9115wx",
+        "original": "https://openrouter.ai/blog/tutorials/reduce-token-usage-ai-agents/"
+      },
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/znhd2p3gkcwkj15qljf9115wx"
+      },
+      "sourceUrl": "https://openrouter.ai/blog/tutorials/reduce-token-usage-ai-agents/",
+      "sourceName": "OpenRouter：Announcements（RSS）",
+      "permalink": "https://aihot.news/items/znhd2p3gkcwkj15qljf9115wx"
+    },
+    {
+      "id": "mqbic4to3t36cs9yolhl86lsp",
+      "title": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
+      "source": {
+        "id": "x-account-artificialanlys",
+        "name": "X：Artificial Analysis (@ArtificialAnlys)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/mqbic4to3t36cs9yolhl86lsp",
+        "original": "https://x.com/ArtificialAnlys/status/2127880592868229498"
+      },
+      "publishedAt": "2026-12-01T21:40:42.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/mqbic4to3t36cs9yolhl86lsp"
+      },
+      "sourceUrl": "https://x.com/ArtificialAnlys/status/2127880592868229498",
+      "sourceName": "X：Artificial Analysis (@ArtificialAnlys)",
+      "permalink": "https://aihot.news/items/mqbic4to3t36cs9yolhl86lsp"
+    },
+    {
+      "id": "anylwn82d8d8m9dmmt9gvrjt9",
+      "title": "实测数据称 Claude 5 分钟缓存 TTL 吃掉编码账单的 23%",
+      "source": {
+        "id": "json-hn-ai",
+        "name": "Hacker News：AI 热帖"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/anylwn82d8d8m9dmmt9gvrjt9",
+        "original": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+      },
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/anylwn82d8d8m9dmmt9gvrjt9"
+      },
+      "sourceUrl": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "sourceName": "Hacker News：AI 热帖",
+      "permalink": "https://aihot.news/items/anylwn82d8d8m9dmmt9gvrjt9"
+    },
+    {
+      "id": "rdf82dxfo1nj2xv8805sbia3f",
+      "title": "vLLM 实现 Amazon Ergo 1.1T MoE 模型 Day-0 支持",
+      "source": {
+        "id": "rss-vllm-blog",
+        "name": "vLLM 官方博客（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/rdf82dxfo1nj2xv8805sbia3f",
+        "original": "https://vllm.ai/blog/2026-12-01-amazon-ergo"
+      },
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/rdf82dxfo1nj2xv8805sbia3f"
+      },
+      "sourceUrl": "https://vllm.ai/blog/2026-12-01-amazon-ergo",
+      "sourceName": "vLLM 官方博客（RSS）",
+      "permalink": "https://aihot.news/items/rdf82dxfo1nj2xv8805sbia3f"
+    },
+    {
+      "id": "a8e8erzrbsjxk6kj5yqzccuk6",
+      "title": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据",
+      "source": {
+        "id": "rss-techcrunch-ai",
+        "name": "TechCrunch：AI（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/a8e8erzrbsjxk6kj5yqzccuk6",
+        "original": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+      },
+      "publishedAt": "2026-12-01T21:21:29.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/a8e8erzrbsjxk6kj5yqzccuk6"
+      },
+      "sourceUrl": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "sourceName": "TechCrunch：AI（RSS）",
+      "permalink": "https://aihot.news/items/a8e8erzrbsjxk6kj5yqzccuk6"
+    },
+    {
+      "id": "qukgpm8p1le9wuzorux9w795t",
+      "title": "Claude 上线 Apple Watch 语音对话并在月度回顾中显示使用时长",
+      "source": {
+        "id": "web-claude-release-notes",
+        "name": "Claude 应用发布说明"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/qukgpm8p1le9wuzorux9w795t",
+        "original": "https://support.claude.com/en/articles/12138966-release-notes#h_9e1d18f3fa"
+      },
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/qukgpm8p1le9wuzorux9w795t"
+      },
+      "sourceUrl": "https://support.claude.com/en/articles/12138966-release-notes#h_9e1d18f3fa",
+      "sourceName": "Claude 应用发布说明",
+      "permalink": "https://aihot.news/items/qukgpm8p1le9wuzorux9w795t"
+    },
+    {
+      "id": "dgbsz4t9tt6668g8lrvwonamh",
+      "title": "OpenAI 与 AWS 扩大合作，Cyber 模型登陆 Amazon Bedrock 并推出 Daybreak 安全方案",
+      "source": {
+        "id": "rss-openai-news",
+        "name": "OpenAI 官网动态"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/dgbsz4t9tt6668g8lrvwonamh",
+        "original": "https://openai.com/index/openai-aws-reinvent-2026"
+      },
+      "publishedAt": "2026-12-01T16:30:00.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/dgbsz4t9tt6668g8lrvwonamh"
+      },
+      "sourceUrl": "https://openai.com/index/openai-aws-reinvent-2026",
+      "sourceName": "OpenAI 官网动态",
+      "permalink": "https://aihot.news/items/dgbsz4t9tt6668g8lrvwonamh"
+    },
+    {
+      "id": "sdzv6ui1axqbuec03uoki9k8x",
+      "title": "Google Antigravity 发布 Dataset Curator 和 Citation Checker 科学文献定制功能",
+      "source": {
+        "id": "web-deepmind-blog",
+        "name": "Google DeepMind：Blog（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/sdzv6ui1axqbuec03uoki9k8x",
+        "original": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      },
+      "publishedAt": "2026-12-01T16:58:29.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/sdzv6ui1axqbuec03uoki9k8x"
+      },
+      "sourceUrl": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "sourceName": "Google DeepMind：Blog（RSS）",
+      "permalink": "https://aihot.news/items/sdzv6ui1axqbuec03uoki9k8x"
+    },
+    {
+      "id": "tdzy2hrlxc9wytvyo4p5pympx",
+      "title": "NVIDIA 发布 Space 平台：Kyber Galaxy 轨道数据中心与 GeoNeMo 地理空间智能体工具包",
+      "source": {
+        "id": "web-nvidia-ai-technical",
+        "name": "NVIDIA Technical Blog：Agentic AI / Generative AI"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/tdzy2hrlxc9wytvyo4p5pympx",
+        "original": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/"
+      },
+      "publishedAt": "2026-11-30T16:00:00.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/tdzy2hrlxc9wytvyo4p5pympx"
+      },
+      "sourceUrl": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+      "sourceName": "NVIDIA Technical Blog：Agentic AI / Generative AI",
+      "permalink": "https://aihot.news/items/tdzy2hrlxc9wytvyo4p5pympx"
+    },
+    {
+      "id": "c9nzfjb17ij3wgah6fnb4go8y",
+      "title": "Anthropic 介绍 Claude Code 动态工作流：一句话让子智能体团队跑任务",
+      "source": {
+        "id": "x-account-adocomplete",
+        "name": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/c9nzfjb17ij3wgah6fnb4go8y",
+        "original": "https://x.com/adocomplete/status/2127799202994405826"
+      },
+      "publishedAt": "2026-12-01T16:17:17.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/c9nzfjb17ij3wgah6fnb4go8y"
+      },
+      "sourceUrl": "https://x.com/adocomplete/status/2127799202994405826",
+      "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "permalink": "https://aihot.news/items/c9nzfjb17ij3wgah6fnb4go8y"
+    }
+  ],
+  "highlights": [
+    {
+      "id": "ealhuizdzcr8zma4n3sb315qg",
+      "title": "AISI：GPT-6 Astra 与 GPT-6.2 Astra 攻破迄今最难网络靶场 Zero Energy",
+      "summary": "英国 AI Security Institute 发布博客称，GPT-6 Astra 和 GPT-6.2 Astra 在所有完成的运行中攻破其迄今最难的仿真网络靶场 Zero Energy，该靶场无预设攻击路径并与 NCSC 协商设计，GPT-5.6 Sol 则全部尝试失败。",
+      "source": {
+        "id": "web-aisi-blog",
+        "name": "英国 AI Security Institute：Blog（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ealhuizdzcr8zma4n3sb315qg",
+        "original": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ealhuizdzcr8zma4n3sb315qg"
+      }
+    },
+    {
+      "id": "dty6g0cbqyqw94lwnyc6r6qg2",
+      "title": "Google DeepMind 开源 CellGemma 细胞响应预测模型",
+      "summary": "Google DeepMind 发布开源基础模型 CellGemma，用于预测人类细胞对候选治疗的响应，采用 Apache 2.0 许可。模型基于 Gemma 4 E4B 架构，训练超过 5.64 亿个细胞状态，可在单张工作站 GPU 上本地运行，覆盖小分子药物、细胞因子、CRISPR 基因扰动和真实治疗四类干预。",
+      "source": {
+        "id": "web-deepmind-blog",
+        "name": "Google DeepMind：Blog（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2",
+        "original": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2"
+      }
+    },
+    {
+      "id": "sjeh2vj0mhhup2ktj4echfxxp",
+      "title": "OpenAI 200 亿美元融资推进受阻，上季度亏损约 135 亿美元令投资者迟疑",
+      "summary": "据《金融时报》报道，OpenAI 已将本轮融资目标从 300 亿美元下调至最多 200 亿美元，估值从至少 1.4 万亿美元降至 1.25 万亿美元，并延长了投资者的决定期限。",
+      "source": {
+        "id": "rss-the-decoder",
+        "name": "The Decoder：AI News（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/sjeh2vj0mhhup2ktj4echfxxp",
+        "original": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/sjeh2vj0mhhup2ktj4echfxxp"
+      }
+    }
+  ]
+}

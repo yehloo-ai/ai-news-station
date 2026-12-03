@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI日报 2026-12-02：今日AI行业大事汇总 | 飞翔的AI资讯站</title>
+<meta name="description" content="2026-12-02 AI日报（12 条）：Google DeepMind 开源 CellGemma 细胞响应预测模型；阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构；Ai2 发布开源深度研究智能体 DR Tulu 2 及模拟训练框架 DR-Anything">
+<link rel="canonical" href="https://yehloo-ai.github.io/ai-news-station/daily/2026-12-02.html">
+<meta property="og:title" content="AI日报 2026-12-02：今日AI行业大事汇总 | 飞翔的AI资讯站">
+<meta property="og:description" content="2026-12-02 AI日报（12 条）：Google DeepMind 开源 CellGemma 细胞响应预测模型；阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构；Ai2 发布开源深度研究智能体 DR Tulu 2 及模拟训练框架 DR-Anything">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://yehloo-ai.github.io/ai-news-station/assets/share-cover.png">
+<link rel="icon" href="https://yehloo-ai.github.io/ai-news-station/assets/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"AI 日报 2026-12-02","datePublished":"2026-12-02","inLanguage":"zh-CN","description":"2026-12-02 AI日报（12 条）：Google DeepMind 开源 CellGemma 细胞响应预测模型；阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构；Ai2 发布开源深度研究智能体 DR Tulu 2 及模拟训练框架 DR-Anything","author":{"@type":"Organization","name":"飞翔的AI资讯站","url":"https://yehloo-ai.github.io/ai-news-station/"},"mainEntityOfPage":"https://yehloo-ai.github.io/ai-news-station/daily/2026-12-02.html"}</script>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",Arial,sans-serif;
+    background:#f4f6f8; color:#111827; line-height:1.7; }
+  .wrap { max-width:760px; margin:0 auto; padding:28px 18px 60px; }
+  .top { font-size:13px; margin-bottom:18px; }
+  .top a { color:#6b7280; text-decoration:none; }
+  .top a:hover { color:#d92b2b; }
+  h1 { font-size:24px; margin-bottom:6px; }
+  .sub { font-size:13px; color:#6b7280; margin-bottom:24px; }
+  h2 { font-size:16px; margin:28px 0 12px; padding-left:10px; border-left:3px solid #d92b2b; }
+  article { background:#fff; border:1px solid #e5e7eb; border-radius:10px; padding:14px 16px; margin-bottom:10px; }
+  article h3 { font-size:15px; margin-bottom:6px; }
+  article h3 a { color:#111827; text-decoration:none; }
+  article h3 a:hover { color:#d92b2b; }
+  article p { font-size:13.5px; color:#4b5563; }
+  .src { font-size:12px; color:#6b7280; margin-top:6px; }
+  .nav { display:flex; justify-content:space-between; margin-top:32px; font-size:13px; }
+  .nav a { color:#d92b2b; text-decoration:none; }
+  ul.archive { list-style:none; }
+  ul.archive li { background:#fff; border:1px solid #e5e7eb; border-radius:10px; margin-bottom:8px; }
+  ul.archive a { display:block; padding:12px 16px; color:#111827; text-decoration:none; font-size:14px; }
+  ul.archive a:hover { color:#d92b2b; }
+  ul.archive .count { color:#9ca3af; font-size:12px; margin-left:8px; }
+  footer { margin-top:40px; font-size:12px; color:#9ca3af; text-align:center; }
+  footer a { color:#6b7280; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a href="https://yehloo-ai.github.io/ai-news-station/">← 飞翔的AI资讯站</a> · <a href="https://yehloo-ai.github.io/ai-news-station/daily/">日报存档</a></div>
+<h1>AI 日报速览 · 2026-12-02</h1>
+<div class="sub">共 12 条 · 自动整理 · <a href="../daily-share/?date=2026-12-02">分享长图</a></div><p style="font-size:14px;background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:14px 16px;margin-bottom:8px;">Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（1.1T 总参数 / 55B 激活，面向 agentic coding 与专业工作，1M 上下文），SGLang 与 Miles 当天即支持推理和 RL 后训练。</p><h2>模型发布/更新</h2><article>
+<h3><a href="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/" rel="noopener" target="_blank">Google DeepMind 开源 CellGemma 细胞响应预测模型</a></h3>
+<p>Google DeepMind 发布开源基础模型 CellGemma，用于预测人类细胞对候选治疗的响应，采用 Apache 2.0 许可。模型基于 Gemma 4 E4B 架构，训练超过 5.64 亿个细胞状态，可在单张工作站 GPU 上本地运行，覆盖小分子药物、细胞因子、CRISPR 基因扰动和真实治疗四类干预。</p>
+<div class="src">来源：Google DeepMind：Blog（RSS）</div>
+</article><article>
+<h3><a href="https://x.com/StepFun_ai/status/2127593712020799889" rel="noopener" target="_blank">阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构</a></h3>
+<p>阶跃星辰（StepFun）正式发布旗舰模型 Step 5，主打智能体与日常生产力场景，早期版本曾以 HungerG 名称内测。</p>
+<div class="src">来源：X：阶跃星辰 StepFun (@StepFun_ai)</div>
+</article><article>
+<h3><a href="https://allenai.org/blog/dr-tulu2" rel="noopener" target="_blank">Ai2 发布开源深度研究智能体 DR Tulu 2 及模拟训练框架 DR-Anything</a></h3>
+<p>Ai2 发布 DR Tulu 2 开源深度研究智能体及自动构建模拟搜索环境的 DR-Anything 框架。</p>
+<div class="src">来源：Ai2 / Allen Institute for AI（RSS）</div>
+</article><h2>产品发布/更新</h2><article>
+<h3><a href="https://www.lmsys.org/blog/2026-12-01-amazon-ergo" rel="noopener" target="_blank">SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持</a></h3>
+<p>Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（1.1T 总参数 / 55B 激活，面向 agentic coding 与专业工作，1M 上下文），SGLang 与 Miles 当天即支持推理和 RL 后训练。</p>
+<div class="src">来源：LMSYS Blog</div>
+</article><article>
+<h3><a href="https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg" rel="noopener" target="_blank">DeepSeek 开源 DeepInfer 在华为昇腾上的生产级推理代码</a></h3>
+<p>深度求索开源 DeepInfer 在华为昇腾平台上的生产级推理代码，系统性优化核心算子、通信与内存管理、推理流程与任务调度，并已承接 DeepSeek V4.1 Flash 的大规模用户流量。</p>
+<div class="src">来源：公众号：DeepSeek（深度求索）</div>
+</article><article>
+<h3><a href="https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex" rel="noopener" target="_blank">NVIDIA 联合 SpaceX 发布 Vera Rubin NVL72 太空计算平台</a></h3>
+<p>NVIDIA 在 GTC Washington, D.C. 宣布推出 NVIDIA Space Computing 平台，与 SpaceX 合作设计 Kyber Galaxy 轨道数据中心基础设施，把 Vera Rubin NVL72 计算能力带入轨道。</p>
+<div class="src">来源：NVIDIA：Newsroom（RSS）</div>
+</article><h2>行业动态</h2><article>
+<h3><a href="https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/" rel="noopener" target="_blank">OpenAI 200 亿美元融资推进受阻，上季度亏损约 135 亿美元令投资者迟疑</a></h3>
+<p>据《金融时报》报道，OpenAI 已将本轮融资目标从 300 亿美元下调至最多 200 亿美元，估值从至少 1.4 万亿美元降至 1.25 万亿美元，并延长了投资者的决定期限。</p>
+<div class="src">来源：The Decoder：AI News（RSS）</div>
+</article><article>
+<h3><a href="https://x.com/rohanpaul_ai/status/2127863965296595330" rel="noopener" target="_blank">The Information：OpenAI 预计今年现金消耗达 450 亿美元，比 2 月预测高出 80%</a></h3>
+<p>据 The Information 报道，OpenAI 现预计今年现金消耗 450 亿美元，比 2 月预测的 250 亿美元高出 80%。主要驱动是到 2030 年约 7500 亿美元的计算支出计划，以及 Jalapeno 定制芯片和一款消费设备；营收也在增长，2026 年预测 350 亿美元，2027 年约 1050 亿美元。</p>
+<div class="src">来源：X：Rohan Paul (@rohanpaul_ai)</div>
+</article><article>
+<h3><a href="https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference" rel="noopener" target="_blank">NVIDIA 与 Cerebras 达成多年期合作，用分离式推理加速 Agent</a></h3>
+<p>NVIDIA 与 Cerebras 宣布多年期战略合作，将 NVIDIA 加速计算与 Dynamo 推理软件同 Cerebras Wafer Scale Engine 结合，通过分离式推理加速 Agent。</p>
+<div class="src">来源：NVIDIA：Newsroom（RSS）</div>
+</article><h2>论文研究</h2><article>
+<h3><a href="https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date" rel="noopener" target="_blank">AISI：GPT-6 Astra 与 GPT-6.2 Astra 攻破迄今最难网络靶场 Zero Energy</a></h3>
+<p>英国 AI Security Institute 发布博客称，GPT-6 Astra 和 GPT-6.2 Astra 在所有完成的运行中攻破其迄今最难的仿真网络靶场 Zero Energy，该靶场无预设攻击路径并与 NCSC 协商设计，GPT-5.6 Sol 则全部尝试失败。</p>
+<div class="src">来源：英国 AI Security Institute：Blog（网页）</div>
+</article><article>
+<h3><a href="https://x.com/rohanpaul_ai/status/2127574901578207365" rel="noopener" target="_blank">Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体</a></h3>
+<p>Google Research 宣布 3D Hadwiger 覆盖猜想被解决：8 个更小副本总能覆盖任意 3D 凸体，此前的最优上界为 14，该问题自 1957 年开放至今。</p>
+<div class="src">来源：X：Rohan Paul (@rohanpaul_ai)</div>
+</article><article>
+<h3><a href="https://blog.cloudflare.com/pq-is-still-safe/" rel="noopener" target="_blank">Cloudflare 解释 Anthropic 格密码研究为何不影响现有后量子加密安全</a></h3>
+<p>Cloudflare 发文解释 Anthropic 关于格密码的四篇论文与 Lean 形式化结果为何不构成现实威胁，指出相关研究纯属理论，不影响已部署的 ML-KEM 和 ML-DSA 等后量子密码系统安全。</p>
+<div class="src">来源：Cloudflare AI 博客</div>
+</article><article><p>⚡ OpenRouter 实测如何降低 AI Agent 的 token 用量</p></article><article><p>⚡ Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型</p></article><article><p>⚡ 实测数据称 Claude 5 分钟缓存 TTL 吃掉编码账单的 23%</p></article><article><p>⚡ vLLM 实现 Amazon Ergo 1.1T MoE 模型 Day-0 支持</p></article><article><p>⚡ 破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据</p></article><article><p>⚡ Claude 上线 Apple Watch 语音对话并在月度回顾中显示使用时长</p></article><article><p>⚡ OpenAI 与 AWS 扩大合作，Cyber 模型登陆 Amazon Bedrock 并推出 Daybreak 安全方案</p></article><article><p>⚡ Google Antigravity 发布 Dataset Curator 和 Citation Checker 科学文献定制功能</p></article><article><p>⚡ NVIDIA 发布 Space 平台：Kyber Galaxy 轨道数据中心与 GeoNeMo 地理空间智能体工具包</p></article><article><p>⚡ Anthropic 介绍 Claude Code 动态工作流：一句话让子智能体团队跑任务</p></article><div class="nav">
+<span><a href="2026-12-01.html">← 2026-12-01</a></span>
+<span><a href="2026-12-03.html">2026-12-03 →</a></span>
+</div>
+<footer>由 <a href="https://yehloo-ai.github.io/ai-news-station/">飞翔的AI资讯站</a> 自动整理 · <a href="https://yehloo-ai.github.io/ai-news-station/about/">来源与纠错</a></footer>
+</div>
+</body>
+</html>

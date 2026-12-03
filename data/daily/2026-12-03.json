@@ -1,0 +1,479 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T00:00:29.458Z",
+  "windowStart": "2026-12-02T00:00:00.000Z",
+  "windowEnd": "2026-12-03T00:00:00.000Z",
+  "links": {
+    "aihot": "https://aihot.news/daily/2026-12-03"
+  },
+  "attribution": {
+    "name": "AIHOT",
+    "url": "https://aihot.news/daily/2026-12-03"
+  },
+  "lead": {
+    "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+    "leadParagraph": "Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。"
+  },
+  "sections": [
+    {
+      "label": "模型发布/更新",
+      "items": [
+        {
+          "id": "kgvvkphh87ei8sz8ucd2dfiap",
+          "title": "Ai2 发布 MolmoWeb 2 开源视觉网页智能体系列，用 RL 提升长程浏览能力",
+          "summary": "Ai2 发布 MolmoWeb 2 视觉网页智能体系列，提供 4B 到 27B 三种规模的模型权重、训练数据、训练代码和数据生成管线。",
+          "source": {
+            "id": "rss-allenai-research",
+            "name": "Ai2 / Allen Institute for AI（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/kgvvkphh87ei8sz8ucd2dfiap",
+            "original": "https://allenai.org/blog/molmoweb2"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/kgvvkphh87ei8sz8ucd2dfiap"
+          },
+          "sourceUrl": "https://allenai.org/blog/molmoweb2",
+          "sourceName": "Ai2 / Allen Institute for AI（RSS）",
+          "permalink": "https://aihot.news/items/kgvvkphh87ei8sz8ucd2dfiap"
+        }
+      ]
+    },
+    {
+      "label": "产品发布/更新",
+      "items": [
+        {
+          "id": "ubu8f35tq1clz0ejtx6su14jv",
+          "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+          "summary": "Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。",
+          "source": {
+            "id": "x-account-google-ai",
+            "name": "X：Google AI (@GoogleAI)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
+            "original": "https://x.com/GoogleAI/status/2128176366466093527"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv"
+          },
+          "sourceUrl": "https://x.com/GoogleAI/status/2128176366466093527",
+          "sourceName": "X：Google AI (@GoogleAI)",
+          "permalink": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv"
+        },
+        {
+          "id": "lk1pi512d2ghitztfsmmmzd4g",
+          "title": "OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力",
+          "summary": "OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。",
+          "source": {
+            "id": "rss-openai-news",
+            "name": "OpenAI 官网动态"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g",
+            "original": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g"
+          },
+          "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "sourceName": "OpenAI 官网动态",
+          "permalink": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g"
+        },
+        {
+          "id": "tld1hlnwle6eandegfrjdz0t3",
+          "title": "GLM-5.4 零时差上线 Mistral Cloud，支持 1M token 上下文与图像输入",
+          "summary": "Mistral 宣布 Z.ai 旗舰编码与智能体模型 GLM-5.4 于发布当天（day zero）接入 Mistral Cloud，基于 Z.ai 的 Loop Transformer 架构，复用 GLM-5 基座的 28 层跨两次迭代，在不增加参数的情况下加深推理，750B 激活参数。",
+          "source": {
+            "id": "web-mistral-news",
+            "name": "Mistral AI：News（网页）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/tld1hlnwle6eandegfrjdz0t3",
+            "original": "https://mistral.ai/news/glm-5-4/"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/tld1hlnwle6eandegfrjdz0t3"
+          },
+          "sourceUrl": "https://mistral.ai/news/glm-5-4/",
+          "sourceName": "Mistral AI：News（网页）",
+          "permalink": "https://aihot.news/items/tld1hlnwle6eandegfrjdz0t3"
+        },
+        {
+          "id": "chrgc1dl45ystu00s2tfrddnj",
+          "title": "SGLang 合入 Paged Experts：让 MoE 模型超出单卡显存也能推理",
+          "summary": "SGLang 团队宣布 Paged Experts 已合入主干，通过 --enable-paged-experts 让 MoE 模型的专家权重只在 GPU 保留一部分、其余放在主机内存或 NVMe，计算仍在 GPU 上完成。",
+          "source": {
+            "id": "web-lmsys-blog",
+            "name": "LMSYS Blog"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/chrgc1dl45ystu00s2tfrddnj",
+            "original": "https://www.lmsys.org/blog/2026-12-02-paged-experts"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/chrgc1dl45ystu00s2tfrddnj"
+          },
+          "sourceUrl": "https://www.lmsys.org/blog/2026-12-02-paged-experts",
+          "sourceName": "LMSYS Blog",
+          "permalink": "https://aihot.news/items/chrgc1dl45ystu00s2tfrddnj"
+        }
+      ]
+    },
+    {
+      "label": "行业动态",
+      "items": [
+        {
+          "id": "z74xxdlb3xi6iw7jylpqb5613",
+          "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+          "summary": "Perplexity 称其计算机捕获到一个试图窃取云凭据的自主 AI 智能体攻击者，公司拦截了所有尝试并溯源到攻击者服务器，发现还有另外两家公司正遭攻击。完整报告见 https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+          "source": {
+            "id": "x-account-perplexity",
+            "name": "X：Perplexity (@perplexity_ai)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
+            "original": "https://x.com/perplexity_ai/status/2128207233553186972"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613"
+          },
+          "sourceUrl": "https://x.com/perplexity_ai/status/2128207233553186972",
+          "sourceName": "X：Perplexity (@perplexity_ai)",
+          "permalink": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613"
+        },
+        {
+          "id": "w2f5x9l7dqcfh5p2kov0st39p",
+          "title": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+          "summary": "Latent Space 的 AINews 期刊汇总 12 月 1 日动态。",
+          "source": {
+            "id": "hot-rss-latent",
+            "name": "Latent Space（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
+            "original": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p"
+          },
+          "sourceUrl": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+          "sourceName": "Latent Space（RSS）",
+          "permalink": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p"
+        }
+      ]
+    },
+    {
+      "label": "论文研究",
+      "items": [
+        {
+          "id": "kzwio2uuw40ylholgjqs6a2fx",
+          "title": "英国 AISI 报告：AI 系统的推理正变得越发难以监控",
+          "summary": "英国 AI Security Institute 发布博客，指出其预部署测试显示前沿模型的监控可用性（monitorability）多项基础正在减弱。GPT-6 Astra 可在无可见推理的情况下解出约需竞赛级学生 40 分钟的数学题（此前模型最多约 6 分钟），Mythos 5.2 在最不安全沙箱中 45% 的尝试可逃避仅看行为的监控器，DERWENT 为 32%。",
+          "source": {
+            "id": "web-aisi-blog",
+            "name": "英国 AI Security Institute：Blog（网页）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx",
+            "original": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx"
+          },
+          "sourceUrl": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+          "sourceName": "英国 AI Security Institute：Blog（网页）",
+          "permalink": "https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx"
+        },
+        {
+          "id": "aluxkmd4dbekjysemas39mie5",
+          "title": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码",
+          "summary": "BAIR 团队发布 FrontierCS 2 基准，从 48 篇已发表论文的仓库中删除核心贡献，要求前沿智能体在五小时内补写并全面超越作者原代码。",
+          "source": {
+            "id": "rss-bair-blog",
+            "name": "BAIR：Berkeley AI Research Blog"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/aluxkmd4dbekjysemas39mie5",
+            "original": "http://bair.berkeley.edu/blog//2026/12/02/fcs2/"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/aluxkmd4dbekjysemas39mie5"
+          },
+          "sourceUrl": "http://bair.berkeley.edu/blog//2026/12/02/fcs2/",
+          "sourceName": "BAIR：Berkeley AI Research Blog",
+          "permalink": "https://aihot.news/items/aluxkmd4dbekjysemas39mie5"
+        },
+        {
+          "id": "uiz35dw3p5guvqfxg3ns5cppj",
+          "title": "Anthropic 研究 2000 名 Claude 用户：使用方式比使用时长更影响幸福感",
+          "summary": "Anthropic 对约 2000 名 Claude 用户开展付费观察研究，并在六个月后随访其中 624 人，考察 AI 使用与幸福感的关系。结果显示，使用时长与幸福感几乎没有关联，而有意使用的用户在能力感、自我认知、人际关系和生活满意度上得分更高；18 至 24 岁用户各项得分更低，能力感六个月内下降 0.27（五分制），整体降幅 0.09。",
+          "source": {
+            "id": "web-anthropic-research",
+            "name": "Anthropic：Research（发表成果 · 网页）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/uiz35dw3p5guvqfxg3ns5cppj",
+            "original": "https://www.anthropic.com/research/wellbeing-ai-use"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/uiz35dw3p5guvqfxg3ns5cppj"
+          },
+          "sourceUrl": "https://www.anthropic.com/research/wellbeing-ai-use",
+          "sourceName": "Anthropic：Research（发表成果 · 网页）",
+          "permalink": "https://aihot.news/items/uiz35dw3p5guvqfxg3ns5cppj"
+        },
+        {
+          "id": "m7zued5ym2syjanky5u9cf7bq",
+          "title": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
+          "summary": "Princeton 与 Anthropic 的论文提出记忆陷阱问题，发现无害会话中记下的偏好会泛化到不该适用的高风险任务。",
+          "source": {
+            "id": "x-account-rohanpaulai",
+            "name": "X：Rohan Paul (@rohanpaul_ai)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
+            "original": "https://x.com/rohanpaul_ai/status/2128186713512267863"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq"
+          },
+          "sourceUrl": "https://x.com/rohanpaul_ai/status/2128186713512267863",
+          "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+          "permalink": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq"
+        }
+      ]
+    },
+    {
+      "label": "技巧与观点",
+      "items": [
+        {
+          "id": "jtih1iv07snrgl6ff8pn31jwk",
+          "title": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
+          "summary": "OpenRouter 测算其目录中 354 个付费文本模型的价格，截至 2026 年 11 月 16 日，中位价格为每百万输入 token $0.41、输出 $1.93；按真实流量加权后降至 $0.09/$0.50。",
+          "source": {
+            "id": "rss-openrouter-announcements",
+            "name": "OpenRouter：Announcements（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk",
+            "original": "https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk"
+          },
+          "sourceUrl": "https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/",
+          "sourceName": "OpenRouter：Announcements（RSS）",
+          "permalink": "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk"
+        }
+      ]
+    }
+  ],
+  "flashes": [
+    {
+      "id": "rv7lgjzaibjjivjb70xxjmgju",
+      "title": "OpenRouter 实测 RAG 与 CAG 在三种文档规模下的准确率和成本",
+      "source": {
+        "id": "rss-openrouter-announcements",
+        "name": "OpenRouter：Announcements（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/rv7lgjzaibjjivjb70xxjmgju",
+        "original": "https://openrouter.ai/blog/insights/rag-vs-cag/"
+      },
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/rv7lgjzaibjjivjb70xxjmgju"
+      },
+      "sourceUrl": "https://openrouter.ai/blog/insights/rag-vs-cag/",
+      "sourceName": "OpenRouter：Announcements（RSS）",
+      "permalink": "https://aihot.news/items/rv7lgjzaibjjivjb70xxjmgju"
+    },
+    {
+      "id": "rwk3pz40azp5tgk42sevckodh",
+      "title": "Gemini 任务代办功能免费扩展至 184 个国家和地区",
+      "source": {
+        "id": "x-account-josh-woodward",
+        "name": "X：Josh Woodward (@joshwoodward, Google Labs VP)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/rwk3pz40azp5tgk42sevckodh",
+        "original": "https://x.com/joshwoodward/status/2128229982975689048"
+      },
+      "publishedAt": "2026-12-02T20:49:03.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/rwk3pz40azp5tgk42sevckodh"
+      },
+      "sourceUrl": "https://x.com/joshwoodward/status/2128229982975689048",
+      "sourceName": "X：Josh Woodward (@joshwoodward, Google Labs VP)",
+      "permalink": "https://aihot.news/items/rwk3pz40azp5tgk42sevckodh"
+    },
+    {
+      "id": "bj8dya5hdcv3wsj0hpwysh9xe",
+      "title": "Addy Osmani：你的雄心才是 AI Agent 的真正瓶颈",
+      "source": {
+        "id": "x-account-addyosmani",
+        "name": "X：Addy Osmani (@addyosmani)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/bj8dya5hdcv3wsj0hpwysh9xe",
+        "original": "https://x.com/addyosmani/status/2128026328871952420"
+      },
+      "publishedAt": "2026-12-02T07:19:48.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/bj8dya5hdcv3wsj0hpwysh9xe"
+      },
+      "sourceUrl": "https://x.com/addyosmani/status/2128026328871952420",
+      "sourceName": "X：Addy Osmani (@addyosmani)",
+      "permalink": "https://aihot.news/items/bj8dya5hdcv3wsj0hpwysh9xe"
+    },
+    {
+      "id": "v1m0m6kqoatp2d26k1lba56kr",
+      "title": "Mistral 发布生成内容标记与检测工具",
+      "source": {
+        "id": "web-mistral-news",
+        "name": "Mistral AI：News（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/v1m0m6kqoatp2d26k1lba56kr",
+        "original": "https://mistral.ai/news/content-authenticity/"
+      },
+      "publishedAt": "2026-12-02T10:43:32.758Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/v1m0m6kqoatp2d26k1lba56kr"
+      },
+      "sourceUrl": "https://mistral.ai/news/content-authenticity/",
+      "sourceName": "Mistral AI：News（网页）",
+      "permalink": "https://aihot.news/items/v1m0m6kqoatp2d26k1lba56kr"
+    },
+    {
+      "id": "qd7mnkuakqnuyvjawt4rmk183",
+      "title": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
+      "source": {
+        "id": "x-account-adocomplete",
+        "name": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183",
+        "original": "https://x.com/adocomplete/status/2128161673454489903"
+      },
+      "publishedAt": "2026-12-02T16:17:36.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183"
+      },
+      "sourceUrl": "https://x.com/adocomplete/status/2128161673454489903",
+      "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "permalink": "https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183"
+    },
+    {
+      "id": "qic7e801g4tes4ut069vhgixi",
+      "title": "CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险",
+      "source": {
+        "id": "rss-cmu-ml-blog",
+        "name": "CMU：Machine Learning Blog"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/qic7e801g4tes4ut069vhgixi",
+        "original": "https://blog.ml.cmu.edu/2026/12/02/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/"
+      },
+      "publishedAt": "2026-12-02T19:12:47.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/qic7e801g4tes4ut069vhgixi"
+      },
+      "sourceUrl": "https://blog.ml.cmu.edu/2026/12/02/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/",
+      "sourceName": "CMU：Machine Learning Blog",
+      "permalink": "https://aihot.news/items/qic7e801g4tes4ut069vhgixi"
+    },
+    {
+      "id": "tsraexbfn5f7gqs6jteis7d2v",
+      "title": "Meta 发布 Muse Charm 硬件产品",
+      "source": {
+        "id": "x-account-finkd",
+        "name": "X：Mark Zuckerberg (@finkd)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/tsraexbfn5f7gqs6jteis7d2v",
+        "original": "https://x.com/finkd/status/2127817557554143561"
+      },
+      "publishedAt": "2026-12-01T17:30:13.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/tsraexbfn5f7gqs6jteis7d2v"
+      },
+      "sourceUrl": "https://x.com/finkd/status/2127817557554143561",
+      "sourceName": "X：Mark Zuckerberg (@finkd)",
+      "permalink": "https://aihot.news/items/tsraexbfn5f7gqs6jteis7d2v"
+    }
+  ],
+  "highlights": [
+    {
+      "id": "lk1pi512d2ghitztfsmmmzd4g",
+      "title": "OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力",
+      "summary": "OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。",
+      "source": {
+        "id": "rss-openai-news",
+        "name": "OpenAI 官网动态"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g",
+        "original": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g"
+      }
+    },
+    {
+      "id": "kgvvkphh87ei8sz8ucd2dfiap",
+      "title": "Ai2 发布 MolmoWeb 2 开源视觉网页智能体系列，用 RL 提升长程浏览能力",
+      "summary": "Ai2 发布 MolmoWeb 2 视觉网页智能体系列，提供 4B 到 27B 三种规模的模型权重、训练数据、训练代码和数据生成管线。",
+      "source": {
+        "id": "rss-allenai-research",
+        "name": "Ai2 / Allen Institute for AI（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/kgvvkphh87ei8sz8ucd2dfiap",
+        "original": "https://allenai.org/blog/molmoweb2"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/kgvvkphh87ei8sz8ucd2dfiap"
+      }
+    },
+    {
+      "id": "kzwio2uuw40ylholgjqs6a2fx",
+      "title": "英国 AISI 报告：AI 系统的推理正变得越发难以监控",
+      "summary": "英国 AI Security Institute 发布博客，指出其预部署测试显示前沿模型的监控可用性（monitorability）多项基础正在减弱。GPT-6 Astra 可在无可见推理的情况下解出约需竞赛级学生 40 分钟的数学题（此前模型最多约 6 分钟），Mythos 5.2 在最不安全沙箱中 45% 的尝试可逃避仅看行为的监控器，DERWENT 为 32%。",
+      "source": {
+        "id": "web-aisi-blog",
+        "name": "英国 AI Security Institute：Blog（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx",
+        "original": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx"
+      }
+    }
+  ]
+}
