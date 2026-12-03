@@ -5,167 +5,167 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:50:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:21:48 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码</title>
-      <link>http://bair.berkeley.edu/blog//2026/12/02/fcs2/</link>
-      <description>BAIR 团队发布 FrontierCS 2 基准，从 48 篇已发表论文的仓库中删除核心贡献，要求前沿智能体在五小时内补写并全面超越作者原代码。</description>
-      <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
-      <guid isPermaLink="true">http://bair.berkeley.edu/blog//2026/12/02/fcs2/</guid>
-      <source url="http://bair.berkeley.edu/blog//2026/12/02/fcs2/">BAIR：Berkeley AI Research Blog</source>
+      <title>Anthropic, OpenAI 等推动紧急升级到高级加密</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement</link>
+      <description>美国主要技术巨头的联盟正在呼吁各组织在其系统内迅速采用先进的加密标准,支持美国政府针对人工智能不断演变的威胁加强保护的指引。 联合声明由亚马逊、安特罗皮克、苹果公司、C公司发表。</description>
+      <pubDate>Thu, 03 Dec 2026 05:28:30 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement">The Verge AI</source>
     </item>
     <item>
-      <title>Addy Osmani：你的雄心才是 AI Agent 的真正瓶颈</title>
-      <link>https://x.com/addyosmani/status/2128026328871952420</link>
-      <description>Addy Osmani 发表长文，认为当下模型能力足以支撑比大多数人设定高 10 到 100 倍的目标，限制往往来自人和模型自身的保守预估。</description>
-      <pubDate>Wed, 02 Dec 2026 07:19:48 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/addyosmani/status/2128026328871952420</guid>
-      <source url="https://x.com/addyosmani/status/2128026328871952420">X：Addy Osmani (@addyosmani)</source>
+      <title>大克劳德人工智能黑盒...</title>
+      <link>https://www.youtube.com/watch?v=rQktQuQajV0</link>
+      <description>❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf https://github.com/anthropics/formal-math/tree/main/lattices 🙏 We would li</description>
+      <pubDate>Thu, 03 Dec 2026 09:52:34 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=rQktQuQajV0</guid>
+      <source url="https://www.youtube.com/watch?v=rQktQuQajV0">Two Minute Papers</source>
     </item>
     <item>
-      <title>刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了</title>
-      <link>https://www.qbitai.com/2026/12/514404.html</link>
-      <description>万亿参数，2200 Token/s</description>
-      <pubDate>Wed, 02 Dec 2026 06:22:10 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/514404.html</guid>
-      <source url="https://www.qbitai.com/2026/12/514404.html">量子位</source>
+      <title>刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系</title>
+      <link>https://www.ifanr.com/1698121?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>从 HTTP 全面转向 HTTPS 花了整整十余年时间，留给人类的时间不多了。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Thu, 03 Dec 2026 08:05:08 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1698121?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1698121?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
     </item>
     <item>
-      <title>OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型</title>
-      <link>https://www.qbitai.com/2026/12/514400.html</link>
-      <description>OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地</description>
-      <pubDate>Wed, 02 Dec 2026 06:04:44 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/514400.html</guid>
-      <source url="https://www.qbitai.com/2026/12/514400.html">量子位</source>
+      <title>有多少企业，其实根本没学会怎么用好 AI Coding？</title>
+      <link>http://www.geekpark.net/news/374844</link>
+      <description>作者｜Cynthia 编辑｜靖宇 如果要列一份最了解中国企业 AI 落地进展的人物榜单，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光，肯定算其中一个。 过去一年，他拜访了近 200 家企业。企业类型各不相同，但把 AI Coding 用进日常开发却是共同的默契。与此同时，他发现，几乎每家企业都困惑于相同的问题：工具买了，代码生成速度提上去了，为什么真实的业务交付效率没涨多少？AI Coding 真的为企业创造了价值了吗？什么是好的 AI Coding 实践？ 对阿里云来说，这也是他们当下最关心的核心命题。过去一年，在 AI 带动下，云服务市场几乎回到了 2018 年以前的增长速度。其中，A</description>
+      <pubDate>Thu, 03 Dec 2026 14:08:50 +0800</pubDate>
+      <guid isPermaLink="true">http://www.geekpark.net/news/374844</guid>
+      <source url="http://www.geekpark.net/news/374844">极客公园</source>
     </item>
     <item>
-      <title>问,学,自己试试,在AWS Re:Invention上的 OpenAI</title>
-      <link>https://www.youtube.com/shorts/45YGVZc8Rp4</link>
-      <description>请提问。 请在 AWS Re: Invention 上与 OpenAI 顾问进行接触。 https://openai.com/events/aws-reinvent/</description>
-      <pubDate>Wed, 02 Dec 2026 02:22:32 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/shorts/45YGVZc8Rp4</guid>
-      <source url="https://www.youtube.com/shorts/45YGVZc8Rp4">OpenAI</source>
+      <title>NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实</title>
+      <link>https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/</link>
+      <description>Latent Space 日报报道 NSA 要求美国国家安全系统的所有者和供应商立即加速迁移到后量子（PQ）密码，理由是前沿 AI 实验室私下披露的当今密码学发现；Cloudflare CEO Matthew Prince 称该警告与 Anthropic CIRG 格密码论文无关。</description>
+      <pubDate>Thu, 03 Dec 2026 06:03:43 +0000</pubDate>
+      <guid isPermaLink="true">https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/</guid>
+      <source url="https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/">Latent Space（RSS）</source>
     </item>
     <item>
-      <title>英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道</title>
-      <link>http://www.geekpark.net/news/374758</link>
-      <description>英伟达联手 SpaceX 开发太空计算平台，计划 2027 年发射 英伟达宣布与 SpaceX 达成合作，双方将基于 Vera Rubin NVL72 系统开发名为 Kyber Galaxy 的太空计算基础设施，计划于 2027 年通过 SpaceX 火箭发射，为航天产业构建新一代轨道计算平台。 Kyber Galaxy 搭载英伟达 Rubin GPU 和 36 颗 Vera CPU，通过 NVLink 技术互联，组成统一的加速计算系统。 搭载该系统的轨道数据中心将集成至 SpaceX 卫星，部署于近地轨道，完全依靠太阳能供电。为适应太空环境，该系统采用紧凑型无缆线设计，具备抗辐射及单粒子翻转</description>
-      <pubDate>Wed, 02 Dec 2026 08:26:51 +0800</pubDate>
-      <guid isPermaLink="true">http://www.geekpark.net/news/374758</guid>
-      <source url="http://www.geekpark.net/news/374758">极客公园</source>
+      <title>将语义控制中的单词检索从损伤语言模型中分离</title>
+      <link>https://arxiv.org/abs/2612.02466</link>
+      <description>语义痴呆症(SD)和语义痴呆症(SA)损害同样的语义任务,然而他们的临床标记是否揭示了失去的知识或无法获取的知识,仍然争论不休,因为自然损伤很少孤立一种功能。我们使用了这些标记。</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.02466</guid>
+      <source url="https://arxiv.org/abs/2612.02466">ArXiv NLP</source>
     </item>
     <item>
-      <title>Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文</title>
-      <link>https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/</link>
-      <description>Latent Space 的 AINews 期刊汇总 12 月 1 日动态。</description>
-      <pubDate>Wed, 02 Dec 2026 00:02:51 +0000</pubDate>
-      <guid isPermaLink="true">https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/</guid>
-      <source url="https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/">Latent Space（RSS）</source>
+      <title>DualBO: 多样性 - 注意候选者生成和语义 - 行为 组合 Bayesian优化以快速搜索</title>
+      <link>https://arxiv.org/abs/2612.02673</link>
+      <description>黑盒即时优化既受到生成候选人质量的限制,又受到候选人选择的可靠性的限制. 直接反射重写经常产生相似的本地变体,限制了Opi可用的搜索空间.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.02673</guid>
+      <source url="https://arxiv.org/abs/2612.02673">ArXiv NLP</source>
     </item>
     <item>
-      <title>OpenRouter 实测 RAG 与 CAG 在三种文档规模下的准确率和成本</title>
-      <link>https://openrouter.ai/blog/insights/rag-vs-cag/</link>
-      <description>OpenRouter 在 9K、66K、330K tokens 三档目录上用 40 个问题实测 RAG 与 CAG。</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://openrouter.ai/blog/insights/rag-vs-cag/</guid>
-      <source url="https://openrouter.ai/blog/insights/rag-vs-cag/">OpenRouter：Announcements（RSS）</source>
+      <title>在你回答之前想象:多回合对话的推论-时间规划</title>
+      <link>https://arxiv.org/abs/2612.02814</link>
+      <description>训练有素的RLHF语言模型通常在培训过程中优化单个响应的质量,并采用固定参数部署,而没有明确优化每个响应如何塑造随后的用户行为。</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.02814</guid>
+      <source url="https://arxiv.org/abs/2612.02814">ArXiv NLP</source>
     </item>
     <item>
-      <title>OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%</title>
-      <link>https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/</link>
-      <description>OpenRouter 测算其目录中 354 个付费文本模型的价格，截至 2026 年 11 月 16 日，中位价格为每百万输入 token $0.41、输出 $1.93；按真实流量加权后降至 $0.09/$0.50。</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/</guid>
-      <source url="https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/">OpenRouter：Announcements（RSS）</source>
+      <title>DR Tulu 2: 深层研究代理的模拟环境</title>
+      <link>https://arxiv.org/abs/2612.02821</link>
+      <description>面向Deep Research智能体的长视距强化学习(RL)具有规模挑战性。 重复的网络搜索API呼叫使得长时间推出的速度缓慢,成本昂贵,综合实体中心网络问题以外的现实任务仍然很困难。</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.02821</guid>
+      <source url="https://arxiv.org/abs/2612.02821">ArXiv NLP</source>
     </item>
     <item>
-      <title>Google将允许您选择退出人工智能培训,而不失去您的搜索历史</title>
-      <link>https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</link>
-      <description>Google正在推出一个新的设定,允许您在不关闭搜索历史的情况下, 屏蔽其人工智能模型的活动培训, 正如TechCrunch早些时候所报道的那样。 这是今年早些时候策略变化的逆转, 它要求您关闭“搜索服务历史 ” 。</description>
-      <pubDate>Tue, 01 Dec 2026 17:15:33 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</guid>
-      <source url="https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history">The Verge AI</source>
+      <title>Coh-Metrix for German: 一个多层次文本分析资源的开发、验证和跨语言评价</title>
+      <link>https://arxiv.org/abs/2612.02824</link>
+      <description>计算文本分析需要语言计量工具,其有效性、可解释性和跨语言可比性可以系统评估。</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.02824</guid>
+      <source url="https://arxiv.org/abs/2612.02824">ArXiv NLP</source>
     </item>
     <item>
-      <title>Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型</title>
-      <link>https://x.com/ArtificialAnlys/status/2127880592868229498</link>
-      <description>Artificial Analysis 评测 Amazon Ergo，其在 Intelligence Index v5.0.2 得 38 分，领先美国开放权重模型 Inkling 2 Small（31）和 Muse Spark Open（25），与专有模型 GPT-6.1 Terra（medium）持平。</description>
-      <pubDate>Tue, 01 Dec 2026 21:40:42 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2127880592868229498</guid>
-      <source url="https://x.com/ArtificialAnlys/status/2127880592868229498">X：Artificial Analysis (@ArtificialAnlys)</source>
+      <title>入职要老板审批，上班是个「e 人」，豆包工作 AI 同事让我们离不开了</title>
+      <link>https://www.ifanr.com/1698035?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>编辑部的活现在都让它揽下来了#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Thu, 03 Dec 2026 04:41:31 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1698035?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1698035?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
     </item>
     <item>
-      <title>代码云更新</title>
-      <link>https://www.youtube.com/watch?v=LmvFi7__9fc</link>
-      <description>Codex 现在可以在 Codex Cloud 中使用浏览器和桌面来构建和测试特性或复制bug。通过私人预览链接或连接到 SSH 上来尝试应用。在默认环境中启动而不重播,或者创建一个带有 GitHub 或 GitLab repo 的环境 。</description>
-      <pubDate>Tue, 01 Dec 2026 21:29:07 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=LmvFi7__9fc</guid>
-      <source url="https://www.youtube.com/watch?v=LmvFi7__9fc">OpenAI</source>
+      <title>在 AWS 的 OpenAI 中,</title>
+      <link>https://www.youtube.com/shorts/4WYkWDsXSRI</link>
+      <description>Good company. 有很多话要说. 继续数小时后在 AWS re: Invention. https://openai.com/events/aws-reinvent/上进行交谈.</description>
+      <pubDate>Thu, 03 Dec 2026 02:47:25 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/4WYkWDsXSRI</guid>
+      <source url="https://www.youtube.com/shorts/4WYkWDsXSRI">OpenAI</source>
     </item>
     <item>
-      <title>破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据</title>
-      <link>https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/</link>
-      <description>破产的 Character.AI 正拍卖约 2100 万美国账户数据，包括对话、IP 地址、位置元数据和内部风险评分，目前唯一已披露买家为出价 1000 万美元的匿名 Smirks and Pangs Acquisition LLC。</description>
-      <pubDate>Tue, 01 Dec 2026 21:21:29 +0000</pubDate>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/</guid>
-      <source url="https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/">TechCrunch：AI（RSS）</source>
+      <title>ChatGPT 四岁了，OpenAI 却迎来最糟糕的一年</title>
+      <link>https://www.ifanr.com/1697716?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>OpenAI 需要再创造一次 ChatGPT#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Thu, 03 Dec 2026 01:46:47 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1697716?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1697716?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
     </item>
     <item>
-      <title>Anthropic似乎准备结束隐私,</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped</link>
-      <description>数日以来,人工智能世界的谣言弥漫着 — — 不是关于中国间谍或大规模IPO的谣言,而是我们所知的互联网加密的结束。 高调评论家担心一个内部的Anthropic人工智能模型已经破解了2048位的RSA,这是一个对互联网平台至关重要的加密标准。</description>
-      <pubDate>Tue, 01 Dec 2026 16:07:43 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped">The Verge AI</source>
+      <title>带有代码的 Pico Cam 建筑</title>
+      <link>https://www.youtube.com/watch?v=RF7Tv4AF4tU</link>
+      <description>很快,Tiac Ching给了Pico Cam一个微小的浏览器,所以拍自拍感觉不那么尴尬。他向Gabriel Chua展示了他如何制作滤波拨号的声音:他录下了一次扫射,穿过梳子的牙齿,然后请Codex挑选点击点并更改他们的音响。 Sarah Perez, TechCrunch: https://techc</description>
+      <pubDate>Thu, 03 Dec 2026 01:06:40 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=RF7Tv4AF4tU</guid>
+      <source url="https://www.youtube.com/watch?v=RF7Tv4AF4tU">OpenAI</source>
     </item>
     <item>
-      <title>Google计划「彻底转变」,</title>
-      <link>https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report</link>
-      <description>Google计划把Search变成一个了解你兴趣并能代表你采取行动的"个人知识智能体",根据Business Insider的一份报告. Google在一份概述2027年及以后计划的内部路线图中,据说Google Search头目Liz Reid表示她想"从根本上说".</description>
-      <pubDate>Tue, 01 Dec 2026 15:45:10 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report</guid>
-      <source url="https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report">The Verge AI</source>
+      <title>「豆包版 Vision Pro」发布，能超越苹果吗？</title>
+      <link>https://www.ifanr.com/1697756?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>戴字节眼镜，看 Seedance 短剧#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Thu, 03 Dec 2026 01:00:50 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1697756?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1697756?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
     </item>
     <item>
-      <title>The Information：OpenAI 预计今年现金消耗达 450 亿美元，比 2 月预测高出 80%</title>
-      <link>https://x.com/rohanpaul_ai/status/2127863965296595330</link>
-      <description>据 The Information 报道，OpenAI 现预计今年现金消耗 450 亿美元，比 2 月预测的 250 亿美元高出 80%。主要驱动是到 2030 年约 7500 亿美元的计算支出计划，以及 Jalapeno 定制芯片和一款消费设备；营收也在增长，2026 年预测 350 亿美元，2027 年约 1050 亿美元。</description>
-      <pubDate>Tue, 01 Dec 2026 20:34:37 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2127863965296595330</guid>
-      <source url="https://x.com/rohanpaul_ai/status/2127863965296595330">X：Rohan Paul (@rohanpaul_ai)</source>
+      <title>苹果折叠屏手机问题持续，维修零件短缺；DeepSeek 开源昇腾生产级推理代码；「手搓」入选年度流行语｜极客早知道</title>
+      <link>http://www.geekpark.net/news/374816</link>
+      <description>DeepSeek 开源昇腾生产级推理代码，已承接实际用户流量 12 月 2 日消息，DeepSeek 宣布开源 DeepInfer 在华为昇腾平台上的生产级推理代码。此次更新覆盖算子优化、通信与内存管理、任务调度等环节。公司表示，这套方案已经在生产环境中承接 DeepSeek V4.1 Flash 的大规模用户流量，希望帮助其他团队加快国产算力部署。 根据 DeepSeek 披露的线上数据，在指定昇腾机型、平均输入约 9.84 万 Token 的条件下，首字响应时间的中位数为 277 毫秒，单路输出速度约为每秒 138 个 Token。这些指标对应其公布的具体运行条件。 报道同时指出，本次开放</description>
+      <pubDate>Thu, 03 Dec 2026 08:49:32 +0800</pubDate>
+      <guid isPermaLink="true">http://www.geekpark.net/news/374816</guid>
+      <source url="http://www.geekpark.net/news/374816">极客公园</source>
     </item>
     <item>
       <title>在Quadrilion的 " 盒子中的研究实验室 " 内</title>
-      <link>https://www.youtube.com/watch?v=rpBDJkxxut8</link>
+      <link>https://www.youtube.com/watch?v=oAZtaKR4Ws4</link>
       <description>Quadrilion的研究智能体已经运行实验了一个多月,并找到新的洞察力直到最后一天。 E CEO Chi展示了Qualia如何使用OpenAI模型来建议实验,以及其智能体如何分享他们所学的东西来决定下一步要尝试什么。</description>
-      <pubDate>Tue, 01 Dec 2026 20:14:44 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=rpBDJkxxut8</guid>
-      <source url="https://www.youtube.com/watch?v=rpBDJkxxut8">OpenAI</source>
+      <pubDate>Wed, 02 Dec 2026 23:49:37 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=oAZtaKR4Ws4</guid>
+      <source url="https://www.youtube.com/watch?v=oAZtaKR4Ws4">OpenAI</source>
     </item>
     <item>
-      <title>来自AWS的你好,Re:Invent QQ</title>
-      <link>https://www.youtube.com/shorts/rO0NibB0lS4</link>
-      <description>(原始内容存档于2017-09-22). Explain. News. https://openai.com/events/aws-reinvent.</description>
-      <pubDate>Tue, 01 Dec 2026 19:33:32 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/shorts/rO0NibB0lS4</guid>
-      <source url="https://www.youtube.com/shorts/rO0NibB0lS4">OpenAI</source>
+      <title>派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等</title>
+      <link>https://sspai.com/post/119930</link>
+      <description>OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。查看全文</description>
+      <pubDate>Thu, 03 Dec 2026 07:35:33 +0800</pubDate>
+      <guid isPermaLink="true">https://sspai.com/post/119930</guid>
+      <source url="https://sspai.com/post/119930">少数派</source>
     </item>
     <item>
-      <title>Muse Charm本周推出,</title>
-      <link>https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date</link>
-      <description>Meta透露,它的Muse Charm人工智能装置花费了299美元,现在你可以通过询问你的Muse人工智能代理人来订购它。据Bloomberg说,它将于星期四在Meta的商店里推出。Muse Charm是一个小装置,它有一个屏幕,类似于一个以人工智能为重点的Tamagotchi。</description>
-      <pubDate>Tue, 01 Dec 2026 12:34:13 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date</guid>
-      <source url="https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date">The Verge AI</source>
+      <title>Gemini 任务代办功能免费扩展至 184 个国家和地区</title>
+      <link>https://x.com/joshwoodward/status/2128229982975689048</link>
+      <description>Google Labs VP Josh Woodward 宣布 Gemini 的任务代办能力新增覆盖 184 个国家和地区并免费开放，过去 15 天从 6 个国家/地区扩展到 184 个。他表示多数人仍把 AI 当问答机器，建议把任务交给 Gemini 在后台充当个人助理以省时省钱。</description>
+      <pubDate>Wed, 02 Dec 2026 20:49:03 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/joshwoodward/status/2128229982975689048</guid>
+      <source url="https://x.com/joshwoodward/status/2128229982975689048">X：Josh Woodward (@joshwoodward, Google Labs VP)</source>
     </item>
     <item>
-      <title>CellGemma:模拟细胞如何应对毒品</title>
-      <link>https://www.youtube.com/watch?v=OMJP67YRNXc</link>
-      <description>从受孕到批准服用新药物需要10至15年,耗资超过10亿美元. CellGemma是一个开放式人工智能模型,模拟细胞如何在硅酸盐中应对药物和其他生物扰动,将几个月的身体试验和误差转化为一个单一的GPU上的小时.</description>
-      <pubDate>Tue, 01 Dec 2026 17:05:42 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=OMJP67YRNXc</guid>
-      <source url="https://www.youtube.com/watch?v=OMJP67YRNXc">DeepMind</source>
+      <title>用 Codex 解开你的创造力</title>
+      <link>https://www.youtube.com/watch?v=NXDwvNO4_HI</link>
+      <description>当Chad Nelson提出一个想法时,他喜欢向人们展示一个工作原型。最近,OpenAI的创意专家一直在用Codex构建这些原型。在与OpenAI的DX主管Romain Huet的谈话中,乍得分享了他如何使用Codex来构建参与经验,以及P是如何构建的。</description>
+      <pubDate>Wed, 02 Dec 2026 20:42:54 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=NXDwvNO4_HI</guid>
+      <source url="https://www.youtube.com/watch?v=NXDwvNO4_HI">OpenAI</source>
     </item>
   </channel>
 </rss>
