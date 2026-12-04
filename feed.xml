@@ -5,8 +5,88 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 16:54:52 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:50:56 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标</title>
+      <link>https://www.ithome.com/1/037/328.htm</link>
+      <description>彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。</description>
+      <pubDate>Fri, 04 Dec 2026 23:11:04 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ithome.com/1/037/328.htm</guid>
+      <source url="https://www.ithome.com/1/037/328.htm">IT之家·人工智能</source>
+    </item>
+    <item>
+      <title>Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上</title>
+      <link>https://x.com/adocomplete/status/2128985231051120656</link>
+      <description>Ado Kukic 介绍 Claude 上下文管理的两行改动：添加 tool_search_tool_bm25_20251119（自然语言查询）或其 regex 变体，并对很少用的工具设置 defer_loading: true。</description>
+      <pubDate>Fri, 04 Dec 2026 22:50:08 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/adocomplete/status/2128985231051120656</guid>
+      <source url="https://x.com/adocomplete/status/2128985231051120656">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</source>
+    </item>
+    <item>
+      <title>GoDaddy 如何在 OpenAI 天亮时显示安全性</title>
+      <link>https://www.youtube.com/shorts/v_8JKG3rwQc</link>
+      <description>“以我们前进的速度扩大安全范围是不可能的。 ”Godaddy CISO Sarath Geithakumar分享了他的团队如何利用人工智能来帮助安全跟上产品开发的步伐,从产品设计和威胁模型到代码审查和自动渗透测试。</description>
+      <pubDate>Fri, 04 Dec 2026 22:31:42 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/v_8JKG3rwQc</guid>
+      <source url="https://www.youtube.com/shorts/v_8JKG3rwQc">OpenAI</source>
+    </item>
+    <item>
+      <title>SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH</title>
+      <link>https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things</link>
+      <description>SemiAnalysis 分析美国对华芯片政策升级，指出中美贸易统计存在巨大缺口，中国自马来西亚、印尼等地进口的服务器 ASP 高达 35-45 万美元，显示 AI 芯片经中间国家和地区流入规模可观。文章梳理 BIS 临时最终规则、RASA 与 MATCH 等政策走向及中方反制路径。</description>
+      <pubDate>Fri, 04 Dec 2026 22:19:30 +0000</pubDate>
+      <guid isPermaLink="true">https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things</guid>
+      <source url="https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things">SemiAnalysis</source>
+    </item>
+    <item>
+      <title>Amazon 发布 Chronos-3：用自然语言引导时间序列预测</title>
+      <link>https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language</link>
+      <description>Amazon 发布 Chronos-3 时间序列基础模型，首次支持用自然语言上下文引导预测。Chronos-3 (Large) 在 fev-bench、GIFT-Eval 和 TIME 三个基准上排名第一，Base 版在 90% 任务上比 Chronos-2 更准，提供 Tiny 到 Large 五个尺寸。</description>
+      <pubDate>Fri, 04 Dec 2026 21:43:06 +0000</pubDate>
+      <guid isPermaLink="true">https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language</guid>
+      <source url="https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language">Amazon Science（RSS）</source>
+    </item>
+    <item>
+      <title>Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半</title>
+      <link>https://x.com/ArtificialAnlys/status/2128949346867843393</link>
+      <description>Artificial Analysis 评测显示 MiniMax M4 在 Intelligence Index 得 47 分，较 M3 的 19 分提升 28 分，追平 Kimi K3.1 Pro (max)，为两家中国实验室模型中的最高分。</description>
+      <pubDate>Fri, 04 Dec 2026 20:27:32 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2128949346867843393</guid>
+      <source url="https://x.com/ArtificialAnlys/status/2128949346867843393">X：Artificial Analysis (@ArtificialAnlys)</source>
+    </item>
+    <item>
+      <title>Anthropic 员工讲解 Claude Code prompt hook 的配置与用法</title>
+      <link>https://x.com/adocomplete/status/2128928384361394413</link>
+      <description>Anthropic 开发者关系的 Ado 分享 Claude Code 的 prompt hook 用法：当规则不是机械判断时，hook 输入加一句描述会发给一个小型 Claude 后台模型，返回 { ok, reason }。</description>
+      <pubDate>Fri, 04 Dec 2026 19:04:15 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/adocomplete/status/2128928384361394413</guid>
+      <source url="https://x.com/adocomplete/status/2128928384361394413">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</source>
+    </item>
+    <item>
+      <title>纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数</title>
+      <link>https://x.com/satyanadella/status/2128913324612219128</link>
+      <description>Satya Nadella 宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数，在受测编码智能体中质量最高，单任务成本最多低 67%。引用的评测显示其在 Claude Code CLI 中得分 60、每任务成本 $4.13，Token 用量 7.7M 约为 Claude Opus 5.5（max）15.9M 的一半，并通过多模型家族编排请求。</description>
+      <pubDate>Fri, 04 Dec 2026 18:04:24 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/satyanadella/status/2128913324612219128</guid>
+      <source url="https://x.com/satyanadella/status/2128913324612219128">X：Satya Nadella (@satyanadella)</source>
+    </item>
+    <item>
+      <title>从点开始</title>
+      <link>https://www.youtube.com/watch?v=HyOg_PdrvGg</link>
+      <description>见见您的点,一个在ChatGPT的主动助手,他在聊天间工作,学习你喜欢做什么事情,并在需要你注意的时候检查。在这段视频中,我们将告诉你如何设置和个性化你的点,连接你的电子邮件和日历,并交出你的第一项任务。</description>
+      <pubDate>Fri, 04 Dec 2026 18:00:05 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=HyOg_PdrvGg</guid>
+      <source url="https://www.youtube.com/watch?v=HyOg_PdrvGg">OpenAI</source>
+    </item>
+    <item>
+      <title>Comfy Agent 正式登陆 ComfyUI Desktop 本地版</title>
+      <link>https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop</link>
+      <description>Comfy 官方宣布 Comfy Agent 现已在本地 ComfyUI Desktop 上线，与 Comfy Cloud 使用同一智能体，可基于本地 GPU、模型和自定义节点构建并运行工作流。</description>
+      <pubDate>Fri, 04 Dec 2026 16:35:14 +0000</pubDate>
+      <guid isPermaLink="true">https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop</guid>
+      <source url="https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop">Comfy Blog</source>
+    </item>
     <item>
       <title>GoDaddy 如何在 OpenAI 天亮时显示安全性</title>
       <link>https://www.youtube.com/watch?v=82q_tzFR-BI</link>
@@ -34,18 +114,10 @@
     <item>
       <title>使用“自动人工智能工具”入侵门牌系统。</title>
       <link>https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach</link>
-      <description>DoorDash披露了一个数据漏洞,在11月被网络攻击击中后暴露了用户的地址和联系信息。 根据DoorDash发布的通知,黑客使用自动人工智能工具访问其系统,已经披露了信息的用户b</description>
+      <description>DoorDash披露了一个数据漏洞,在11月遭到网络攻击后暴露了用户的地址和联系信息. 根据DoorDash发布的通知,黑客使用"自动人工智能工具"访问其系统,而已经披露信息的用户已经</description>
       <pubDate>Fri, 04 Dec 2026 08:57:34 -0500</pubDate>
       <guid isPermaLink="true">https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach</guid>
       <source url="https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach">The Verge AI</source>
-    </item>
-    <item>
-      <title>MiniMax 发布 M4：2.74T 总参数、66B 激活、100 万 token 上下文</title>
-      <link>https://www.minimax.io/blog/m4</link>
-      <description>MiniMax 发布 MiniMax M4，总参数 2.74 万亿、每 token 激活 660 亿、上下文窗口 100 万 token，官方称其在编码、领域知识、RSI、芯片设计等多个任务上处于中国和开源模型的智能前沿。</description>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.minimax.io/blog/m4</guid>
-      <source url="https://www.minimax.io/blog/m4">MiniMax：Blog（网页）</source>
     </item>
     <item>
       <title>人工智能视频现在可以重新塑造现实,</title>
@@ -80,22 +152,6 @@
       <source url="https://www.youtube.com/watch?v=la8wDFOcAbM">OpenAI</source>
     </item>
     <item>
-      <title>连接工具到您的站点 QQ 开始使用 ChatGPT 站点 ~ Ep. 3</title>
-      <link>https://www.youtube.com/watch?v=Y0TCFh57s2A</link>
-      <description>Site 连接到另一个工具时, 谁的账户会用到 ? 我们用自己的连接将 Frede 付款、 HubSpot 交易和 Linear 里程碑带入一个仪表盘。 然后切换角色。 如果您正在提交设计请求, 我们教你如何连接自己的 Slack 账户并审查 。</description>
-      <pubDate>Fri, 04 Dec 2026 07:00:26 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=Y0TCFh57s2A</guid>
-      <source url="https://www.youtube.com/watch?v=Y0TCFh57s2A">OpenAI</source>
-    </item>
-    <item>
-      <title>将人工智能添加到您的网站 QQ 开始使用 ChatGPT 网站 ~ Ep.</title>
-      <link>https://www.youtube.com/watch?v=7WAElql7uJM</link>
-      <description>迄今为止,我们用人工智能来构建一个网站。如果你想在网站本身使用人工智能,怎么办?我们用一个聚会照片亭作为例子:上传一张照片,获得自己漫画书的肖像。我们将告诉你如何从OpenAI API开始,如何选择一个模型,以及API的收费方式如何区别于</description>
-      <pubDate>Fri, 04 Dec 2026 07:00:15 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=7WAElql7uJM</guid>
-      <source url="https://www.youtube.com/watch?v=7WAElql7uJM">OpenAI</source>
-    </item>
-    <item>
       <title>奥特曼马斯克握手言和！Grok Build重获全系GPT-6</title>
       <link>https://www.qbitai.com/2026/12/515018.html</link>
       <description></description>
@@ -110,62 +166,6 @@
       <pubDate>Fri, 04 Dec 2026 06:30:35 +0000</pubDate>
       <guid isPermaLink="true">https://www.qbitai.com/2026/12/514978.html</guid>
       <source url="https://www.qbitai.com/2026/12/514978.html">量子位</source>
-    </item>
-    <item>
-      <title>人工智能中的知识压缩和再利用以及人类对数学的贡献</title>
-      <link>https://arxiv.org/abs/2612.04372</link>
-      <description>科学是累积的。因此,目前人工智能代理产生的大量成果只有在有效地压缩知识以用于以后的工作的情况下,才对科学的进步有用。</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.04372</guid>
-      <source url="https://arxiv.org/abs/2612.04372">ArXiv AI</source>
-    </item>
-    <item>
-      <title>万能对齐:必须牺牲什么?</title>
-      <link>https://arxiv.org/abs/2612.04420</link>
-      <description>人工智能的组合通常被设定为一个固定目标:人工智能系统学习人们想要的,然后优化它。 当人工智能代理服务于多个利害关系方,相互互动,并影响他们的偏好时,这种组合就会崩溃。</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.04420</guid>
-      <source url="https://arxiv.org/abs/2612.04420">ArXiv AI</source>
-    </item>
-    <item>
-      <title>SKILLLTEDE: 管理十美分机器学习平台代理 具有进化技能</title>
-      <link>https://arxiv.org/abs/2612.04441</link>
-      <description>在Tencent,一个大型语言模型(LLM)代理器在企业机器学习(ML)平台上实现培训、评价和部署工作流程的自动化。其技能编码可重复使用的任务程序必须不断适应不断发展的工具,重回</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.04441</guid>
-      <source url="https://arxiv.org/abs/2612.04441">ArXiv AI</source>
-    </item>
-    <item>
-      <title>ORGWorld:将人工智能代理作为现实公司环境合作者的基准</title>
-      <link>https://arxiv.org/abs/2612.04464</link>
-      <description>一个代理人能否在没有监督的情况下正确开展全天的组织工作?这种工作需要代理人推断义务,随着条件的变化重新安排正在进行的工作的优先次序,并在时间限制下与同事协调。</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.04464</guid>
-      <source url="https://arxiv.org/abs/2612.04464">ArXiv AI</source>
-    </item>
-    <item>
-      <title>标记输出: 安全限制代理工具, 不过度重复或虚假承诺</title>
-      <link>https://arxiv.org/abs/2612.04470</link>
-      <description>人工智能代理经常在限定的会话中运行,一些工具必须停留在其中,比如没有内存或只读模式的临时聊天。在提示中禁用一个附加工具往往会让模型拒绝无害的请求或拨打它。 Silently hidei</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.04470</guid>
-      <source url="https://arxiv.org/abs/2612.04470">ArXiv AI</source>
-    </item>
-    <item>
-      <title>AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题</title>
-      <link>https://www.qbitai.com/2026/12/514926.html</link>
-      <description>AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图</description>
-      <pubDate>Fri, 04 Dec 2026 03:57:24 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/514926.html</guid>
-      <source url="https://www.qbitai.com/2026/12/514926.html">量子位</source>
-    </item>
-    <item>
-      <title>腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver</title>
-      <link>https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A</link>
-      <description>腾讯混元发布 Hy4，开放模型权重，并公开 140 道数学开放问题评测集 HYM140 中 52 道解出题目的全部原始思维链轨迹，同时开源多智能体证明系统 HyProver。评测中 GPT-6.1 Sol 以 59.3% 的单次通过率和每题 1.55 美元成本领先，Hy4 通过率 26.4%、幻觉率 9.5%，并解决了 Hammer 1961 年提出的两点源定向 X 射线凸体确定问题等开放难题。</description>
-      <pubDate>Fri, 04 Dec 2026 03:37:40 +0000</pubDate>
-      <guid isPermaLink="true">https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A</guid>
-      <source url="https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A">公众号：腾讯混元</source>
     </item>
   </channel>
 </rss>
