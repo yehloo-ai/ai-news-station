@@ -5,8 +5,40 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 23:50:56 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:30:56 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了</title>
+      <link>https://www.ifanr.com/1698821?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Sat, 05 Dec 2026 04:00:48 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1698821?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1698821?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>用了 AI 之后，我变得不幸福了</title>
+      <link>https://www.ifanr.com/1698631?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>年轻人的 AI 困境#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Sat, 05 Dec 2026 02:03:35 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1698631?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1698631?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查</title>
+      <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
+      <description>英伟达错过向SEC提交10-Q季报的常规期限，CFO Colette Kress提交延迟申报通知申请延期，预计在5天宽限期内即12月9日前提交。通知披露公司正在调查高管关系及出口管制合规问题，并承认财务报告内部控制存在'重大缺陷'，原因是高管未能营造适当的'高层基调'。公司表示将重新评估中国台湾地区受控产品的出货合规性，并复查近期美国国会听证会后的相关披露。</description>
+      <pubDate>Sat, 05 Dec 2026 01:29:08 +0000</pubDate>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</guid>
+      <source url="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/">TechCrunch：AI（RSS）</source>
+    </item>
+    <item>
+      <title>Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密</title>
+      <link>https://replit.com/blog/encryption-y2k-moment</link>
+      <description>Replit CTO Luis Héctor Chávez 撰文回应 NSA 等机构 12 月 2 日的警示：AI 实验室的发现可能使量子计算机破解非对称加密的时间提前到 2027 至 2028 年。Replit 已在上周末将平台上所有发布应用切换为支持后量子加密混合密钥交换，用户无需自行操作，接下来将升级其余内部系统，安全扫描器也将自动检测并修复所建应用中的弱加密。</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://replit.com/blog/encryption-y2k-moment</guid>
+      <source url="https://replit.com/blog/encryption-y2k-moment">Replit：Blog（RSS）</source>
+    </item>
     <item>
       <title>OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标</title>
       <link>https://www.ithome.com/1/037/328.htm</link>
@@ -32,9 +64,9 @@
       <source url="https://www.youtube.com/shorts/v_8JKG3rwQc">OpenAI</source>
     </item>
     <item>
-      <title>SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH</title>
+      <title>SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据</title>
       <link>https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things</link>
-      <description>SemiAnalysis 分析美国对华芯片政策升级，指出中美贸易统计存在巨大缺口，中国自马来西亚、印尼等地进口的服务器 ASP 高达 35-45 万美元，显示 AI 芯片经中间国家和地区流入规模可观。文章梳理 BIS 临时最终规则、RASA 与 MATCH 等政策走向及中方反制路径。</description>
+      <description>SemiAnalysis 长文分析美国对华 AI 芯片政策升级，指出贸易统计显示经马来西亚、印尼中转的 AI 芯片走私规模巨大，中国自中国台湾地区进口服务器价值报为台湾地区出口的 75 倍，隐含 ASP 达 35 万至 45 万美元。</description>
       <pubDate>Fri, 04 Dec 2026 22:19:30 +0000</pubDate>
       <guid isPermaLink="true">https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things</guid>
       <source url="https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things">SemiAnalysis</source>
@@ -134,38 +166,6 @@
       <pubDate>Fri, 04 Dec 2026 11:23:35 +0000</pubDate>
       <guid isPermaLink="true">https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/</guid>
       <source url="https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/">The Decoder：AI News（RSS）</source>
-    </item>
-    <item>
-      <title>AI 已经能「开盒」所有人</title>
-      <link>https://www.ifanr.com/1698594?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>AI 已经不知不觉中，改变了人类社会里太多的规则#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Fri, 04 Dec 2026 08:48:03 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1698594?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1698594?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>构建网站 其他人可以使用 QQ 启动 ChatGPT 网站 \ Ep. 2</title>
-      <link>https://www.youtube.com/watch?v=la8wDFOcAbM</link>
-      <description>如果您将番茄从手机上的购物列表中勾选出来, 您的家人会怎样看待变化? 我们将使用餐饮计程器向您展示一个网站如何存储该列表, 并随时更新该列表。 我们也走过如何选择谁可以使用您的网站以及谁可以编辑该列表 。 00: 00 a game</description>
-      <pubDate>Fri, 04 Dec 2026 07:00:38 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=la8wDFOcAbM</guid>
-      <source url="https://www.youtube.com/watch?v=la8wDFOcAbM">OpenAI</source>
-    </item>
-    <item>
-      <title>奥特曼马斯克握手言和！Grok Build重获全系GPT-6</title>
-      <link>https://www.qbitai.com/2026/12/515018.html</link>
-      <description></description>
-      <pubDate>Fri, 04 Dec 2026 06:37:47 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515018.html</guid>
-      <source url="https://www.qbitai.com/2026/12/515018.html">量子位</source>
-    </item>
-    <item>
-      <title>豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样</title>
-      <link>https://www.qbitai.com/2026/12/514978.html</link>
-      <description>全组共用一个AI同事，超丝滑！</description>
-      <pubDate>Fri, 04 Dec 2026 06:30:35 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/514978.html</guid>
-      <source url="https://www.qbitai.com/2026/12/514978.html">量子位</source>
     </item>
   </channel>
 </rss>
