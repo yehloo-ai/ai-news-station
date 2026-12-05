@@ -5,8 +5,16 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 17:05:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:08:49 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI和Anthropic在互联网密码学中发现了“弱点”</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</link>
+      <description>OpenAI和Anthropic发表了一份联合声明,表示他们已经单独找出了作为互联网安全基础的密码学中的缺陷。 这些缺陷被烤进我们目前的密码学系统的数学中。</description>
+      <pubDate>Sat, 05 Dec 2026 14:49:32 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography">The Verge AI</source>
+    </item>
     <item>
       <title>如何训练你的机器人,与奥德赛CEO奥利弗·卡梅伦</title>
       <link>https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</link>
@@ -158,14 +166,6 @@
       <pubDate>Fri, 04 Dec 2026 20:27:32 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2128949346867843393</guid>
       <source url="https://x.com/ArtificialAnlys/status/2128949346867843393">X：Artificial Analysis (@ArtificialAnlys)</source>
-    </item>
-    <item>
-      <title>Anthropic 员工讲解 Claude Code prompt hook 的配置与用法</title>
-      <link>https://x.com/adocomplete/status/2128928384361394413</link>
-      <description>Anthropic 开发者关系的 Ado 分享 Claude Code 的 prompt hook 用法：当规则不是机械判断时，hook 输入加一句描述会发给一个小型 Claude 后台模型，返回 { ok, reason }。</description>
-      <pubDate>Fri, 04 Dec 2026 19:04:15 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/adocomplete/status/2128928384361394413</guid>
-      <source url="https://x.com/adocomplete/status/2128928384361394413">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</source>
     </item>
   </channel>
 </rss>
