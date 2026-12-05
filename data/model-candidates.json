@@ -1799,5 +1799,50 @@
     "summary": "Apple 机器学习研究团队发布 FastFrames，一系列自回归视频扩散模型，在不牺牲质量的前提下实现交互级延迟。研究发现 VAE 解码和 KV cache 更新等常被视为固定实现的环节占端到端推理延迟一半以上，作者用轻量替代方案替换它们。",
     "sourceUrl": "https://machinelearning.apple.com/research/fastframes-video-generation",
     "sourceName": "Apple Machine Learning Research（RSS）"
+  },
+  {
+    "observedDate": "2026-12-05",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+    "summary": "阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。",
+    "sourceUrl": "https://huggingface.co/blog/qwen4",
+    "sourceName": "Hugging Face 官方团队博客"
+  },
+  {
+    "observedDate": "2026-12-05",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现",
+    "summary": "作者实测 MiniMax 新发布的旗舰大模型 M4，总参数 2.74T、激活参数 66B、上下文 100 万 Token，并将开源。其技术报告《MiniMax M4: 算力约束下的智能前沿》披露用华为昇腾 950DT 跑 2.74T 模型实现单芯片每秒 1589 Token 吞吐，依赖 MSA2 稀疏注意力和 MFlashKV 把部分显存需求转化为 SSD 存储。",
+    "sourceUrl": "https://mp.weixin.qq.com/s/qhlHNcKoivcWHxsMpLOyzA",
+    "sourceName": "公众号：数字生命卡兹克"
+  },
+  {
+    "observedDate": "2026-12-05",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
+    "summary": "Artificial Analysis 评测显示 MiniMax M4 在 Intelligence Index 得 47 分，较 M3 的 19 分提升 28 分，追平 Kimi K3.1 Pro (max)，为两家中国实验室模型中的最高分。",
+    "sourceUrl": "https://x.com/ArtificialAnlys/status/2128949346867843393",
+    "sourceName": "X：Artificial Analysis (@ArtificialAnlys)"
+  },
+  {
+    "observedDate": "2026-12-05",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
+    "summary": "Unsloth 宣布 Qwen4-35B-A3B 可通过 Unsloth Dynamic GGUF 在 18GB 内存上本地运行，并上传了 MLX 量化，支持经 Unsloth Desktop 自动 offload。引用的 Qwen 官方内容称该模型为 35B 总参数、3B 激活的原生多模态 MoE，1M token 原生上下文，Apache 2.0 开源。图中列出 UD-IQ1_S 9.3GB ",
+    "sourceUrl": "https://x.com/UnslothAI/status/2128672937003917660",
+    "sourceName": "X：Unsloth (@UnslothAI)"
+  },
+  {
+    "observedDate": "2026-12-05",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver",
+    "summary": "腾讯混元发布 Hy4，开放模型权重，并公开 140 道数学开放问题评测集 HYM140 中 52 道解出题目的全部原始思维链轨迹，同时开源多智能体证明系统 HyProver。评测中 GPT-6.1 Sol 以 59.3% 的单次通过率和每题 1.55 美元成本领先，Hy4 通过率 26.4%、幻觉率 9.5%，并解决了 Hammer 1961 年提出的两点源定向 X 射线凸体确定问题等开放难题。",
+    "sourceUrl": "https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A",
+    "sourceName": "公众号：腾讯混元"
   }
 ]
