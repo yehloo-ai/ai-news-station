@@ -5,8 +5,32 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 23:08:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:53:48 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元</title>
+      <link>http://www.geekpark.net/news/374941</link>
+      <description>Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学 12 月 6 日消息，Anthropic 和 OpenAI 两大 AI 公司于当地时间 12 月 5 日共同发布了一份声明，介绍了密码学领域的最新进展。 声明称，在最近几个月里，Anthropic 和 OpenAI 的研究人员在测试一些尚未发布的模型时，分别发现一些用于保护互联网安全的加密算法中存在漏洞。这些漏洞存在于底层数学算法中，而且这些漏洞一直都存在。不过，这些发现并不会影响 NIST（美国国家标准与技术研究院）提出的后量子计算标准，也不会对公众造成直接的威胁。 Anthr</description>
+      <pubDate>Sun, 06 Dec 2026 08:38:58 +0800</pubDate>
+      <guid isPermaLink="true">http://www.geekpark.net/news/374941</guid>
+      <source url="http://www.geekpark.net/news/374941">极客公园</source>
+    </item>
+    <item>
+      <title>Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude</title>
+      <link>https://x.com/adocomplete/status/2129365260142551501</link>
+      <description>Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。用户只要要求一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整，全程无需接触 API key，也不需要任何托管。</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:14 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/adocomplete/status/2129365260142551501</guid>
+      <source url="https://x.com/adocomplete/status/2129365260142551501">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</source>
+    </item>
+    <item>
+      <title>刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁</title>
+      <link>https://www.ifanr.com/1698991?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>人类原本为量子计算时代准备的安全方案，如今也因为 AI 的到来，不得不提前启用。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Sat, 05 Dec 2026 23:42:33 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1698991?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1698991?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
     <item>
       <title>OpenAI和Anthropic在互联网密码学中发现了“弱点”</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</link>
@@ -14,6 +38,14 @@
       <pubDate>Sat, 05 Dec 2026 14:49:32 -0500</pubDate>
       <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</guid>
       <source url="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography">The Verge AI</source>
+    </item>
+    <item>
+      <title>François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全</title>
+      <link>https://x.com/fchollet/status/2129285542634570186</link>
+      <description>François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。</description>
+      <pubDate>Sat, 05 Dec 2026 18:43:28 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/fchollet/status/2129285542634570186</guid>
+      <source url="https://x.com/fchollet/status/2129285542634570186">X：Francois Chollet (@fchollet)</source>
     </item>
     <item>
       <title>如何训练你的机器人,与奥德赛CEO奥利弗·卡梅伦</title>
@@ -134,38 +166,6 @@
       <pubDate>Fri, 04 Dec 2026 22:50:08 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/adocomplete/status/2128985231051120656</guid>
       <source url="https://x.com/adocomplete/status/2128985231051120656">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</source>
-    </item>
-    <item>
-      <title>GoDaddy 如何在 OpenAI 天亮时显示安全性</title>
-      <link>https://www.youtube.com/shorts/v_8JKG3rwQc</link>
-      <description>“以我们前进的速度扩大安全范围是不可能的。 ”Godaddy CISO Sarath Geithakumar分享了他的团队如何利用人工智能来帮助安全跟上产品开发的步伐,从产品设计和威胁模型到代码审查和自动渗透测试。</description>
-      <pubDate>Fri, 04 Dec 2026 22:31:42 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/shorts/v_8JKG3rwQc</guid>
-      <source url="https://www.youtube.com/shorts/v_8JKG3rwQc">OpenAI</source>
-    </item>
-    <item>
-      <title>SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据</title>
-      <link>https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things</link>
-      <description>SemiAnalysis 长文分析美国对华 AI 芯片政策升级，指出贸易统计显示经马来西亚、印尼中转的 AI 芯片走私规模巨大，中国自中国台湾地区进口服务器价值报为台湾地区出口的 75 倍，隐含 ASP 达 35 万至 45 万美元。</description>
-      <pubDate>Fri, 04 Dec 2026 22:19:30 +0000</pubDate>
-      <guid isPermaLink="true">https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things</guid>
-      <source url="https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things">SemiAnalysis</source>
-    </item>
-    <item>
-      <title>Amazon 发布 Chronos-3：用自然语言引导时间序列预测</title>
-      <link>https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language</link>
-      <description>Amazon 发布 Chronos-3 时间序列基础模型，首次支持用自然语言上下文引导预测。Chronos-3 (Large) 在 fev-bench、GIFT-Eval 和 TIME 三个基准上排名第一，Base 版在 90% 任务上比 Chronos-2 更准，提供 Tiny 到 Large 五个尺寸。</description>
-      <pubDate>Fri, 04 Dec 2026 21:43:06 +0000</pubDate>
-      <guid isPermaLink="true">https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language</guid>
-      <source url="https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language">Amazon Science（RSS）</source>
-    </item>
-    <item>
-      <title>Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半</title>
-      <link>https://x.com/ArtificialAnlys/status/2128949346867843393</link>
-      <description>Artificial Analysis 评测显示 MiniMax M4 在 Intelligence Index 得 47 分，较 M3 的 19 分提升 28 分，追平 Kimi K3.1 Pro (max)，为两家中国实验室模型中的最高分。</description>
-      <pubDate>Fri, 04 Dec 2026 20:27:32 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2128949346867843393</guid>
-      <source url="https://x.com/ArtificialAnlys/status/2128949346867843393">X：Artificial Analysis (@ArtificialAnlys)</source>
     </item>
   </channel>
 </rss>
