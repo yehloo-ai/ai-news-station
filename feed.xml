@@ -5,8 +5,56 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 13:17:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:47:29 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic 员工讲解 Claude 聊天内交互式可视化的用法</title>
+      <link>https://x.com/adocomplete/status/2129687810810724826</link>
+      <description>Anthropic 开发者关系的 Ado Kukic 讲解 Claude 在聊天中生成的交互式 HTML 可视化：由 Claude 根据问题从零生成、非模板套用，可点击图内元素触发下一步提示，也可直接要求“画成图”“加个滑块”或上传 CSV 让 Claude 出图。</description>
+      <pubDate>Sun, 06 Dec 2026 21:21:56 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/adocomplete/status/2129687810810724826</guid>
+      <source url="https://x.com/adocomplete/status/2129687810810724826">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</source>
+    </item>
+    <item>
+      <title>苹果公司可以为人工智能人员建造一个App Store</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store</link>
+      <description>我们知道苹果正在竞速将Siri变成一个完全代理的人工智能聊天员,并正在努力将其与第三方服务整合. 曾有人猜测这些第三方扩展可以获得自己的App Store部分. 但从彭博的Mark Gurman的最新消息暗示公司 m</description>
+      <pubDate>Sun, 06 Dec 2026 14:11:59 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store">The Verge AI</source>
+    </item>
+    <item>
+      <title>Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成</title>
+      <link>https://x.com/adocomplete/status/2129653467438624817</link>
+      <description>Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。</description>
+      <pubDate>Sun, 06 Dec 2026 19:05:28 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/adocomplete/status/2129653467438624817</guid>
+      <source url="https://x.com/adocomplete/status/2129653467438624817">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</source>
+    </item>
+    <item>
+      <title>YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成</title>
+      <link>https://x.com/mustafasuleyman/status/2129628585657094295</link>
+      <description>Mustafa Suleyman 转引 YouTube CEO Neal Mohan 的公告，YouTube 将停止为 100% AI 生成的曲目支付音乐订阅分成，让收益流向真人创作者。同时推出帮助艺人查找并要求下架模仿其嗓音的 AI 歌曲、在推荐中优先真人音乐并减少低质 AI 曲目。</description>
+      <pubDate>Sun, 06 Dec 2026 17:26:36 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/mustafasuleyman/status/2129628585657094295</guid>
+      <source url="https://x.com/mustafasuleyman/status/2129628585657094295">X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)</source>
+    </item>
+    <item>
+      <title>Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频</title>
+      <link>https://x.com/ClementDelangue/status/2129624519023469036</link>
+      <description>Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。</description>
+      <pubDate>Sun, 06 Dec 2026 17:10:26 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ClementDelangue/status/2129624519023469036</guid>
+      <source url="https://x.com/ClementDelangue/status/2129624519023469036">X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)</source>
+    </item>
+    <item>
+      <title>YouTube正在妖魔化人工智能音乐</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music</link>
+      <description>YouTube正在将人工智能生成的音乐妖魔化到其平台上。这一举动是在包括Tidal和Deezer在内的其他流媒体平台采取步骤,将最完整的人工智能生成的音乐从他们的版税池中去除之后发生的。它还在推出一个新的类似检测工具,用于标出人工智能仿真器。</description>
+      <pubDate>Sun, 06 Dec 2026 11:21:15 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music">The Verge AI</source>
+    </item>
     <item>
       <title>你的音乐年度报告，怎么越来越有 AI 味了？</title>
       <link>https://www.ifanr.com/1698533?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
@@ -118,54 +166,6 @@
       <pubDate>Sat, 05 Dec 2026 05:16:43 +0000</pubDate>
       <guid isPermaLink="true">https://www.qbitai.com/2026/12/515393.html</guid>
       <source url="https://www.qbitai.com/2026/12/515393.html">量子位</source>
-    </item>
-    <item>
-      <title>每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了</title>
-      <link>https://www.ifanr.com/1698821?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Sat, 05 Dec 2026 04:00:48 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1698821?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1698821?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>用了 AI 之后，我变得不幸福了</title>
-      <link>https://www.ifanr.com/1698631?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>年轻人的 AI 困境#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Sat, 05 Dec 2026 02:03:35 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1698631?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1698631?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查</title>
-      <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
-      <description>英伟达错过向SEC提交10-Q季报的常规期限，CFO Colette Kress提交延迟申报通知申请延期，预计在5天宽限期内即12月9日前提交。通知披露公司正在调查高管关系及出口管制合规问题，并承认财务报告内部控制存在'重大缺陷'，原因是高管未能营造适当的'高层基调'。公司表示将重新评估中国台湾地区受控产品的出货合规性，并复查近期美国国会听证会后的相关披露。</description>
-      <pubDate>Sat, 05 Dec 2026 01:29:08 +0000</pubDate>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</guid>
-      <source url="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/">TechCrunch：AI（RSS）</source>
-    </item>
-    <item>
-      <title>传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道</title>
-      <link>http://www.geekpark.net/news/374930</link>
-      <description>特斯拉公布中国辅助驾驶套件适用车型，涉及 10 个版本 12 月 4 日，特斯拉中国官网更新「特斯拉辅助驾驶套件」适用车型名单，覆盖部分 Model 3、Model Y、Model S 和 Model X，共 10 个车型版本。符合条件且已交付、已购买套件的车辆，预计需要 2 至 6 周完成开通准备，具体时间可能延长；车主可通过特斯拉 App 查询自己的车辆是否适用。 据报道，套件售价维持 6.4 万元。该功能可在驾驶员监管下辅助完成变道、通过路口、进出匝道等任务。特斯拉强调，使用时驾驶员仍须负责行车安全，车辆不会因此实现自动驾驶。（来源：每日经济新闻） 抖音开放平台上线 CLI 能力，个人账</description>
-      <pubDate>Sat, 05 Dec 2026 08:10:10 +0800</pubDate>
-      <guid isPermaLink="true">http://www.geekpark.net/news/374930</guid>
-      <source url="http://www.geekpark.net/news/374930">极客公园</source>
-    </item>
-    <item>
-      <title>Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密</title>
-      <link>https://replit.com/blog/encryption-y2k-moment</link>
-      <description>Replit CTO Luis Héctor Chávez 撰文回应 NSA 等机构 12 月 2 日的警示：AI 实验室的发现可能使量子计算机破解非对称加密的时间提前到 2027 至 2028 年。Replit 已在上周末将平台上所有发布应用切换为支持后量子加密混合密钥交换，用户无需自行操作，接下来将升级其余内部系统，安全扫描器也将自动检测并修复所建应用中的弱加密。</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://replit.com/blog/encryption-y2k-moment</guid>
-      <source url="https://replit.com/blog/encryption-y2k-moment">Replit：Blog（RSS）</source>
-    </item>
-    <item>
-      <title>OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标</title>
-      <link>https://www.ithome.com/1/037/328.htm</link>
-      <description>彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。</description>
-      <pubDate>Fri, 04 Dec 2026 23:11:04 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ithome.com/1/037/328.htm</guid>
-      <source url="https://www.ithome.com/1/037/328.htm">IT之家·人工智能</source>
     </item>
   </channel>
 </rss>
