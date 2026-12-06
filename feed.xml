@@ -5,8 +5,16 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 03:53:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:17:13 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>你的音乐年度报告，怎么越来越有 AI 味了？</title>
+      <link>https://www.ifanr.com/1698533?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>音乐会自己说话#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Sun, 06 Dec 2026 07:00:05 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1698533?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1698533?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
     <item>
       <title>AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元</title>
       <link>http://www.geekpark.net/news/374941</link>
@@ -158,14 +166,6 @@
       <pubDate>Fri, 04 Dec 2026 23:11:04 +0000</pubDate>
       <guid isPermaLink="true">https://www.ithome.com/1/037/328.htm</guid>
       <source url="https://www.ithome.com/1/037/328.htm">IT之家·人工智能</source>
-    </item>
-    <item>
-      <title>Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上</title>
-      <link>https://x.com/adocomplete/status/2128985231051120656</link>
-      <description>Ado Kukic 介绍 Claude 上下文管理的两行改动：添加 tool_search_tool_bm25_20251119（自然语言查询）或其 regex 变体，并对很少用的工具设置 defer_loading: true。</description>
-      <pubDate>Fri, 04 Dec 2026 22:50:08 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/adocomplete/status/2128985231051120656</guid>
-      <source url="https://x.com/adocomplete/status/2128985231051120656">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</source>
     </item>
   </channel>
 </rss>
