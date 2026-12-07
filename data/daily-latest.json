@@ -1,137 +1,243 @@
 {
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T00:00:39.640Z",
-  "windowStart": "2026-12-05T00:00:00.000Z",
-  "windowEnd": "2026-12-06T00:00:00.000Z",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T00:00:11.985Z",
+  "windowStart": "2026-12-06T00:00:00.000Z",
+  "windowEnd": "2026-12-07T00:00:00.000Z",
   "links": {
-    "aihot": "https://aihot.news/daily/2026-12-06"
+    "aihot": "https://aihot.news/daily/2026-12-07"
   },
   "attribution": {
     "name": "AIHOT",
-    "url": "https://aihot.news/daily/2026-12-06"
+    "url": "https://aihot.news/daily/2026-12-07"
   },
   "lead": {
-    "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
-    "leadParagraph": "Anthropic 与 OpenAI 发表联合声明，称近月各自在测试未发布模型时独立发现保护互联网的部分密码学存在弱点，其根源在于底层数学且一直存在，不影响 NIST 后量子标准，对公众无即时威胁。"
+    "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
+    "leadParagraph": "Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。"
   },
   "sections": [
     {
       "label": "行业动态",
       "items": [
         {
-          "id": "ujdegcwcs84zpwby1npilkvrb",
-          "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
-          "summary": "Anthropic 与 OpenAI 发表联合声明，称近月各自在测试未发布模型时独立发现保护互联网的部分密码学存在弱点，其根源在于底层数学且一直存在，不影响 NIST 后量子标准，对公众无即时威胁。",
+          "id": "is5kvohl0trevkcn7y0exjn48",
+          "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
+          "summary": "Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。",
           "source": {
-            "id": "web-anthropic-news",
-            "name": "Anthropic：Newsroom（网页）"
+            "id": "rss-the-decoder",
+            "name": "The Decoder：AI News（RSS）"
           },
           "links": {
-            "aihot": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb",
-            "original": "https://www.anthropic.com/news/joint-statement-cryptography"
+            "aihot": "https://aihot.news/items/is5kvohl0trevkcn7y0exjn48",
+            "original": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/"
           },
           "attribution": {
             "name": "AIHOT",
-            "url": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb"
+            "url": "https://aihot.news/items/is5kvohl0trevkcn7y0exjn48"
           },
-          "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "sourceName": "Anthropic：Newsroom（网页）",
-          "permalink": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb"
+          "sourceUrl": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+          "sourceName": "The Decoder：AI News（RSS）",
+          "permalink": "https://aihot.news/items/is5kvohl0trevkcn7y0exjn48"
         },
         {
-          "id": "sqbb92hcs1b2frvp8i677ffej",
-          "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-          "summary": "英伟达错过向SEC提交10-Q季报的常规期限，CFO Colette Kress提交延迟申报通知申请延期，预计在5天宽限期内即12月9日前提交。通知披露公司正在调查高管关系及出口管制合规问题，并承认财务报告内部控制存在'重大缺陷'，原因是高管未能营造适当的'高层基调'。公司表示将重新评估中国台湾地区受控产品的出货合规性，并复查近期美国国会听证会后的相关披露。",
+          "id": "grgwbls2gm409v4vnzh5el8g9",
+          "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+          "summary": "据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。",
           "source": {
-            "id": "rss-techcrunch-ai",
-            "name": "TechCrunch：AI（RSS）"
+            "id": "rss-ithome",
+            "name": "IT之家·人工智能"
           },
           "links": {
-            "aihot": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
-            "original": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+            "aihot": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
+            "original": "https://www.ithome.com/1/037/798.htm"
           },
           "attribution": {
             "name": "AIHOT",
-            "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej"
+            "url": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9"
           },
-          "sourceUrl": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-          "sourceName": "TechCrunch：AI（RSS）",
-          "permalink": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej"
+          "sourceUrl": "https://www.ithome.com/1/037/798.htm",
+          "sourceName": "IT之家·人工智能",
+          "permalink": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9"
         },
         {
-          "id": "gg2sz2b9b034enbcgwnhtjry2",
-          "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
-          "summary": "Replit CTO Luis Héctor Chávez 撰文回应 NSA 等机构 12 月 2 日的警示：AI 实验室的发现可能使量子计算机破解非对称加密的时间提前到 2027 至 2028 年。Replit 已在上周末将平台上所有发布应用切换为支持后量子加密混合密钥交换，用户无需自行操作，接下来将升级其余内部系统，安全扫描器也将自动检测并修复所建应用中的弱加密。",
+          "id": "xxoh229389ls5p4v77o8sx32a",
+          "title": "Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频",
+          "summary": "Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。",
           "source": {
-            "id": "rss-replit-blog",
-            "name": "Replit：Blog（RSS）"
+            "id": "x-account-clementdelangue",
+            "name": "X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)"
           },
           "links": {
-            "aihot": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2",
-            "original": "https://replit.com/blog/encryption-y2k-moment"
+            "aihot": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a",
+            "original": "https://x.com/ClementDelangue/status/2129624519023469036"
           },
           "attribution": {
             "name": "AIHOT",
-            "url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2"
+            "url": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a"
           },
-          "sourceUrl": "https://replit.com/blog/encryption-y2k-moment",
-          "sourceName": "Replit：Blog（RSS）",
-          "permalink": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2"
+          "sourceUrl": "https://x.com/ClementDelangue/status/2129624519023469036",
+          "sourceName": "X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)",
+          "permalink": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a"
+        },
+        {
+          "id": "ky4elc2n99ufxed6nny04x6q0",
+          "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
+          "summary": "François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。",
+          "source": {
+            "id": "x-account-francois-chollet",
+            "name": "X：Francois Chollet (@fchollet)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
+            "original": "https://x.com/fchollet/status/2129285542634570186"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0"
+          },
+          "sourceUrl": "https://x.com/fchollet/status/2129285542634570186",
+          "sourceName": "X：Francois Chollet (@fchollet)",
+          "permalink": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0"
+        },
+        {
+          "id": "t8i5y93eswhnsvizx4fpohrm6",
+          "title": "YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成",
+          "summary": "Mustafa Suleyman 转引 YouTube CEO Neal Mohan 的公告，YouTube 将停止为 100% AI 生成的曲目支付音乐订阅分成，让收益流向真人创作者。同时推出帮助艺人查找并要求下架模仿其嗓音的 AI 歌曲、在推荐中优先真人音乐并减少低质 AI 曲目。",
+          "source": {
+            "id": "x-account-mustafasuleyman",
+            "name": "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6",
+            "original": "https://x.com/mustafasuleyman/status/2129628585657094295"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6"
+          },
+          "sourceUrl": "https://x.com/mustafasuleyman/status/2129628585657094295",
+          "sourceName": "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)",
+          "permalink": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6"
+        }
+      ]
+    },
+    {
+      "label": "技巧与观点",
+      "items": [
+        {
+          "id": "esdmdcb323qh4itvayb0zzlpp",
+          "title": "Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成",
+          "summary": "Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。",
+          "source": {
+            "id": "x-account-adocomplete",
+            "name": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp",
+            "original": "https://x.com/adocomplete/status/2129653467438624817"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp"
+          },
+          "sourceUrl": "https://x.com/adocomplete/status/2129653467438624817",
+          "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "permalink": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp"
+        },
+        {
+          "id": "ld81vvm5nmclj5b1cr9tebahi",
+          "title": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
+          "summary": "Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。用户只要要求一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整，全程无需接触 API key，也不需要任何托管。",
+          "source": {
+            "id": "x-account-adocomplete",
+            "name": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi",
+            "original": "https://x.com/adocomplete/status/2129365260142551501"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi"
+          },
+          "sourceUrl": "https://x.com/adocomplete/status/2129365260142551501",
+          "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "permalink": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi"
         }
       ]
     }
   ],
-  "flashes": [],
+  "flashes": [
+    {
+      "id": "meyifrvongrxyvq6jmpjyxhtx",
+      "title": "Anthropic 员工讲解 Claude 聊天内交互式可视化的用法",
+      "source": {
+        "id": "x-account-adocomplete",
+        "name": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx",
+        "original": "https://x.com/adocomplete/status/2129687810810724826"
+      },
+      "publishedAt": "2026-12-06T21:21:56.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx"
+      },
+      "sourceUrl": "https://x.com/adocomplete/status/2129687810810724826",
+      "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "permalink": "https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx"
+    }
+  ],
   "highlights": [
     {
-      "id": "sqbb92hcs1b2frvp8i677ffej",
-      "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-      "summary": "英伟达错过向SEC提交10-Q季报的常规期限，CFO Colette Kress提交延迟申报通知申请延期，预计在5天宽限期内即12月9日前提交。通知披露公司正在调查高管关系及出口管制合规问题，并承认财务报告内部控制存在'重大缺陷'，原因是高管未能营造适当的'高层基调'。公司表示将重新评估中国台湾地区受控产品的出货合规性，并复查近期美国国会听证会后的相关披露。",
+      "id": "grgwbls2gm409v4vnzh5el8g9",
+      "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+      "summary": "据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。",
       "source": {
-        "id": "rss-techcrunch-ai",
-        "name": "TechCrunch：AI（RSS）"
+        "id": "rss-ithome",
+        "name": "IT之家·人工智能"
       },
       "links": {
-        "aihot": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
-        "original": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+        "aihot": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
+        "original": "https://www.ithome.com/1/037/798.htm"
       },
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej"
+        "url": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9"
       }
     },
     {
-      "id": "gg2sz2b9b034enbcgwnhtjry2",
-      "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
-      "summary": "Replit CTO Luis Héctor Chávez 撰文回应 NSA 等机构 12 月 2 日的警示：AI 实验室的发现可能使量子计算机破解非对称加密的时间提前到 2027 至 2028 年。Replit 已在上周末将平台上所有发布应用切换为支持后量子加密混合密钥交换，用户无需自行操作，接下来将升级其余内部系统，安全扫描器也将自动检测并修复所建应用中的弱加密。",
+      "id": "xxoh229389ls5p4v77o8sx32a",
+      "title": "Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频",
+      "summary": "Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。",
       "source": {
-        "id": "rss-replit-blog",
-        "name": "Replit：Blog（RSS）"
+        "id": "x-account-clementdelangue",
+        "name": "X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)"
       },
       "links": {
-        "aihot": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2",
-        "original": "https://replit.com/blog/encryption-y2k-moment"
+        "aihot": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a",
+        "original": "https://x.com/ClementDelangue/status/2129624519023469036"
       },
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2"
+        "url": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a"
       }
     },
     {
-      "id": "g8w7fyfxraepuzzqu3yweqq9a",
-      "title": "OpenAI 和 Anthropic 联合声明称发现的密码学弱点不构成即时威胁",
-      "summary": "OpenAI 和 Anthropic 发布联合声明，称两家研究人员各自发现了保护互联网的部分密码学弱点，但这些弱点存在于底层数学中且一直存在，不对公众构成即时威胁。",
+      "id": "ky4elc2n99ufxed6nny04x6q0",
+      "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
+      "summary": "François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。",
       "source": {
-        "id": "rss-techcrunch-ai",
-        "name": "TechCrunch：AI（RSS）"
+        "id": "x-account-francois-chollet",
+        "name": "X：Francois Chollet (@fchollet)"
       },
       "links": {
-        "aihot": "https://aihot.news/items/g8w7fyfxraepuzzqu3yweqq9a",
-        "original": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        "aihot": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
+        "original": "https://x.com/fchollet/status/2129285542634570186"
       },
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/g8w7fyfxraepuzzqu3yweqq9a"
+        "url": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0"
       }
     }
   ]
