@@ -5,8 +5,96 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 03:20:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:04:20 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>国产大模型，出了一口恶气</title>
+      <link>http://www.geekpark.net/news/375027</link>
+      <description>作者｜宇航猿 编辑｜靖宇 刚刚过去的 11 月底，中国大模型圈子里弥漫着一股低气压。 一头是海外巨头收紧了反蒸馏防线。10 月中旬，Anthropic 升级防护，声称把平台上疑似外部提取的推理数据压低了九成以上；到了 11 月 20 日，OpenAI 新版使用政策正式生效，明令禁止用它的模型输出去训练竞品、搭建强化学习环境或提供评分反馈。很快，外媒就传出国内部分团队研发成本抬升、被迫寻找替代方案的消息。 另一头，外部算力供应的口子也在迅速收紧。11 月起，海外云端租卡通道面临更严审核。进入 12 月第一周，英伟达 CEO 黄仁勋在 1 日和 3 日连赴两场美国国会听证会，公开承诺升级供应链合规</description>
+      <pubDate>Mon, 07 Dec 2026 22:19:00 +0800</pubDate>
+      <guid isPermaLink="true">http://www.geekpark.net/news/375027</guid>
+      <source url="http://www.geekpark.net/news/375027">极客公园</source>
+    </item>
+    <item>
+      <title>欢迎来到人工智能狂妄的时代</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia</link>
+      <description>好莱坞越来越接受人工智能,但很多人都明确表示他们不会支持以任何方式使用机器生成的资产的娱乐,这可能是许多工作室在使用该技术时不开放的原因。 但这种不透明正在注入一种偏执的文化。</description>
+      <pubDate>Mon, 07 Dec 2026 07:30:00 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia">The Verge AI</source>
+    </item>
+    <item>
+      <title>国产大模型的天花板，不该由英伟达决定</title>
+      <link>https://www.ifanr.com/1699315?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>国产大模型的上限，不该由英伟达决定#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Mon, 07 Dec 2026 10:47:24 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1699315?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1699315?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>中国电信的285B大模型正式发布！我们一口气测了7个场景</title>
+      <link>https://www.qbitai.com/2026/12/515753.html</link>
+      <description>还有福利可以领取</description>
+      <pubDate>Mon, 07 Dec 2026 07:21:56 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515753.html</guid>
+      <source url="https://www.qbitai.com/2026/12/515753.html">量子位</source>
+    </item>
+    <item>
+      <title>为什么个性化 LLM 代理在隐含的首选更新中失败 ?</title>
+      <link>https://arxiv.org/abs/2612.06323</link>
+      <description>用户和个性化助理之间的校正不是一个静态的成就。 情况正在演变, 用户通常通过生命事件而不是明确声明来传达这些变化。 偏好修订是否成功 regi 。</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.06323</guid>
+      <source url="https://arxiv.org/abs/2612.06323">ArXiv AI</source>
+    </item>
+    <item>
+      <title>大型语言模型如何能自主地进行决策分析:在经典影响图上边界线所在之处</title>
+      <link>https://arxiv.org/abs/2612.06327</link>
+      <description>一个大型语言模型能否自主地进行正确的决策分析? 我们测试来自四个提供者的七个模型在油野散影响图上,这是一个有已知正确答案的古典问题。答案取决于计算地点。</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.06327</guid>
+      <source url="https://arxiv.org/abs/2612.06327">ArXiv AI</source>
+    </item>
+    <item>
+      <title>SWO:结构化工作流程优化,自我改进人工智能代理</title>
+      <link>https://arxiv.org/abs/2612.06334</link>
+      <description>人工智能人员的可靠部署仍然需要大量人力力量来检查故障,找出根源,修改适当的工作流程组成部分,并反复重新评价该系统。 随着代理工作流程的出现,这一挑战变得更加严峻。</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.06334</guid>
+      <source url="https://arxiv.org/abs/2612.06334">ArXiv AI</source>
+    </item>
+    <item>
+      <title>自己的首席调查员</title>
+      <link>https://arxiv.org/abs/2612.06341</link>
+      <description>人工智能研究代理人越来越多地支持整个科学进程的任务,然而,将这些任务协调为一个持续的研究工作流程,仍然是一项挑战。 在这里,我们提出一个研究代理人OwnPI, 目的是从一个研究流程中实现端到端的研究。</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.06341</guid>
+      <source url="https://arxiv.org/abs/2612.06341">ArXiv AI</source>
+    </item>
+    <item>
+      <title>语言-Mass精度:有限日志和无限示范语言的度量理论视图</title>
+      <link>https://arxiv.org/abs/2612.06345</link>
+      <description>在进程挖掘中,精确度评估一个进程模型允许的多少行为不被观测到的事件日志所支持. 我们提议语言-马斯精密度(LIMP):一个基于商数的模型语言精密度量,定义为obser的质量.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.06345</guid>
+      <source url="https://arxiv.org/abs/2612.06345">ArXiv AI</source>
+    </item>
+    <item>
+      <title>百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利</title>
+      <link>https://www.qbitai.com/2026/12/515669.html</link>
+      <description>模型、数据、训练框架都开源了</description>
+      <pubDate>Mon, 07 Dec 2026 04:55:49 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/515669.html</guid>
+      <source url="https://www.qbitai.com/2026/12/515669.html">量子位</source>
+    </item>
+    <item>
+      <title>苹果可能没有下一个 iPhone 了，但 AI 时代可以有下一个 iOS</title>
+      <link>https://www.ifanr.com/1699109?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>App 时代过去，苹果需要再革命一次#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Mon, 07 Dec 2026 04:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1699109?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1699109?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
     <item>
       <title>苹果计划打造 AI 智能体商店；美国司法部：无证据证明黄仁勋犯罪；韩国为大学生提供免费 AI</title>
       <link>http://www.geekpark.net/news/374949</link>
@@ -78,94 +166,6 @@
       <pubDate>Sun, 06 Dec 2026 19:05:28 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/adocomplete/status/2129653467438624817</guid>
       <source url="https://x.com/adocomplete/status/2129653467438624817">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</source>
-    </item>
-    <item>
-      <title>YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成</title>
-      <link>https://x.com/mustafasuleyman/status/2129628585657094295</link>
-      <description>Mustafa Suleyman 转引 YouTube CEO Neal Mohan 的公告，YouTube 将停止为 100% AI 生成的曲目支付音乐订阅分成，让收益流向真人创作者。同时推出帮助艺人查找并要求下架模仿其嗓音的 AI 歌曲、在推荐中优先真人音乐并减少低质 AI 曲目。</description>
-      <pubDate>Sun, 06 Dec 2026 17:26:36 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/mustafasuleyman/status/2129628585657094295</guid>
-      <source url="https://x.com/mustafasuleyman/status/2129628585657094295">X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)</source>
-    </item>
-    <item>
-      <title>Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频</title>
-      <link>https://x.com/ClementDelangue/status/2129624519023469036</link>
-      <description>Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。</description>
-      <pubDate>Sun, 06 Dec 2026 17:10:26 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ClementDelangue/status/2129624519023469036</guid>
-      <source url="https://x.com/ClementDelangue/status/2129624519023469036">X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)</source>
-    </item>
-    <item>
-      <title>YouTube正在妖魔化人工智能音乐</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music</link>
-      <description>YouTube正在将人工智能生成的音乐妖魔化到其平台上。这一举动是在包括Tidal和Deezer在内的其他流媒体平台采取步骤,将最完整的人工智能生成的音乐从他们的版税池中去除之后发生的。它还在推出一个新的类似检测工具,用于标出人工智能仿真器。</description>
-      <pubDate>Sun, 06 Dec 2026 11:21:15 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music">The Verge AI</source>
-    </item>
-    <item>
-      <title>你的音乐年度报告，怎么越来越有 AI 味了？</title>
-      <link>https://www.ifanr.com/1698533?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>音乐会自己说话#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Sun, 06 Dec 2026 07:00:05 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1698533?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1698533?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元</title>
-      <link>http://www.geekpark.net/news/374941</link>
-      <description>Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学 12 月 6 日消息，Anthropic 和 OpenAI 两大 AI 公司于当地时间 12 月 5 日共同发布了一份声明，介绍了密码学领域的最新进展。 声明称，在最近几个月里，Anthropic 和 OpenAI 的研究人员在测试一些尚未发布的模型时，分别发现一些用于保护互联网安全的加密算法中存在漏洞。这些漏洞存在于底层数学算法中，而且这些漏洞一直都存在。不过，这些发现并不会影响 NIST（美国国家标准与技术研究院）提出的后量子计算标准，也不会对公众造成直接的威胁。 Anthr</description>
-      <pubDate>Sun, 06 Dec 2026 08:38:58 +0800</pubDate>
-      <guid isPermaLink="true">http://www.geekpark.net/news/374941</guid>
-      <source url="http://www.geekpark.net/news/374941">极客公园</source>
-    </item>
-    <item>
-      <title>Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude</title>
-      <link>https://x.com/adocomplete/status/2129365260142551501</link>
-      <description>Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。用户只要要求一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整，全程无需接触 API key，也不需要任何托管。</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:14 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/adocomplete/status/2129365260142551501</guid>
-      <source url="https://x.com/adocomplete/status/2129365260142551501">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</source>
-    </item>
-    <item>
-      <title>刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁</title>
-      <link>https://www.ifanr.com/1698991?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>人类原本为量子计算时代准备的安全方案，如今也因为 AI 的到来，不得不提前启用。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Sat, 05 Dec 2026 23:42:33 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1698991?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1698991?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>OpenAI和Anthropic在互联网密码学中发现了“弱点”</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</link>
-      <description>OpenAI和Anthropic发表了一份联合声明,表示他们已经单独找出了作为互联网安全基础的密码学中的缺陷。 这些缺陷被烤进我们目前的密码学系统的数学中。</description>
-      <pubDate>Sat, 05 Dec 2026 14:49:32 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography">The Verge AI</source>
-    </item>
-    <item>
-      <title>François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全</title>
-      <link>https://x.com/fchollet/status/2129285542634570186</link>
-      <description>François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。</description>
-      <pubDate>Sat, 05 Dec 2026 18:43:28 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/fchollet/status/2129285542634570186</guid>
-      <source url="https://x.com/fchollet/status/2129285542634570186">X：Francois Chollet (@fchollet)</source>
-    </item>
-    <item>
-      <title>如何训练你的机器人,与奥德赛CEO奥利弗·卡梅伦</title>
-      <link>https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</link>
-      <description>我们今天有一个有趣的Decoder的插曲——在AWS re:Invention with Oliver Cameron的现场录制。他是Odyssey的首席执行官,一个被称为世界模型的人工智能公司,能够控制机器人和其他现实世界的机械设备。Oliver花了数年时间致力于自我。</description>
-      <pubDate>Sat, 05 Dec 2026 10:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</guid>
-      <source url="https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation">The Verge AI</source>
-    </item>
-    <item>
-      <title>刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27</title>
-      <link>http://www.geekpark.net/news/374938</link>
-      <description>作者｜Moonshot 编辑｜ 靖宇 当 AI 可以在几分钟内生成一段以假乱真的视频，相机还需要解决什么问题？ 当拍摄、剪辑乃至内容创意的门槛都在下降，专业创作者又该如何建立自己的竞争力？ 过去十几年，消费级影像设备的技术演进，大多围绕着如何让人拍得更好展开。从手机的计算摄影，到运动相机的防抖技术，再到全景相机对取景方式的改变，影像厂商不断降低专业摄影的技术门槛。 但 AI 的出现，让影像行业开始重新审视一个更基础的问题： 人为什么需要记录，以及记录下来的东西，还能产生怎样的价值 ？ 影像所承载的信息正在发生变化。一张照片保存的是某个瞬间，一段视频保存的是一段时间内特定视角下发生的事情，而空间</description>
-      <pubDate>Sat, 05 Dec 2026 22:16:46 +0800</pubDate>
-      <guid isPermaLink="true">http://www.geekpark.net/news/374938</guid>
-      <source url="http://www.geekpark.net/news/374938">极客公园</source>
     </item>
   </channel>
 </rss>
