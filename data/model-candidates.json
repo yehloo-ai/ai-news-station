@@ -1844,5 +1844,32 @@
     "summary": "腾讯混元发布 Hy4，开放模型权重，并公开 140 道数学开放问题评测集 HYM140 中 52 道解出题目的全部原始思维链轨迹，同时开源多智能体证明系统 HyProver。评测中 GPT-6.1 Sol 以 59.3% 的单次通过率和每题 1.55 美元成本领先，Hy4 通过率 26.4%、幻觉率 9.5%，并解决了 Hammer 1961 年提出的两点源定向 X 射线凸体确定问题等开放难题。",
     "sourceUrl": "https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A",
     "sourceName": "公众号：腾讯混元"
+  },
+  {
+    "observedDate": "2026-12-08",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型",
+    "summary": "蚂蚁百灵开源 Ling-3.2-flash，原生多模态 MoE 模型，总参数 560B，每 token 激活 25B，支持 1M token 上下文窗口。该模型在 Artificial Analysis Intelligence Index v5.0.2 得分 33，较 Ling-3.1-flash-1019 的 30 分提升 3 分。",
+    "sourceUrl": "https://x.com/AntLingAGI/status/2129983905034100982",
+    "sourceName": "X：蚂蚁百灵 (@AntLingAGI)"
+  },
+  {
+    "observedDate": "2026-12-08",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
+    "summary": "GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。",
+    "sourceUrl": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "sourceName": "GitHub Blog"
+  },
+  {
+    "observedDate": "2026-12-08",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Suno 发布 AI 音乐与人类创作变现原则，将推出 Liner Notes 和 human-authored 徽章",
+    "summary": "Suno 公布一套以人类创作为中心的 AI 音乐变现原则，表示认同 YouTube 等流媒体平台将纯 AI 生成曲目排除出变现的计划。具体措施包括推出可选的 Liner Notes 私密只读链接展示歌曲的人类创作投入，对达到最低可验证人类创作量的歌曲提供 human-authored 徽章选项，并继续与 DSP 等平台扩大合作。",
+    "sourceUrl": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+    "sourceName": "Suno：Blog（网页）"
   }
 ]

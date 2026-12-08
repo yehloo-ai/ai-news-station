@@ -1,122 +1,197 @@
 {
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T00:00:11.985Z",
-  "windowStart": "2026-12-06T00:00:00.000Z",
-  "windowEnd": "2026-12-07T00:00:00.000Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T05:28:23.994Z",
+  "windowStart": "2026-12-07T00:00:00.000Z",
+  "windowEnd": "2026-12-08T00:00:00.000Z",
   "links": {
-    "aihot": "https://aihot.news/daily/2026-12-07"
+    "aihot": "https://aihot.news/daily/2026-12-08"
   },
   "attribution": {
     "name": "AIHOT",
-    "url": "https://aihot.news/daily/2026-12-07"
+    "url": "https://aihot.news/daily/2026-12-08"
   },
   "lead": {
-    "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
-    "leadParagraph": "Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。"
+    "title": "Anthropic 随机对照试验：Claude Code 能否加速社会科学研究",
+    "leadParagraph": "Anthropic 发布随机对照试验结果，向 400 名未用过编码智能体的定量社会科学家随机提供两个月 Claude Code，随访六个月。"
   },
   "sections": [
+    {
+      "label": "模型发布/更新",
+      "items": [
+        {
+          "id": "z2t73byvtylpl830uom6uk14p",
+          "title": "蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型",
+          "summary": "蚂蚁百灵开源 Ling-3.2-flash，原生多模态 MoE 模型，总参数 560B，每 token 激活 25B，支持 1M token 上下文窗口。该模型在 Artificial Analysis Intelligence Index v5.0.2 得分 33，较 Ling-3.1-flash-1019 的 30 分提升 3 分。",
+          "source": {
+            "id": "x-account-antling-agi",
+            "name": "X：蚂蚁百灵 (@AntLingAGI)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/z2t73byvtylpl830uom6uk14p",
+            "original": "https://x.com/AntLingAGI/status/2129983905034100982"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/z2t73byvtylpl830uom6uk14p"
+          },
+          "sourceUrl": "https://x.com/AntLingAGI/status/2129983905034100982",
+          "sourceName": "X：蚂蚁百灵 (@AntLingAGI)",
+          "permalink": "https://aihot.news/items/z2t73byvtylpl830uom6uk14p"
+        }
+      ]
+    },
+    {
+      "label": "产品发布/更新",
+      "items": [
+        {
+          "id": "hn1zhutmbcpt8d4me3s1155nh",
+          "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
+          "summary": "GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。",
+          "source": {
+            "id": "rss-github-blog",
+            "name": "GitHub Blog"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh",
+            "original": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh"
+          },
+          "sourceUrl": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "sourceName": "GitHub Blog",
+          "permalink": "https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh"
+        },
+        {
+          "id": "exp4qrc72ifc6w7ugzvi5gdud",
+          "title": "千问创作首发上线阿里视频生成大模型 HappyWan",
+          "summary": "千问创作12月8日首发上线阿里新一代视频生成大模型 HappyWan，即将在千问创作 PC 端和千问 APP 开启首次生成免会员。单次生成时长从最长30秒升级到45秒，支持2-45秒自定义和智能时长；单次最多支持70个参考输入，包括50张图片、10个视频、10个音频；还支持报时间戳对指定片段精准修改，如换人物、改动作、换台词。",
+          "source": {
+            "id": "mp-account-qianwen-app",
+            "name": "公众号：千问APP（阿里）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/exp4qrc72ifc6w7ugzvi5gdud",
+            "original": "https://mp.weixin.qq.com/s/d-JfICK7SPuEhXt7XyaciQ"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/exp4qrc72ifc6w7ugzvi5gdud"
+          },
+          "sourceUrl": "https://mp.weixin.qq.com/s/d-JfICK7SPuEhXt7XyaciQ",
+          "sourceName": "公众号：千问APP（阿里）",
+          "permalink": "https://aihot.news/items/exp4qrc72ifc6w7ugzvi5gdud"
+        }
+      ]
+    },
     {
       "label": "行业动态",
       "items": [
         {
-          "id": "is5kvohl0trevkcn7y0exjn48",
-          "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
-          "summary": "Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。",
+          "id": "t5l043l0vfow119a7gmgd4dcs",
+          "title": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
+          "summary": "TechCrunch 报道，Nvidia CEO 黄仁勋在国会质询时承认与中国政府存在一份非公开协议，该协议因可能涉及出口管制违规而受到新审视。2019 年 Nvidia 以 69 亿美元收购 Mellanox 时，中国反垄断监管方要求其承诺不将关键技术转移到美国。",
           "source": {
-            "id": "rss-the-decoder",
-            "name": "The Decoder：AI News（RSS）"
+            "id": "rss-techcrunch-ai",
+            "name": "TechCrunch：AI（RSS）"
           },
           "links": {
-            "aihot": "https://aihot.news/items/is5kvohl0trevkcn7y0exjn48",
-            "original": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/"
+            "aihot": "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs",
+            "original": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
           },
           "attribution": {
             "name": "AIHOT",
-            "url": "https://aihot.news/items/is5kvohl0trevkcn7y0exjn48"
+            "url": "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs"
           },
-          "sourceUrl": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
-          "sourceName": "The Decoder：AI News（RSS）",
-          "permalink": "https://aihot.news/items/is5kvohl0trevkcn7y0exjn48"
+          "sourceUrl": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "sourceName": "TechCrunch：AI（RSS）",
+          "permalink": "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs"
         },
         {
-          "id": "grgwbls2gm409v4vnzh5el8g9",
-          "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
-          "summary": "据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。",
+          "id": "q9azxqxg4bpkm5w589ez7ow13",
+          "title": "OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录",
+          "summary": "OpenAI 于周一向联邦法院申请驳回 Tumbler Ridge 校园枪击案引发的诉讼，辩称其没有法律义务向执法部门报告枪手 Van Rootselaar 与 ChatGPT 的互动或其犯罪行为。",
           "source": {
-            "id": "rss-ithome",
-            "name": "IT之家·人工智能"
+            "id": "rss-techcrunch-ai",
+            "name": "TechCrunch：AI（RSS）"
           },
           "links": {
-            "aihot": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
-            "original": "https://www.ithome.com/1/037/798.htm"
+            "aihot": "https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13",
+            "original": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
           },
           "attribution": {
             "name": "AIHOT",
-            "url": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9"
+            "url": "https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13"
           },
-          "sourceUrl": "https://www.ithome.com/1/037/798.htm",
-          "sourceName": "IT之家·人工智能",
-          "permalink": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9"
+          "sourceUrl": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+          "sourceName": "TechCrunch：AI（RSS）",
+          "permalink": "https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13"
         },
         {
-          "id": "xxoh229389ls5p4v77o8sx32a",
-          "title": "Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频",
-          "summary": "Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。",
+          "id": "hnd22inik5hmn1ydr5uu1bzm5",
+          "title": "Suno 发布 AI 音乐与人类创作变现原则，将推出 Liner Notes 和 human-authored 徽章",
+          "summary": "Suno 公布一套以人类创作为中心的 AI 音乐变现原则，表示认同 YouTube 等流媒体平台将纯 AI 生成曲目排除出变现的计划。具体措施包括推出可选的 Liner Notes 私密只读链接展示歌曲的人类创作投入，对达到最低可验证人类创作量的歌曲提供 human-authored 徽章选项，并继续与 DSP 等平台扩大合作。",
           "source": {
-            "id": "x-account-clementdelangue",
-            "name": "X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)"
+            "id": "web-suno-blog",
+            "name": "Suno：Blog（网页）"
           },
           "links": {
-            "aihot": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a",
-            "original": "https://x.com/ClementDelangue/status/2129624519023469036"
+            "aihot": "https://aihot.news/items/hnd22inik5hmn1ydr5uu1bzm5",
+            "original": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem"
           },
           "attribution": {
             "name": "AIHOT",
-            "url": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a"
+            "url": "https://aihot.news/items/hnd22inik5hmn1ydr5uu1bzm5"
           },
-          "sourceUrl": "https://x.com/ClementDelangue/status/2129624519023469036",
-          "sourceName": "X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)",
-          "permalink": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a"
+          "sourceUrl": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+          "sourceName": "Suno：Blog（网页）",
+          "permalink": "https://aihot.news/items/hnd22inik5hmn1ydr5uu1bzm5"
+        }
+      ]
+    },
+    {
+      "label": "论文研究",
+      "items": [
+        {
+          "id": "n9ivcfclfbz7ucgt379yy4qzi",
+          "title": "Anthropic 随机对照试验：Claude Code 能否加速社会科学研究",
+          "summary": "Anthropic 发布随机对照试验结果，向 400 名未用过编码智能体的定量社会科学家随机提供两个月 Claude Code，随访六个月。",
+          "source": {
+            "id": "web-anthropic-research",
+            "name": "Anthropic：Research（发表成果 · 网页）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/n9ivcfclfbz7ucgt379yy4qzi",
+            "original": "https://www.anthropic.com/research/social-science-rct"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/n9ivcfclfbz7ucgt379yy4qzi"
+          },
+          "sourceUrl": "https://www.anthropic.com/research/social-science-rct",
+          "sourceName": "Anthropic：Research（发表成果 · 网页）",
+          "permalink": "https://aihot.news/items/n9ivcfclfbz7ucgt379yy4qzi"
         },
         {
-          "id": "ky4elc2n99ufxed6nny04x6q0",
-          "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
-          "summary": "François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。",
+          "id": "f24tjrazygquprqcrny55k7ih",
+          "title": "英国 AISI 总结 AI 系统影响人类能力的研究发现",
+          "summary": "英国 AI Security Institute 的 Human Influence 团队总结两年来的数十项实证研究（超 8 万名参与者），系统梳理 AI 在关系建立、信息推断、心智理论、主动说服和身份隐藏五个方面的能力。",
           "source": {
-            "id": "x-account-francois-chollet",
-            "name": "X：Francois Chollet (@fchollet)"
+            "id": "web-aisi-blog",
+            "name": "英国 AI Security Institute：Blog（网页）"
           },
           "links": {
-            "aihot": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
-            "original": "https://x.com/fchollet/status/2129285542634570186"
+            "aihot": "https://aihot.news/items/f24tjrazygquprqcrny55k7ih",
+            "original": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people"
           },
           "attribution": {
             "name": "AIHOT",
-            "url": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0"
+            "url": "https://aihot.news/items/f24tjrazygquprqcrny55k7ih"
           },
-          "sourceUrl": "https://x.com/fchollet/status/2129285542634570186",
-          "sourceName": "X：Francois Chollet (@fchollet)",
-          "permalink": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0"
-        },
-        {
-          "id": "t8i5y93eswhnsvizx4fpohrm6",
-          "title": "YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成",
-          "summary": "Mustafa Suleyman 转引 YouTube CEO Neal Mohan 的公告，YouTube 将停止为 100% AI 生成的曲目支付音乐订阅分成，让收益流向真人创作者。同时推出帮助艺人查找并要求下架模仿其嗓音的 AI 歌曲、在推荐中优先真人音乐并减少低质 AI 曲目。",
-          "source": {
-            "id": "x-account-mustafasuleyman",
-            "name": "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)"
-          },
-          "links": {
-            "aihot": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6",
-            "original": "https://x.com/mustafasuleyman/status/2129628585657094295"
-          },
-          "attribution": {
-            "name": "AIHOT",
-            "url": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6"
-          },
-          "sourceUrl": "https://x.com/mustafasuleyman/status/2129628585657094295",
-          "sourceName": "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)",
-          "permalink": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6"
+          "sourceUrl": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+          "sourceName": "英国 AI Security Institute：Blog（网页）",
+          "permalink": "https://aihot.news/items/f24tjrazygquprqcrny55k7ih"
         }
       ]
     },
@@ -124,120 +199,220 @@
       "label": "技巧与观点",
       "items": [
         {
-          "id": "esdmdcb323qh4itvayb0zzlpp",
-          "title": "Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成",
-          "summary": "Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。",
+          "id": "xia13y0ms9jadbm3mq2zyy0rp",
+          "title": "OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
+          "summary": "OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude。10 到 49 轮会话的中位成本为 DeepSeek V4.1 Flash 1017 $0.027、Claude Haiku 5.5 $0.043、Sonnet 5.5 $0.53、Opus 5.5 $1.33；五个模型均通过全部 10 个隐藏测试。",
           "source": {
-            "id": "x-account-adocomplete",
-            "name": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)"
+            "id": "rss-openrouter-announcements",
+            "name": "OpenRouter：Announcements（RSS）"
           },
           "links": {
-            "aihot": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp",
-            "original": "https://x.com/adocomplete/status/2129653467438624817"
+            "aihot": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp",
+            "original": "https://openrouter.ai/blog/insights/deepseek-vs-claude/"
           },
           "attribution": {
             "name": "AIHOT",
-            "url": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp"
+            "url": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp"
           },
-          "sourceUrl": "https://x.com/adocomplete/status/2129653467438624817",
-          "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-          "permalink": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp"
+          "sourceUrl": "https://openrouter.ai/blog/insights/deepseek-vs-claude/",
+          "sourceName": "OpenRouter：Announcements（RSS）",
+          "permalink": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp"
         },
         {
-          "id": "ld81vvm5nmclj5b1cr9tebahi",
-          "title": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
-          "summary": "Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。用户只要要求一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整，全程无需接触 API key，也不需要任何托管。",
+          "id": "dca5i910zydopbmuirys7ldcs",
+          "title": "MiniMax 闫俊杰伙伴日演讲详解 M4 与 H3 背后的技术路线",
+          "summary": "MiniMax 创始人闫俊杰在 2026 MiniMax 伙伴日发表主题分享，复盘 M3 失败到 M4 做到国内前沿的历程。M4 基于 2.7T base，两个月内训练二十几个专家模型再整合；技术上自研 MSA2 稀疏注意力，并把 KV 计算放进 SSD 的 MFlashKV 系统，强化学习吞吐相比两个月前提升 5 倍。",
           "source": {
-            "id": "x-account-adocomplete",
-            "name": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)"
+            "id": "mp-account-minimax-hailuo",
+            "name": "公众号：MiniMax（稀宇科技）"
           },
           "links": {
-            "aihot": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi",
-            "original": "https://x.com/adocomplete/status/2129365260142551501"
+            "aihot": "https://aihot.news/items/dca5i910zydopbmuirys7ldcs",
+            "original": "https://mp.weixin.qq.com/s/YID6kupZiGt030gAmuwd3A"
           },
           "attribution": {
             "name": "AIHOT",
-            "url": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi"
+            "url": "https://aihot.news/items/dca5i910zydopbmuirys7ldcs"
           },
-          "sourceUrl": "https://x.com/adocomplete/status/2129365260142551501",
-          "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-          "permalink": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi"
+          "sourceUrl": "https://mp.weixin.qq.com/s/YID6kupZiGt030gAmuwd3A",
+          "sourceName": "公众号：MiniMax（稀宇科技）",
+          "permalink": "https://aihot.news/items/dca5i910zydopbmuirys7ldcs"
+        },
+        {
+          "id": "txllhzwnsay4lsbmta5mk1f3t",
+          "title": "Anthropic 前向部署团队详解企业智能体从想法到生产的五阶段 13 步方法",
+          "summary": "Anthropic 的前向部署工程师团队分享企业级智能体从想法到生产的完整方法论，分为五个阶段共 13 步，覆盖用例优先级、发现与设计、构建与评估、上线和持续维护。",
+          "source": {
+            "id": "web-claude-blog",
+            "name": "Claude：Blog（网页）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/txllhzwnsay4lsbmta5mk1f3t",
+            "original": "https://claude.com/blog/how-anthropics-engineers-turn-ideas-into-ai-agents"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/txllhzwnsay4lsbmta5mk1f3t"
+          },
+          "sourceUrl": "https://claude.com/blog/how-anthropics-engineers-turn-ideas-into-ai-agents",
+          "sourceName": "Claude：Blog（网页）",
+          "permalink": "https://aihot.news/items/txllhzwnsay4lsbmta5mk1f3t"
+        },
+        {
+          "id": "vvv37dul17gqokz1zmxrrymkl",
+          "title": "Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单",
+          "summary": "Lauren Tan 表示 software factory 一词语义已被稀释成空洞行话，呼吁工程师更具体地讨论能真正改善 Agent 效果的技术。",
+          "source": {
+            "id": "x-account-poteto",
+            "name": "X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl",
+            "original": "https://x.com/poteto/status/2130046873268334977"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl"
+          },
+          "sourceUrl": "https://x.com/poteto/status/2130046873268334977",
+          "sourceName": "X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)",
+          "permalink": "https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl"
         }
       ]
     }
   ],
   "flashes": [
     {
-      "id": "meyifrvongrxyvq6jmpjyxhtx",
-      "title": "Anthropic 员工讲解 Claude 聊天内交互式可视化的用法",
+      "id": "akb92r29d71pr0h6pi4b90j6w",
+      "title": "Goodfire 为 Kimi K3.1 Pro 发布基于激活探针的前沿级安全监控系统",
+      "source": {
+        "id": "web-goodfire-research",
+        "name": "Goodfire Research（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/akb92r29d71pr0h6pi4b90j6w",
+        "original": "https://www.goodfire.com/research/kimi-k3-1-monitors"
+      },
+      "publishedAt": "2026-12-06T16:00:00.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/akb92r29d71pr0h6pi4b90j6w"
+      },
+      "sourceUrl": "https://www.goodfire.com/research/kimi-k3-1-monitors",
+      "sourceName": "Goodfire Research（网页）",
+      "permalink": "https://aihot.news/items/akb92r29d71pr0h6pi4b90j6w"
+    },
+    {
+      "id": "eekcf18ngib653b02wbk1r3me",
+      "title": "Ai2 开源发布 Vernier 模型，将 NOAA 预报降尺度到 100 米分辨率",
+      "source": {
+        "id": "rss-allenai-research",
+        "name": "Ai2 / Allen Institute for AI（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/eekcf18ngib653b02wbk1r3me",
+        "original": "https://allenai.org/blog/weather-downscaling"
+      },
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/eekcf18ngib653b02wbk1r3me"
+      },
+      "sourceUrl": "https://allenai.org/blog/weather-downscaling",
+      "sourceName": "Ai2 / Allen Institute for AI（RSS）",
+      "permalink": "https://aihot.news/items/eekcf18ngib653b02wbk1r3me"
+    },
+    {
+      "id": "kxef0jx6pfcpc567rswg6ftfh",
+      "title": "Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议",
       "source": {
         "id": "x-account-adocomplete",
         "name": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)"
       },
       "links": {
-        "aihot": "https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx",
-        "original": "https://x.com/adocomplete/status/2129687810810724826"
+        "aihot": "https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh",
+        "original": "https://x.com/adocomplete/status/2129993310014222790"
       },
-      "publishedAt": "2026-12-06T21:21:56.000Z",
+      "publishedAt": "2026-12-07T17:35:53.000Z",
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx"
+        "url": "https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh"
       },
-      "sourceUrl": "https://x.com/adocomplete/status/2129687810810724826",
+      "sourceUrl": "https://x.com/adocomplete/status/2129993310014222790",
       "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-      "permalink": "https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx"
+      "permalink": "https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh"
+    },
+    {
+      "id": "kwznnzlh7yfhqjwc45u575o69",
+      "title": "Muse 智能体上线欧盟 27 国",
+      "source": {
+        "id": "x-account-muse",
+        "name": "X：Muse（Meta 个人智能体官方号） (@Muse)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/kwznnzlh7yfhqjwc45u575o69",
+        "original": "https://x.com/Muse/status/2129940740986098044"
+      },
+      "publishedAt": "2026-12-07T14:06:59.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/kwznnzlh7yfhqjwc45u575o69"
+      },
+      "sourceUrl": "https://x.com/Muse/status/2129940740986098044",
+      "sourceName": "X：Muse（Meta 个人智能体官方号） (@Muse)",
+      "permalink": "https://aihot.news/items/kwznnzlh7yfhqjwc45u575o69"
     }
   ],
   "highlights": [
     {
-      "id": "grgwbls2gm409v4vnzh5el8g9",
-      "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
-      "summary": "据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。",
+      "id": "f24tjrazygquprqcrny55k7ih",
+      "title": "英国 AISI 总结 AI 系统影响人类能力的研究发现",
+      "summary": "英国 AI Security Institute 的 Human Influence 团队总结两年来的数十项实证研究（超 8 万名参与者），系统梳理 AI 在关系建立、信息推断、心智理论、主动说服和身份隐藏五个方面的能力。",
       "source": {
-        "id": "rss-ithome",
-        "name": "IT之家·人工智能"
+        "id": "web-aisi-blog",
+        "name": "英国 AI Security Institute：Blog（网页）"
       },
       "links": {
-        "aihot": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
-        "original": "https://www.ithome.com/1/037/798.htm"
+        "aihot": "https://aihot.news/items/f24tjrazygquprqcrny55k7ih",
+        "original": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people"
       },
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9"
+        "url": "https://aihot.news/items/f24tjrazygquprqcrny55k7ih"
       }
     },
     {
-      "id": "xxoh229389ls5p4v77o8sx32a",
-      "title": "Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频",
-      "summary": "Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。",
+      "id": "t5l043l0vfow119a7gmgd4dcs",
+      "title": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
+      "summary": "TechCrunch 报道，Nvidia CEO 黄仁勋在国会质询时承认与中国政府存在一份非公开协议，该协议因可能涉及出口管制违规而受到新审视。2019 年 Nvidia 以 69 亿美元收购 Mellanox 时，中国反垄断监管方要求其承诺不将关键技术转移到美国。",
       "source": {
-        "id": "x-account-clementdelangue",
-        "name": "X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)"
+        "id": "rss-techcrunch-ai",
+        "name": "TechCrunch：AI（RSS）"
       },
       "links": {
-        "aihot": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a",
-        "original": "https://x.com/ClementDelangue/status/2129624519023469036"
+        "aihot": "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs",
+        "original": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
       },
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a"
+        "url": "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs"
       }
     },
     {
-      "id": "ky4elc2n99ufxed6nny04x6q0",
-      "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
-      "summary": "François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。",
+      "id": "hn1zhutmbcpt8d4me3s1155nh",
+      "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
+      "summary": "GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。",
       "source": {
-        "id": "x-account-francois-chollet",
-        "name": "X：Francois Chollet (@fchollet)"
+        "id": "rss-github-blog",
+        "name": "GitHub Blog"
       },
       "links": {
-        "aihot": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
-        "original": "https://x.com/fchollet/status/2129285542634570186"
+        "aihot": "https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh",
+        "original": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
       },
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0"
+        "url": "https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh"
       }
     }
   ]
