@@ -1,0 +1,534 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T00:00:18.580Z",
+  "windowStart": "2026-12-08T00:00:00.000Z",
+  "windowEnd": "2026-12-09T00:00:00.000Z",
+  "links": {
+    "aihot": "https://aihot.news/daily/2026-12-09"
+  },
+  "attribution": {
+    "name": "AIHOT",
+    "url": "https://aihot.news/daily/2026-12-09"
+  },
+  "lead": {
+    "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
+    "leadParagraph": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑：可通过点击或提示词隔离单个物体编辑，把平面图拆成背景、物体、文字等图层，并支持透明背景、hex 精确取色、SVG 可编辑文本和场景自适应效果。"
+  },
+  "sections": [
+    {
+      "label": "模型发布/更新",
+      "items": [
+        {
+          "id": "ird94foverpioc7i9ypcc8lop",
+          "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
+          "summary": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑：可通过点击或提示词隔离单个物体编辑，把平面图拆成背景、物体、文字等图层，并支持透明背景、hex 精确取色、SVG 可编辑文本和场景自适应效果。",
+          "source": {
+            "id": "web-deepmind-blog",
+            "name": "Google DeepMind：Blog（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/ird94foverpioc7i9ypcc8lop",
+            "original": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/ird94foverpioc7i9ypcc8lop"
+          },
+          "sourceUrl": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+          "sourceName": "Google DeepMind：Blog（RSS）",
+          "permalink": "https://aihot.news/items/ird94foverpioc7i9ypcc8lop"
+        },
+        {
+          "id": "t4ph7ttikklrnxeku0mdrsh6q",
+          "title": "Meta 发布 Muse Ember 1.1，能力提升且每任务成本降至约一半",
+          "summary": "Meta 发布 Muse Ember 1.1，在智能体、编码和多模态任务上较 Muse Ember 1.0 更强，每任务成本约为一半，Artificial Analysis Intelligence Index v5.0.2 得分 40.8、每任务成本 $0.077。",
+          "source": {
+            "id": "web-meta-research",
+            "name": "Meta AI：Research Blog（网页）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q",
+            "original": "https://research.meta.ai/blog/muse-ember-1-1"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q"
+          },
+          "sourceUrl": "https://research.meta.ai/blog/muse-ember-1-1",
+          "sourceName": "Meta AI：Research Blog（网页）",
+          "permalink": "https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q"
+        }
+      ]
+    },
+    {
+      "label": "行业动态",
+      "items": [
+        {
+          "id": "wovuxsvxusao5jzlb1zsfb4r5",
+          "title": "AI与密码学危机始末：OpenAI与Anthropic联合声明确认发现底层数学弱点",
+          "summary": "卡兹克用近万字梳理近期AI与密码学危机时间线。",
+          "source": {
+            "id": "mp-account-kazike-digital-life",
+            "name": "公众号：数字生命卡兹克"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",
+            "original": "https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5"
+          },
+          "sourceUrl": "https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw",
+          "sourceName": "公众号：数字生命卡兹克",
+          "permalink": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5"
+        },
+        {
+          "id": "vt5jfvqcrsnuf3kgqdgewilx7",
+          "title": "纽约时报起诉 SpaceX 称 Grok 侵权使用其新闻内容",
+          "summary": "纽约时报在旧金山联邦法院起诉马斯克的 SpaceX，指其未经授权使用时报文章训练和运行 AI 聊天机器人 Grok。诉讼称 Grok 会逐字摘录或近似改写时报内容并分流订阅，指控属系统性侵权；时报此前已起诉 OpenAI、Microsoft、Perplexity 等 AI 公司。",
+          "source": {
+            "id": "rss-the-verge-ai",
+            "name": "The Verge：AI（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/vt5jfvqcrsnuf3kgqdgewilx7",
+            "original": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/vt5jfvqcrsnuf3kgqdgewilx7"
+          },
+          "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+          "sourceName": "The Verge：AI（RSS）",
+          "permalink": "https://aihot.news/items/vt5jfvqcrsnuf3kgqdgewilx7"
+        },
+        {
+          "id": "mdnbpchto936h3xvw6ocp92r1",
+          "title": "Anthropic 禁止用 Claude 研究主流加密算法漏洞",
+          "summary": "Anthropic 于周二宣布禁止用 Claude 研究广泛使用的加密标准漏洞，新护栏在 Mythos 5.2、Opus 5.5 和 Fable 5.2 上生效，并对所有用户包括 Cyber Verification Program 成员执行。",
+          "source": {
+            "id": "rss-techcrunch-ai",
+            "name": "TechCrunch：AI（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/mdnbpchto936h3xvw6ocp92r1",
+            "original": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/mdnbpchto936h3xvw6ocp92r1"
+          },
+          "sourceUrl": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "sourceName": "TechCrunch：AI（RSS）",
+          "permalink": "https://aihot.news/items/mdnbpchto936h3xvw6ocp92r1"
+        }
+      ]
+    },
+    {
+      "label": "论文研究",
+      "items": [
+        {
+          "id": "lnyv9zrzkr45ruc04y4c8043i",
+          "title": "研究者用 Claude 在公开望远镜档案中发现新的矮行星候选体",
+          "summary": "作者向 Claude Fable 5.2 提出寻找 Planet 9 的提示词，不到五小时，Claude 自行编写 shift and stack 软件并在 TESS 公开档案中发现一个明亮的新矮行星候选体，估计直径 700–900 公里，约为冥王星的三分之一，排名已知矮行星及候选体第 20 位左右。",
+          "source": {
+            "id": "web-anthropic-research",
+            "name": "Anthropic：Research（发表成果 · 网页）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/lnyv9zrzkr45ruc04y4c8043i",
+            "original": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/lnyv9zrzkr45ruc04y4c8043i"
+          },
+          "sourceUrl": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+          "sourceName": "Anthropic：Research（发表成果 · 网页）",
+          "permalink": "https://aihot.news/items/lnyv9zrzkr45ruc04y4c8043i"
+        },
+        {
+          "id": "vyidfimzzdlvaggg5j3inpio8",
+          "title": "Anthropic 数学家称借助 Claude 攻克 41 年未解的 abc 猜想",
+          "summary": "引用数学家 @__alpoge__ 的帖子：其与一位暂匿名的同事在 grh 证明数日后，大量借助 Claude 得到 abc 猜想（数域上、一致、一阶最优、Szpiro 等）等多项结果，还包括有效 Roth、有效 Mordell、Vojta、全混合 Shimura 簇的有效 Zilber-Pink 等清单。关键是找到了正确的定义；正文指出 abc 猜想由 Joseph Oesterlé 和 David Masser 于 1985 年提出，41 年未解，位于数论中心。作者称已放出仅含陈述的 alpo.ge/statements_only.tar.gz，正式材料即将发布，并坦言部分成果 Scholze 及合作者可能早已先做到。",
+          "source": {
+            "id": "x-account-rohanpaulai",
+            "name": "X：Rohan Paul (@rohanpaul_ai)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/vyidfimzzdlvaggg5j3inpio8",
+            "original": "https://x.com/rohanpaul_ai/status/2130142830475788675"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/vyidfimzzdlvaggg5j3inpio8"
+          },
+          "sourceUrl": "https://x.com/rohanpaul_ai/status/2130142830475788675",
+          "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+          "permalink": "https://aihot.news/items/vyidfimzzdlvaggg5j3inpio8"
+        },
+        {
+          "id": "za17kiaftocbs0wl194xy35pd",
+          "title": "World Labs 发布 Atlas 技术报告：用自回归视角合成统一 3D 重建与生成",
+          "summary": "World Labs 发布 Atlas 技术报告，Atlas 是一个 14B 参数的自回归扩散模型，通过视角合成统一 3D 重建与生成，逐帧生成并以所有先前帧为条件，原生上下文为 128 帧、1280×720。",
+          "source": {
+            "id": "web-world-labs",
+            "name": "World Labs 官方博客"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/za17kiaftocbs0wl194xy35pd",
+            "original": "https://worldlabs.ai/blog/atlas-paper"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/za17kiaftocbs0wl194xy35pd"
+          },
+          "sourceUrl": "https://worldlabs.ai/blog/atlas-paper",
+          "sourceName": "World Labs 官方博客",
+          "permalink": "https://aihot.news/items/za17kiaftocbs0wl194xy35pd"
+        },
+        {
+          "id": "cnke140kohg990jnaiicqriyo",
+          "title": "AISI 评测：Kimi K3.1 Pro 攻防能力接近 Claude Mythos 5",
+          "summary": "英国 AI Security Institute 在三个新增网络靶场评测开源权重模型 Kimi K3.1 Pro，发现其表现与 2026 年 6 月发布的闭源模型 Claude Mythos 5 相当。",
+          "source": {
+            "id": "web-aisi-blog",
+            "name": "英国 AI Security Institute：Blog（网页）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/cnke140kohg990jnaiicqriyo",
+            "original": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/cnke140kohg990jnaiicqriyo"
+          },
+          "sourceUrl": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "sourceName": "英国 AI Security Institute：Blog（网页）",
+          "permalink": "https://aihot.news/items/cnke140kohg990jnaiicqriyo"
+        }
+      ]
+    },
+    {
+      "label": "技巧与观点",
+      "items": [
+        {
+          "id": "a5tj9xg0iw7j3or9y56gx2xv4",
+          "title": "Mustafa Suleyman 呼吁政府以法律界定 AI 发展的安全前沿",
+          "summary": "Microsoft AI 的 Mustafa Suleyman 发文称 2027 年政府需在法律中界定 AI 发展的安全前沿，仅靠行业自律不够。",
+          "source": {
+            "id": "web-microsoft-ai-blog",
+            "name": "Microsoft AI：官方博客（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/a5tj9xg0iw7j3or9y56gx2xv4",
+            "original": "https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/a5tj9xg0iw7j3or9y56gx2xv4"
+          },
+          "sourceUrl": "https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/",
+          "sourceName": "Microsoft AI：官方博客（RSS）",
+          "permalink": "https://aihot.news/items/a5tj9xg0iw7j3or9y56gx2xv4"
+        },
+        {
+          "id": "mubutyih473hx06juaj7ii87n",
+          "title": "Anthropic 分享 PR 每 45 天翻倍后如何让代码审查跟上",
+          "summary": "Anthropic 工程师 Mohamed Hegazy 介绍其合并 PR 数量 23 周增长超过 12 倍（周合并量从 3,099 升至 38,876）、Claude Code 和 Claude 应用 PR 约每 45 天翻倍后，代码审查体系如何跟上。",
+          "source": {
+            "id": "rss-claude-dev",
+            "name": "Anthropic：Claude.dev 开发者博客（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/mubutyih473hx06juaj7ii87n",
+            "original": "https://claude.dev/blog/our-prs-doubled-every-45-days/"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/mubutyih473hx06juaj7ii87n"
+          },
+          "sourceUrl": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+          "sourceName": "Anthropic：Claude.dev 开发者博客（RSS）",
+          "permalink": "https://aihot.news/items/mubutyih473hx06juaj7ii87n"
+        },
+        {
+          "id": "s8gkkfb024qfp3chqtkcgly37",
+          "title": "Anthropic 解析 Claude agent harness 反模式并发布 harness-audit 与 prompt-audit 审计命令",
+          "summary": "Anthropic 开发者博客总结了几类拖累新版 Claude 的 harness 反模式，包括验证仪式、冗余评审、推理脚手架、固定流程、狭窄工具、强制子智能体分工和过小 token 预算等，并在 support-desk 基准上量化其代价，如逐次工具调用评审使单票成本升约 89%，强制委派专家升约 55%。",
+          "source": {
+            "id": "rss-claude-dev",
+            "name": "Anthropic：Claude.dev 开发者博客（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/s8gkkfb024qfp3chqtkcgly37",
+            "original": "https://claude.dev/blog/unhobbling-agent-harnesses/"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/s8gkkfb024qfp3chqtkcgly37"
+          },
+          "sourceUrl": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+          "sourceName": "Anthropic：Claude.dev 开发者博客（RSS）",
+          "permalink": "https://aihot.news/items/s8gkkfb024qfp3chqtkcgly37"
+        }
+      ]
+    }
+  ],
+  "flashes": [
+    {
+      "id": "oxp0wrcxrixiaurjgdb5unywu",
+      "title": "Ed Zitron 撰文分析 NVIDIA 延迟申报 10-Q 与出口管制合规问题",
+      "source": {
+        "id": "rss-ed-zitron",
+        "name": "Ed Zitron 长文 / Where’s Your Ed At（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/oxp0wrcxrixiaurjgdb5unywu",
+        "original": "https://www.wheresyoured.at/the-great-siliconspiracy/"
+      },
+      "publishedAt": "2026-12-08T17:38:24.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/oxp0wrcxrixiaurjgdb5unywu"
+      },
+      "sourceUrl": "https://www.wheresyoured.at/the-great-siliconspiracy/",
+      "sourceName": "Ed Zitron 长文 / Where’s Your Ed At（RSS）",
+      "permalink": "https://aihot.news/items/oxp0wrcxrixiaurjgdb5unywu"
+    },
+    {
+      "id": "exxx79ket9f3us35yfxxv8k6v",
+      "title": "OpenAI 用 Codex 协助发现并追踪 Windows .NET Framework 漏洞，Microsoft 已修复",
+      "source": {
+        "id": "x-account-openai",
+        "name": "X：OpenAI (@OpenAI)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/exxx79ket9f3us35yfxxv8k6v",
+        "original": "https://x.com/OpenAI/status/2130429982266843333"
+      },
+      "publishedAt": "2026-12-08T22:31:03.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/exxx79ket9f3us35yfxxv8k6v"
+      },
+      "sourceUrl": "https://x.com/OpenAI/status/2130429982266843333",
+      "sourceName": "X：OpenAI (@OpenAI)",
+      "permalink": "https://aihot.news/items/exxx79ket9f3us35yfxxv8k6v"
+    },
+    {
+      "id": "jr4ype7v6x3qg57wzeire3x1l",
+      "title": "Anthropic 宣布 Claude Tag 在 Slack 正式可用",
+      "source": {
+        "id": "web-claude-blog",
+        "name": "Claude：Blog（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/jr4ype7v6x3qg57wzeire3x1l",
+        "original": "https://claude.com/blog/claude-tag-generally-available-in-slack"
+      },
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/jr4ype7v6x3qg57wzeire3x1l"
+      },
+      "sourceUrl": "https://claude.com/blog/claude-tag-generally-available-in-slack",
+      "sourceName": "Claude：Blog（网页）",
+      "permalink": "https://aihot.news/items/jr4ype7v6x3qg57wzeire3x1l"
+    },
+    {
+      "id": "sr8negro0jb9ce56he6n94fst",
+      "title": "Nano Banana 3 开始在 Google Pics 推出",
+      "source": {
+        "id": "x-account-google",
+        "name": "X：Google (@Google)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/sr8negro0jb9ce56he6n94fst",
+        "original": "https://x.com/Google/status/2130408856610054484"
+      },
+      "publishedAt": "2026-12-08T21:07:07.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/sr8negro0jb9ce56he6n94fst"
+      },
+      "sourceUrl": "https://x.com/Google/status/2130408856610054484",
+      "sourceName": "X：Google (@Google)",
+      "permalink": "https://aihot.news/items/sr8negro0jb9ce56he6n94fst"
+    },
+    {
+      "id": "p57995hxivrz2juipee98jcpi",
+      "title": "Intuit QuickBooks 插件上线 Claude，面向美国小企业主与会计师开放",
+      "source": {
+        "id": "web-claude-blog",
+        "name": "Claude：Blog（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/p57995hxivrz2juipee98jcpi",
+        "original": "https://claude.com/blog/intuit-quickbooks-in-claude"
+      },
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/p57995hxivrz2juipee98jcpi"
+      },
+      "sourceUrl": "https://claude.com/blog/intuit-quickbooks-in-claude",
+      "sourceName": "Claude：Blog（网页）",
+      "permalink": "https://aihot.news/items/p57995hxivrz2juipee98jcpi"
+    },
+    {
+      "id": "cthj7e8tq1iptqw0imktxrv1x",
+      "title": "Dario Amodei 回应加州 AI 安全法案并给出初步看法",
+      "source": {
+        "id": "x-account-dario",
+        "name": "X：Dario Amodei (@DarioAmodei)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/cthj7e8tq1iptqw0imktxrv1x",
+        "original": "https://x.com/DarioAmodei/status/2130409054237298715"
+      },
+      "publishedAt": "2026-12-08T21:07:54.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/cthj7e8tq1iptqw0imktxrv1x"
+      },
+      "sourceUrl": "https://x.com/DarioAmodei/status/2130409054237298715",
+      "sourceName": "X：Dario Amodei (@DarioAmodei)",
+      "permalink": "https://aihot.news/items/cthj7e8tq1iptqw0imktxrv1x"
+    },
+    {
+      "id": "ftt31yg8l6rbd9i4gljkie8j0",
+      "title": "HappyWan 宣布加入 Runware 创意产品体系",
+      "source": {
+        "id": "x-account-happywan-ai",
+        "name": "X：HappyWan (@HappyWanAI)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ftt31yg8l6rbd9i4gljkie8j0",
+        "original": "https://x.com/HappyWanAI/status/2130236993410048103"
+      },
+      "publishedAt": "2026-12-08T09:44:11.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ftt31yg8l6rbd9i4gljkie8j0"
+      },
+      "sourceUrl": "https://x.com/HappyWanAI/status/2130236993410048103",
+      "sourceName": "X：HappyWan (@HappyWanAI)",
+      "permalink": "https://aihot.news/items/ftt31yg8l6rbd9i4gljkie8j0"
+    },
+    {
+      "id": "dcjw829my3jxnydmqasa48162",
+      "title": "Trail of Bits 基于 500+ 已合并修复发布开源漏洞补丁 playbook",
+      "source": {
+        "id": "rss-trailofbits-ai",
+        "name": "Trail of Bits：AI安全研究"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/dcjw829my3jxnydmqasa48162",
+        "original": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/"
+      },
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/dcjw829my3jxnydmqasa48162"
+      },
+      "sourceUrl": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
+      "sourceName": "Trail of Bits：AI安全研究",
+      "permalink": "https://aihot.news/items/dcjw829my3jxnydmqasa48162"
+    },
+    {
+      "id": "dmhlwljx5oikwp2p46y9l0618",
+      "title": "卡兹克分享100倍优化Prompt及Gemini探索加Claude验证的工作流",
+      "source": {
+        "id": "mp-account-kazike-digital-life",
+        "name": "公众号：数字生命卡兹克"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618",
+        "original": "https://mp.weixin.qq.com/s/1Ba9eTDe6_FeLZMoarSNqQ"
+      },
+      "publishedAt": "2026-12-07T23:56:00.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618"
+      },
+      "sourceUrl": "https://mp.weixin.qq.com/s/1Ba9eTDe6_FeLZMoarSNqQ",
+      "sourceName": "公众号：数字生命卡兹克",
+      "permalink": "https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618"
+    },
+    {
+      "id": "ycl4uow5p8ffdmk355y87739a",
+      "title": "Stanford 研究发现基准测试限制条款增长约70%，研究者可能因评测被起诉",
+      "source": {
+        "id": "hot-web-stanford",
+        "name": "Stanford HAI News（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ycl4uow5p8ffdmk355y87739a",
+        "original": "https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it"
+      },
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ycl4uow5p8ffdmk355y87739a"
+      },
+      "sourceUrl": "https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it",
+      "sourceName": "Stanford HAI News（网页）",
+      "permalink": "https://aihot.news/items/ycl4uow5p8ffdmk355y87739a"
+    }
+  ],
+  "highlights": [
+    {
+      "id": "a5tj9xg0iw7j3or9y56gx2xv4",
+      "title": "Mustafa Suleyman 呼吁政府以法律界定 AI 发展的安全前沿",
+      "summary": "Microsoft AI 的 Mustafa Suleyman 发文称 2027 年政府需在法律中界定 AI 发展的安全前沿，仅靠行业自律不够。",
+      "source": {
+        "id": "web-microsoft-ai-blog",
+        "name": "Microsoft AI：官方博客（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/a5tj9xg0iw7j3or9y56gx2xv4",
+        "original": "https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/a5tj9xg0iw7j3or9y56gx2xv4"
+      }
+    },
+    {
+      "id": "t4ph7ttikklrnxeku0mdrsh6q",
+      "title": "Meta 发布 Muse Ember 1.1，能力提升且每任务成本降至约一半",
+      "summary": "Meta 发布 Muse Ember 1.1，在智能体、编码和多模态任务上较 Muse Ember 1.0 更强，每任务成本约为一半，Artificial Analysis Intelligence Index v5.0.2 得分 40.8、每任务成本 $0.077。",
+      "source": {
+        "id": "web-meta-research",
+        "name": "Meta AI：Research Blog（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q",
+        "original": "https://research.meta.ai/blog/muse-ember-1-1"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q"
+      }
+    },
+    {
+      "id": "lnyv9zrzkr45ruc04y4c8043i",
+      "title": "研究者用 Claude 在公开望远镜档案中发现新的矮行星候选体",
+      "summary": "作者向 Claude Fable 5.2 提出寻找 Planet 9 的提示词，不到五小时，Claude 自行编写 shift and stack 软件并在 TESS 公开档案中发现一个明亮的新矮行星候选体，估计直径 700–900 公里，约为冥王星的三分之一，排名已知矮行星及候选体第 20 位左右。",
+      "source": {
+        "id": "web-anthropic-research",
+        "name": "Anthropic：Research（发表成果 · 网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/lnyv9zrzkr45ruc04y4c8043i",
+        "original": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/lnyv9zrzkr45ruc04y4c8043i"
+      }
+    }
+  ]
+}

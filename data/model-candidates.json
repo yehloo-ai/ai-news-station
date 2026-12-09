@@ -1871,5 +1871,32 @@
     "summary": "Suno 公布一套以人类创作为中心的 AI 音乐变现原则，表示认同 YouTube 等流媒体平台将纯 AI 生成曲目排除出变现的计划。具体措施包括推出可选的 Liner Notes 私密只读链接展示歌曲的人类创作投入，对达到最低可验证人类创作量的歌曲提供 human-authored 徽章选项，并继续与 DSP 等平台扩大合作。",
     "sourceUrl": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
     "sourceName": "Suno：Blog（网页）"
+  },
+  {
+    "observedDate": "2026-12-09",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
+    "summary": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑：可通过点击或提示词隔离单个物体编辑，把平面图拆成背景、物体、文字等图层，并支持透明背景、hex 精确取色、SVG 可编辑文本和场景自适应效果。",
+    "sourceUrl": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "sourceName": "Google DeepMind：Blog（RSS）"
+  },
+  {
+    "observedDate": "2026-12-09",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Meta 发布 Muse Ember 1.1，能力提升且每任务成本降至约一半",
+    "summary": "Meta 发布 Muse Ember 1.1，在智能体、编码和多模态任务上较 Muse Ember 1.0 更强，每任务成本约为一半，Artificial Analysis Intelligence Index v5.0.2 得分 40.8、每任务成本 $0.077。",
+    "sourceUrl": "https://research.meta.ai/blog/muse-ember-1-1",
+    "sourceName": "Meta AI：Research Blog（网页）"
+  },
+  {
+    "observedDate": "2026-12-09",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Anthropic 解析 Claude agent harness 反模式并发布 harness-audit 与 prompt-audit 审计命令",
+    "summary": "Anthropic 开发者博客总结了几类拖累新版 Claude 的 harness 反模式，包括验证仪式、冗余评审、推理脚手架、固定流程、狭窄工具、强制子智能体分工和过小 token 预算等，并在 support-desk 基准上量化其代价，如逐次工具调用评审使单票成本升约 89%，强制委派专家升约 55%。",
+    "sourceUrl": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "sourceName": "Anthropic：Claude.dev 开发者博客（RSS）"
   }
 ]
