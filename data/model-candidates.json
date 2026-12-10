@@ -1898,5 +1898,50 @@
     "summary": "Anthropic 开发者博客总结了几类拖累新版 Claude 的 harness 反模式，包括验证仪式、冗余评审、推理脚手架、固定流程、狭窄工具、强制子智能体分工和过小 token 预算等，并在 support-desk 基准上量化其代价，如逐次工具调用评审使单票成本升约 89%，强制委派专家升约 55%。",
     "sourceUrl": "https://claude.dev/blog/unhobbling-agent-harnesses/",
     "sourceName": "Anthropic：Claude.dev 开发者博客（RSS）"
+  },
+  {
+    "observedDate": "2026-12-10",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Midjourney 发布 V9 图像模型，新增 4K 放大、实时预览与 thinking mode",
+    "summary": "Midjourney 发布 V9 图像模型，主打更细腻、更细节的生成效果。新功能包括输入时的实时图像预览、4K 放大器、新的编辑模型、更好的排版文字，以及面向更长更复杂提示词的 thinking mode。",
+    "sourceUrl": "https://x.com/midjourney/status/2130759354194518145",
+    "sourceName": "X：Midjourney (@midjourney)"
+  },
+  {
+    "observedDate": "2026-12-10",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Black Forest Labs 发布 FLUX 3.1 Video 参考图生视频模型",
+    "summary": "Black Forest Labs 发布 FLUX 3.1 Video，可在一次请求中组合图片、视频片段和音频生成带声音的视频，并保持角色与产品在镜头间的一致性。",
+    "sourceUrl": "https://bfl.ai/blog/flux-3-1-video",
+    "sourceName": "Black Forest Labs：Blog（网页）"
+  },
+  {
+    "observedDate": "2026-12-10",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Google 宣布 Gemini agent for business 今日起全球推出",
+    "summary": "Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出。其引用帖介绍：该工作通用智能体可回答问题、处理知识工作、生成图像媒体并编写运行代码，可在 Web、移动端、CLI、Google Workspace 等入口调用，将推出个人与团队两种形式的 minis，开始接入 Gmail、Docs、Sheets 等 Workspace 应用，支持 Gemini",
+    "sourceUrl": "https://x.com/sundarpichai/status/2130707563381694577",
+    "sourceName": "X：Sundar Pichai (@sundarpichai)"
+  },
+  {
+    "observedDate": "2026-12-10",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Claude 推出 Explore 页面，可查找并基于同事共享的 Artifacts 再创作",
+    "summary": "Anthropic 推出 Claude Explore 页面（beta），同事用 Claude 做的 artifact 可被其他人使用或通过 Make your own 生成私有副本再修改，无需写代码。",
+    "sourceUrl": "https://claude.com/blog/explore-artifacts",
+    "sourceName": "Claude：Blog（网页）"
+  },
+  {
+    "observedDate": "2026-12-10",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "OpenAI 发布 ChatGPT 与 Codex 单次查询水电消耗研究报告",
+    "summary": "OpenAI 发布基于 2026 年 7 月真实请求的数据中心研究报告，估算 ChatGPT 和 Codex 单次查询的资源消耗。典型查询用电 0.33 瓦时，数据中心用水中位数 0.002 毫升；报告称是首个同时统计数据中心用水和发电用水的行业研究。数据覆盖其推理容量约四分之一，未含训练、API 流量等；3 至 7 月平均每查询用电下降 27%，数据中心用水下降 49%。",
+    "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "sourceName": "OpenAI 官网动态"
   }
 ]
