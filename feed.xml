@@ -5,167 +5,167 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:46:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 23:59:27 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>以前买 Mac 交「苹果税」，现在买 Mac 避「AI 税」</title>
-      <link>https://www.ifanr.com/1699994?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>除了算力够用，更在于：端侧模型与真前沿的距离越来越近了。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Thu, 10 Dec 2026 06:20:18 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1699994?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1699994?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+      <title>HomeView的第一个大更新让您和像ChatGPT和克洛德这样的人工智能助手聊天</title>
+      <link>https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants</link>
+      <description>苹果现在让HomeView用户与ChatGPT,双子座和克洛德等第三方人工智能聊天员交谈,感谢HomeView软件第27.3版今天推出,这是9to5Mac报道的最近发布的智能显示的首个主要软件更新. 作为更新的一部分,"支持了第三-</description>
+      <pubDate>Thu, 10 Dec 2026 16:59:56 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants</guid>
+      <source url="https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants">The Verge AI</source>
     </item>
     <item>
-      <title>监督机器学习,从人口调查数据中预测亲密伴侣的暴力行为</title>
-      <link>https://arxiv.org/abs/2612.13757</link>
-      <description>亲密伴侣暴力是性别暴力最普遍的形式之一,对包括加纳在内的整个社会的妇女健康、安全和福祉构成重大威胁。</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.13757</guid>
-      <source url="https://arxiv.org/abs/2612.13757">ArXiv ML</source>
+      <title>Jensen Huang说,Nvidia将“保留”人工智能云系统,以打击芯片走私活动。</title>
+      <link>https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing</link>
+      <description>Nvidia CEOJensen Huang说,该公司将针对芯片走私问题采取新的合规策略。 在为美国众议院情报委员会举行闭门听证会准备的言论中,Huang说,Nvidia将“保留”它提供给区域的计算机系统的所有权a。</description>
+      <pubDate>Thu, 10 Dec 2026 16:28:16 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing</guid>
+      <source url="https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing">The Verge AI</source>
     </item>
     <item>
-      <title>PIKA: 冰川质量平衡预测的物理- 成型 Koopman 自动编码器</title>
-      <link>https://arxiv.org/abs/2612.13758</link>
-      <description>人为气候变暖正导致全球冰川大规模持续丧失,威胁到季节性融水供应并导致海平面上升。 然而,多年冰川质量平衡预测仍然很困难,因为实地观测是垃圾堆。</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.13758</guid>
-      <source url="https://arxiv.org/abs/2612.13758">ArXiv ML</source>
+      <title>黄仁勋向美国国会说明英伟达防止芯片转售的端到端合规方案</title>
+      <link>https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/</link>
+      <description>黄仁勋第三次出席美国国会作证，宣布英伟达将转向端到端合规业务模式：向云服务商交付完整计算机系统而非单个部件，保留系统所有权并要求披露所有终端用户，必要时需获得美国商务部许可，同时将实地检查设备以核实合规情况。</description>
+      <pubDate>Thu, 10 Dec 2026 21:20:03 +0000</pubDate>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/</guid>
+      <source url="https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/">TechCrunch：AI（RSS）</source>
     </item>
     <item>
-      <title>Next-Generation ETA 预测:不确定的- 智能概率的多任务模型化 即时交付</title>
-      <link>https://arxiv.org/abs/2612.13759</link>
-      <description>准确的估计抵达时间预测对于点播交付平台至关重要,但必须在快速的发售转移、各种地理图、商业伙伴和消费者以及长尾业务边缘c 下运作。</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.13759</guid>
-      <source url="https://arxiv.org/abs/2612.13759">ArXiv ML</source>
+      <title>Google 联合 Samsung、Gentle Monster、Warby Parker 推出的 Gemini 智能眼镜今日开售</title>
+      <link>https://x.com/Google/status/2131128559779614918</link>
+      <description>Google 宣布与 Samsung、Gentle Monster 和 Warby Parker 合作打造的智能眼镜今日开始上架销售。眼镜在镜片两侧都做了隐私设计，并内置 Gemini 提供全天候帮助，官方示例包括翻译、导购、播放音乐和添加购物清单等用途。</description>
+      <pubDate>Thu, 10 Dec 2026 20:46:57 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Google/status/2131128559779614918</guid>
+      <source url="https://x.com/Google/status/2131128559779614918">X：Google (@Google)</source>
     </item>
     <item>
-      <title>SHAPE: 预测概率时间系列的 Shift-Aware 偏好调整</title>
-      <link>https://arxiv.org/abs/2612.13760</link>
-      <description>概率时间序列预测(PTSF)对于对风险敏感的应用至关重要,因为它旨在提供准确的预测和可靠的不确定性估计。 然而,现实世界的PTSF往往面临分布变化,未来时间干燥。</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.13760</guid>
-      <source url="https://arxiv.org/abs/2612.13760">ArXiv ML</source>
+      <title>Google 新的双子座转录模型已经建入应用中</title>
+      <link>https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model</link>
+      <description>Google正在推出两个用于音频转录的人工智能模型,它们可以在双子座应用程序内部使用,该公司说,这些模型是双子座Trancis Live 1和双子座Trancis 1,"交付更精确",让用户根据Google添加多达1000个自定义名词.</description>
+      <pubDate>Thu, 10 Dec 2026 14:29:32 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model</guid>
+      <source url="https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model">The Verge AI</source>
     </item>
     <item>
-      <title>达尔文培训:用噪音标签进行学习的历史-依赖性柔性再加权</title>
-      <link>https://arxiv.org/abs/2612.13761</link>
-      <description>深神经网络可以记忆被腐蚀的训练标签,损害通俗化。 现有方法通过样本选择、强目标、多网络培训或用干净的验证数据进行元学习来解决标签噪声。</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.13761</guid>
-      <source url="https://arxiv.org/abs/2612.13761">ArXiv ML</source>
+      <title>您点( D)</title>
+      <link>https://www.youtube.com/watch?v=yMjaeaVdmm8</link>
+      <description>在 ChatGPT 中见到你的点- 它能帮助你做任何事。 现在可以提供给 ChatGPT 的 Plus, Pro, Business, 和 Enterprise 用户。</description>
+      <pubDate>Thu, 10 Dec 2026 19:07:27 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=yMjaeaVdmm8</guid>
+      <source url="https://www.youtube.com/watch?v=yMjaeaVdmm8">OpenAI</source>
     </item>
     <item>
-      <title>Nvidia 延迟提交的季报将更新风险因素从 3 项增至 11 项</title>
-      <link>https://x.com/rohanpaul_ai/status/2130860063015465419</link>
-      <description>Nvidia 延迟提交的季度文件将更新风险因素从 3 项增至 11 项。其中一项涉及 neocloud GPU 租赁伙伴，Nvidia 已承诺买下其无法外售的产能，该承诺与 11 月披露的最高 1180 亿美元担保并列，其中 1050 亿美元覆盖俄亥俄州一个与 OpenAI 关联园区的租约，Nvidia 称至今未付款。</description>
-      <pubDate>Thu, 10 Dec 2026 03:00:03 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2130860063015465419</guid>
-      <source url="https://x.com/rohanpaul_ai/status/2130860063015465419">X：Rohan Paul (@rohanpaul_ai)</source>
+      <title>英国上诉法院裁定 Getty 诉 Stability AI 败诉，模型权重本身不构成侵权副本</title>
+      <link>https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/</link>
+      <description>英国英格兰及威尔士上诉法院一致驳回 Getty Images 的上诉，认定 Stable Diffusion 导入英国的模型权重不属于侵权副本。理由是英国 1988 年版权法的进口与分发条款一般只适用于实体物，且模型本身既不含完整照片也不含其实质性部分。法院同时强调，若模型被证明存储了受版权作品，或预装在设备上进口，结果可能不同。</description>
+      <pubDate>Thu, 10 Dec 2026 19:01:31 +0000</pubDate>
+      <guid isPermaLink="true">https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/</guid>
+      <source url="https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/">The Decoder：AI News（RSS）</source>
     </item>
     <item>
-      <title>Nvidia补交10-Q披露SEC、DOJ等多方调查，承认出口违规合理可能，或面临重大罚款</title>
-      <link>https://x.com/indigox/status/2130839729851756794</link>
-      <description>Nvidia在SEC最后期限前补交延迟的10-Q，披露SEC、DOJ、商务部和多个州的调查，并承认美国认定与一家未具名客户相关的出口违规合理可能，罚款可能达到重大程度。同日，Megaspeed走私案新增被告，美国国会年终国防法案写入芯片和设备出口管制条款。Nvidia CEO黄仁勋本周将出席美国众议院情报委员会的闭门听证。</description>
-      <pubDate>Thu, 10 Dec 2026 01:39:15 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/indigox/status/2130839729851756794</guid>
-      <source url="https://x.com/indigox/status/2130839729851756794">X：indigo (@indigox)</source>
+      <title>Epoch AI 分析 OpenAI 与 Anthropic 收入若持续增长，2027 年或达 5000 亿至 1 万亿美元</title>
+      <link>https://epochai.substack.com/p/what-happens-if-ai-revenue-growth</link>
+      <description>Epoch AI 客座文章提出模型：OpenAI 与 Anthropic 合并年化收入在 2026 年 9 月约 1200 亿美元（OpenAI 约 500 亿、Anthropic 约 700 亿），基准月增速约 10%，其间两次“解锁”式激增分别与编码和智能体相关。</description>
+      <pubDate>Thu, 10 Dec 2026 18:26:05 +0000</pubDate>
+      <guid isPermaLink="true">https://epochai.substack.com/p/what-happens-if-ai-revenue-growth</guid>
+      <source url="https://epochai.substack.com/p/what-happens-if-ai-revenue-growth">Epoch AI：Gradient Updates（RSS）</source>
     </item>
     <item>
-      <title>Anthropic 推出 Claude 电子表格编辑 Beta 功能，支持 250+ 函数</title>
-      <link>https://x.com/adocomplete/status/2130825320840434089</link>
-      <description>Anthropic 推出 Claude 电子表格编辑功能的 Beta 版，公式保留在单元格中可核查每个数字的来源，Claude 每次改动会以轮廓高亮并支持单独撤销。右键单元格可查看修改历史，支持 250+ 函数和 Excel、CSV、Google Sheets 导入，不含宏、VBA 或实时连接数据，面向 Pro、Max、Ultra、Team 和 Enterprise 用户开放。</description>
-      <pubDate>Thu, 10 Dec 2026 00:41:59 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/adocomplete/status/2130825320840434089</guid>
-      <source url="https://x.com/adocomplete/status/2130825320840434089">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</source>
+      <title>规范的加密</title>
+      <link>https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai</link>
+      <description>上周,联邦政府说,人工智能公司已经发现了一些保护互联网的密码学的弱点。 细节一直不见踪影。 在政府公告、新闻稿、新闻报导、社交媒体的谣言和猜测看来是永无止境的。</description>
+      <pubDate>Thu, 10 Dec 2026 12:37:01 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai</guid>
+      <source url="https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai">The Verge AI</source>
     </item>
     <item>
-      <title>英伟达延迟提交10-Q，风险因素增至11项</title>
-      <link>https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/</link>
-      <description>英伟达向美国证券交易委员会提交延迟的季度10-Q报告，风险因素从上季度的3项增至11项，部分措辞从潜在问题转为承认现存问题。报告披露财务内控不可再依赖、出口合规罚款可能重大、1180亿美元担保、H200对华业务计提4亿美元亏损、非上市证券约18亿美元减值，并首次警告129.3亿美元收购Hugging Face的交易可能受反开源游说影响。</description>
-      <pubDate>Thu, 10 Dec 2026 00:38:14 +0000</pubDate>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/</guid>
-      <source url="https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/">TechCrunch：AI（RSS）</source>
+      <title>Google Labs 发布智能眼镜，重 41g 续航最长 9 小时并支持 70+ 语言实时翻译</title>
+      <link>https://x.com/joshwoodward/status/2131074439009947711</link>
+      <description>Josh Woodward 宣布智能眼镜从今天起开售，重 41g，单次充电最长可用 9 小时，支持 70+ 种语言实时翻译，并配有物理开关。他还提到音质表现不错，适合外出通话和听音乐。</description>
+      <pubDate>Thu, 10 Dec 2026 17:11:54 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/joshwoodward/status/2131074439009947711</guid>
+      <source url="https://x.com/joshwoodward/status/2131074439009947711">X：Josh Woodward (@joshwoodward, Google Labs VP)</source>
     </item>
     <item>
-      <title>派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等</title>
-      <link>https://sspai.com/post/120288</link>
-      <description>字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。查看全文</description>
-      <pubDate>Thu, 10 Dec 2026 08:15:46 +0800</pubDate>
-      <guid isPermaLink="true">https://sspai.com/post/120288</guid>
-      <source url="https://sspai.com/post/120288">少数派</source>
+      <title>开始使用 ChatGPT 空间</title>
+      <link>https://www.youtube.com/watch?v=2JThQ9PPw7s</link>
+      <description>ChatGPT Space 是一个创建、整理和分享您在 ChatGPT 中的工作的地方。 您可以与 ChatGPT 构建交互页面和演示, 并邀请其他人与您合作。 在此视频中, 我们将展示您如何从头开始创建您的第一页, 或者从现有的聊天中编辑它 。</description>
+      <pubDate>Thu, 10 Dec 2026 17:00:02 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=2JThQ9PPw7s</guid>
+      <source url="https://www.youtube.com/watch?v=2JThQ9PPw7s">OpenAI</source>
     </item>
     <item>
-      <title>早报｜黄仁勋年薪降至1美元，英伟达补交财报/三星官宣史上最大收购/甄子丹将担任TGA颁奖嘉宾</title>
-      <link>https://www.ifanr.com/1700019?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>· 苹果 App Store 等五项服务崩了，现已全部恢复 · 中国科大「词元计划」用量突破 10 万亿，师生每天可领 1 亿 Token · 华为否认余承东不再负责 AI 大模型业务传闻#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Thu, 10 Dec 2026 00:09:32 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1700019?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1700019?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+      <title>Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</link>
+      <description>Google 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款语音转写模型，是其首个采用新命名体系的 Gemini Audio 模型。</description>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</guid>
+      <source url="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Google Blog：AI（RSS）</source>
     </item>
     <item>
-      <title>CMU 推出 Safety Nudges 浏览器扩展，在 ChatGPT 和 Claude 对话中实时提示潜在风险</title>
-      <link>https://blog.ml.cmu.edu/2026/12/09/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/</link>
-      <description>CMU 团队发布 Safety Nudges，一款 Chrome 扩展，用另一个提供商的外部 LLM 审查 ChatGPT 和 Claude 的对话，按 14 类风险（含过度自信、潜在幻觉、谄媚、拟人化语言、隐私风险）给出上下文警告、风险等级和证据片段。</description>
-      <pubDate>Thu, 10 Dec 2026 00:07:59 +0000</pubDate>
-      <guid isPermaLink="true">https://blog.ml.cmu.edu/2026/12/09/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/</guid>
-      <source url="https://blog.ml.cmu.edu/2026/12/09/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/">CMU：Machine Learning Blog</source>
+      <title>Microsoft MAI Code 2.1 以 1/10 成本在 AA Coding Index 达到第 6 名，与 GPT 6.2 Astra 同分</title>
+      <link>https://x.com/MicrosoftAI/status/2131059553689280603</link>
+      <description>Microsoft AI 宣布 MAI Code 2.1 在 Artificial Analysis Coding Agent Index 得分 53，排第 6，与 GPT 6.2 Astra 同分但每任务成本约为其 1/10，比 MAI Code 2 提升 14 分。该结果基于 GitHub Copilot CLI 测得，官方称即将通过 GitHub Copilot 和 Microsoft Foundry 向开发者开放。</description>
+      <pubDate>Thu, 10 Dec 2026 16:12:45 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/MicrosoftAI/status/2131059553689280603</guid>
+      <source url="https://x.com/MicrosoftAI/status/2131059553689280603">X：Microsoft AI (@MicrosoftAI)</source>
     </item>
     <item>
-      <title>卡兹克开源 Agent Cast Skill，让 Claude、GPT 和 Gemini 在原客户端里互相派活协同</title>
-      <link>https://mp.weixin.qq.com/s/DJbTeSLYLn3qVMPA2O_5_g</link>
-      <description>作者开源了名为 Agent Cast 的 Skill（MIT 协议，地址 https://github.com/KKKKhazix/khazix-skills/tree/main/agent-cast），让用户在 Claude Code、Codex、Antigravity 等原有 Agent 客户端中用一句话调用其他 Agent 协同，无需切换窗口复制粘贴。</description>
-      <pubDate>Wed, 09 Dec 2026 23:56:00 +0000</pubDate>
-      <guid isPermaLink="true">https://mp.weixin.qq.com/s/DJbTeSLYLn3qVMPA2O_5_g</guid>
-      <source url="https://mp.weixin.qq.com/s/DJbTeSLYLn3qVMPA2O_5_g">公众号：数字生命卡兹克</source>
+      <title>我戴了Google流行的新人工智能眼镜一周</title>
+      <link>https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on</link>
+      <description>本周早些时候,我站在纽约公共图书馆外,大叫着要和双子座聊天的出租车。人工智能助理通过我头上的一双Android XR眼镜收听,推荐了几家附近咖啡店,这些咖啡店提供轻口咬口,在相片中看起来很酷。</description>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on</guid>
+      <source url="https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on">The Verge AI</source>
     </item>
     <item>
-      <title>OpenAI说,ChatGPT对与他人的“暴力风险”对话有新的干预。</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations</link>
-      <description>OpenAI在ChatGPT中详述了新的保障措施,以干预“显示持久性和对暴力的兴趣 ” 的对话,包括自动的聊天警告、结束交谈和剥夺用户的账户访问。它声称,在测试中,有允许保护的账户发送了43个</description>
-      <pubDate>Wed, 09 Dec 2026 18:19:04 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations">The Verge AI</source>
+      <title>Google DeepMind 发布 AlphaFold Kinome 预测细胞激酶信号网络</title>
+      <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link>
+      <description>Google DeepMind 发布基于 AlphaFold 3 的分子生物学模型 AlphaFold Kinome，预测激酶如何给目标蛋白加上磷酸标签以调控细胞信号。</description>
+      <pubDate>Thu, 10 Dec 2026 13:59:25 +0000</pubDate>
+      <guid isPermaLink="true">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</guid>
+      <source url="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/">Google DeepMind：Blog（RSS）</source>
     </item>
     <item>
-      <title>OpenClaw 12.6+ 支持 Google AI Ultra 订阅直连 Gemini 4 模型</title>
-      <link>https://x.com/openclaw/status/2130793311766233305</link>
-      <description>OpenClaw 宣布 12.6+ 版本正式支持在产品内直接使用 Google AI Ultra 订阅，并获得 GoogleDeepMind 官方支持。用户可直接用 Gemini 4 模型，无需 API key，目前以 pilot 形式提供，采用独立用量额度，只需 Sign in with Google 登录。</description>
-      <pubDate>Wed, 09 Dec 2026 22:34:48 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/openclaw/status/2130793311766233305</guid>
-      <source url="https://x.com/openclaw/status/2130793311766233305">X：OpenClaw (@openclaw)</source>
+      <title>字节、阿里、Sand.ai，AI 视频打响新一轮商业化战争</title>
+      <link>http://www.geekpark.net/news/375235</link>
+      <description>作者｜Moonshot 编辑｜郑玄 在通用大模型领域，OpenAI、Anthropic 和 Google（OAG）常被称为全球大模型的「御三家」。 到了 2026 年底，国产视频模型也出现了类似的竞争故事。今年风光了一整年的 Seedance，迎来了两个强劲的挑战者：Sand.ai 的 MAGI-2，以及阿里于 12 月 8 日发布的 HappyWan。 近期，三款模型一度占据 Higgsfield Arena 视频模型盲测榜单的前三席。 12 月 7 日 Higgsfield Arena 的榜单记录｜图片来源：SandBase 国产 AI 视频领域，似乎也有了自己的「御三家」。 三家公司的体</description>
+      <pubDate>Thu, 10 Dec 2026 21:03:03 +0800</pubDate>
+      <guid isPermaLink="true">http://www.geekpark.net/news/375235</guid>
+      <source url="http://www.geekpark.net/news/375235">极客公园</source>
     </item>
     <item>
-      <title>Google AI Ultra 订阅者可在 Amp、OpenCode 等第三方编码 Agent 中使用 Gemini 4</title>
-      <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/</link>
-      <description>Google 推出试点，Google AI Ultra 订阅者可获独立月度额度，在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中直接使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。</description>
-      <pubDate>Wed, 09 Dec 2026 22:30:00 +0000</pubDate>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/</guid>
-      <source url="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/">Google Blog：AI（RSS）</source>
+      <title>70 亿美元估值，一年半翻 10 倍，这家公司要做给 Agent 做「谷歌」</title>
+      <link>http://www.geekpark.net/news/375233</link>
+      <description>作者｜Wildcard 编辑｜靖宇 为验证一家刚拿到天价融资的初创公司到底有什么壁垒，我在终端里花五分钱跑了一次接口请求。 输入一长串自然语言，让它去找「独立工程师分析传统关键词搜索，为何对 AI Agent 和 RAG 失效的博客」。1.83 秒后，屏幕跳出 5 条 JSON 格式的结果。里面没有一条 SEO 营销聚合页，直接捞出了 2026 年的几篇 arXiv 最新检索论文，以及独立工程师 Sara Zan 探讨 grep 与向量数据库优劣的技术长文。 提供这个接口的公司叫 Exa。 就在当地时间 12 月 9 日，这家连 C 端网页搜索首页都主动砍掉的 AI 搜索基础设施公司，宣布完成</description>
+      <pubDate>Thu, 10 Dec 2026 20:18:31 +0800</pubDate>
+      <guid isPermaLink="true">http://www.geekpark.net/news/375233</guid>
+      <source url="http://www.geekpark.net/news/375233">极客公园</source>
     </item>
     <item>
-      <title>Midjourney 向往期订阅用户发放 25 张免费图片额度以体验 V9 模型</title>
-      <link>https://x.com/midjourney/status/2130785527070949681</link>
-      <description>Midjourney 宣布曾订阅但当前未付费的用户可直接登录，免费获得 25 张图片额度，试用其最新 V9 图像模型。其引用内容介绍 V9 带来 live-image 预览（输入时实时呈现）、4K 放大器、新编辑模型、更好的排版以及支持更长复杂提示词的 thinking mode。</description>
-      <pubDate>Wed, 09 Dec 2026 22:03:52 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/midjourney/status/2130785527070949681</guid>
-      <source url="https://x.com/midjourney/status/2130785527070949681">X：Midjourney (@midjourney)</source>
+      <title>当 Agent 开始自己查数据，亚马逊押注了一只「鸭子」</title>
+      <link>http://www.geekpark.net/news/375231</link>
+      <description>今年的 AWS re:Invent 上，风头最盛的明星之一，是一只「鸭子」——开源数据库 DuckDB。在数据分析师和开发者圈子里，它早就小有名气，但这一次待遇明显不一样了：DuckLAB 联合创始人 Hannes Mühleisen 连续两天登上大会主舞台。AWS CEO Matt Garman 一再强调 DuckDB 的重要性：「未来，AWS 希望开发者和 AI Agent 用同一套 DuckDB 查询语言，就能把亚马逊旗下各种数据分析服务都调动起来。」「为 Agent 重构云基础设施」，是贯穿今年大会的主线。芯片决定了大模型跑得多快，但一个 Agent 能不能真替人干活，还得看它能不能从</description>
+      <pubDate>Thu, 10 Dec 2026 19:24:24 +0800</pubDate>
+      <guid isPermaLink="true">http://www.geekpark.net/news/375231</guid>
+      <source url="http://www.geekpark.net/news/375231">极客公园</source>
     </item>
     <item>
-      <title>AI 加密恐慌解读：公钥密码学为何可能被 AI 攻破</title>
-      <link>https://www.understandingai.org/p/the-ai-encryption-scare-explained</link>
-      <description>Understanding AI 撰文解释近期 AI 与加密相关的风波：Anthropic 公布针对 ML-KEM 的理论攻击，NSA 随后建议加速向后量子密码过渡，Cloudflare CEO 称事情重大但不能透露细节。</description>
-      <pubDate>Wed, 09 Dec 2026 21:45:40 +0000</pubDate>
-      <guid isPermaLink="true">https://www.understandingai.org/p/the-ai-encryption-scare-explained</guid>
-      <source url="https://www.understandingai.org/p/the-ai-encryption-scare-explained">Timothy B. Lee：Understanding AI（RSS）</source>
+      <title>美国众议院两项法案拟对开源权重模型实施KYC审查并限制权重发布</title>
+      <link>https://twitter.com/superalesha/status/2130956967006908910</link>
+      <description>X用户Alexey Fateev称，美国众议院正推进两项针对开源权重AI的两党法案：一项要求平台对上传或下载特定开源AI模型的用户进行身份登记，另一项拟在相关机构出具认定后限制美国境内模型权重发布，并设有罚款条款。</description>
+      <pubDate>Thu, 10 Dec 2026 09:25:06 +0000</pubDate>
+      <guid isPermaLink="true">https://twitter.com/superalesha/status/2130956967006908910</guid>
+      <source url="https://twitter.com/superalesha/status/2130956967006908910">Hacker News：AI 热帖</source>
     </item>
     <item>
-      <title>英伟达申报披露黄仁勋年度基本薪资降至1美元</title>
-      <link>https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm</link>
-      <description>英伟达12月9日提交的申报披露，黄仁勋复任首席执行官后，年度基本薪资降至1美元，直至2028财年末不参加现金激励计划，也不会在预计于2027年3月进行的2028财年高管薪酬流程中获得新股权奖励。四位高管各获目标价值1,500万美元的限制性股票单位。Colette Kress因代理首席执行官另获25万美元现金津贴及目标价值2,000万美元的限制性股票单位。</description>
-      <pubDate>Wed, 09 Dec 2026 21:39:34 +0000</pubDate>
-      <guid isPermaLink="true">https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm</guid>
-      <source url="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm">英伟达证券申报</source>
+      <title>NVIDIA的人工智能 刚让游戏物理学疯狂快</title>
+      <link>https://www.youtube.com/watch?v=BsfkD3cw1fU</link>
+      <description>https://zhoujingyu.com/nedo/ Try out:https://zhoujingyu.com/nedo/? 全屏 WebGPU:https://x.com/scottstts/status/2130085353239261390 https://github.com/scottstts/NeDO-Web-Simht</description>
+      <pubDate>Thu, 10 Dec 2026 09:22:15 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=BsfkD3cw1fU</guid>
+      <source url="https://www.youtube.com/watch?v=BsfkD3cw1fU">Two Minute Papers</source>
     </item>
   </channel>
 </rss>
