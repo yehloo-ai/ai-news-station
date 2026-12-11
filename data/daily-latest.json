@@ -1,62 +1,82 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T00:00:22.491Z",
-  "windowStart": "2026-12-09T00:00:00.000Z",
-  "windowEnd": "2026-12-10T00:00:00.000Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T00:00:03.439Z",
+  "windowStart": "2026-12-10T00:00:00.000Z",
+  "windowEnd": "2026-12-11T00:00:00.000Z",
   "links": {
-    "aihot": "https://aihot.news/daily/2026-12-10"
+    "aihot": "https://aihot.news/daily/2026-12-11"
   },
   "attribution": {
     "name": "AIHOT",
-    "url": "https://aihot.news/daily/2026-12-10"
+    "url": "https://aihot.news/daily/2026-12-11"
   },
   "lead": {
-    "title": "Google 宣布 Gemini agent for business 今日起全球推出",
-    "leadParagraph": "Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出。其引用帖介绍：该工作通用智能体可回答问题、处理知识工作、生成图像媒体并编写运行代码，可在 Web、移动端、CLI、Google Workspace 等入口调用，将推出个人与团队两种形式的 minis，开始接入 Gmail、Docs、Sheets 等 Workspace 应用，支持 Gemini 4 Neon 并动态路由 Gemini 4 Argon 和 Gemini 4 Hydrogen，管理员可选用 Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型下周起陆续开放，并配有管理控制台、微 VM 沙箱、Agent Gateway 与 Model Armor 等治理与安全机制。"
+    "title": "Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放",
+    "leadParagraph": "Anthropic 宣布 Claude Duet 面向 Pro、Max、Ultra 和 Team 订阅用户全面开放，提供 iOS、Android、Mac 和网页端，EEA、英国和瑞士暂不支持，企业计划可申请私测。"
   },
   "sections": [
     {
       "label": "模型发布/更新",
       "items": [
         {
-          "id": "z0o1t3hzpysd8oz1g6moybqqi",
-          "title": "Midjourney 发布 V9 图像模型，新增 4K 放大、实时预览与 thinking mode",
-          "summary": "Midjourney 发布 V9 图像模型，主打更细腻、更细节的生成效果。新功能包括输入时的实时图像预览、4K 放大器、新的编辑模型、更好的排版文字，以及面向更长更复杂提示词的 thinking mode。",
+          "id": "qpxu178xrildm3xpyotq3hiet",
+          "title": "Google DeepMind 发布 AlphaFold Kinome 预测细胞激酶信号网络",
+          "summary": "Google DeepMind 发布基于 AlphaFold 3 的分子生物学模型 AlphaFold Kinome，预测激酶如何给目标蛋白加上磷酸标签以调控细胞信号。",
           "source": {
-            "id": "x-account-midjourney",
-            "name": "X：Midjourney (@midjourney)"
+            "id": "web-deepmind-blog",
+            "name": "Google DeepMind：Blog（RSS）"
           },
           "links": {
-            "aihot": "https://aihot.news/items/z0o1t3hzpysd8oz1g6moybqqi",
-            "original": "https://x.com/midjourney/status/2130759354194518145"
+            "aihot": "https://aihot.news/items/qpxu178xrildm3xpyotq3hiet",
+            "original": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
           },
           "attribution": {
             "name": "AIHOT",
-            "url": "https://aihot.news/items/z0o1t3hzpysd8oz1g6moybqqi"
+            "url": "https://aihot.news/items/qpxu178xrildm3xpyotq3hiet"
           },
-          "sourceUrl": "https://x.com/midjourney/status/2130759354194518145",
-          "sourceName": "X：Midjourney (@midjourney)",
-          "permalink": "https://aihot.news/items/z0o1t3hzpysd8oz1g6moybqqi"
+          "sourceUrl": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "sourceName": "Google DeepMind：Blog（RSS）",
+          "permalink": "https://aihot.news/items/qpxu178xrildm3xpyotq3hiet"
         },
         {
-          "id": "wd9ocbtzpxyw2u651kk63jz5h",
-          "title": "Black Forest Labs 发布 FLUX 3.1 Video 参考图生视频模型",
-          "summary": "Black Forest Labs 发布 FLUX 3.1 Video，可在一次请求中组合图片、视频片段和音频生成带声音的视频，并保持角色与产品在镜头间的一致性。",
+          "id": "nzxyrbu2dkgzh74kwba92j9f6",
+          "title": "Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型",
+          "summary": "Google 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款语音转写模型，是其首个采用新命名体系的 Gemini Audio 模型。",
           "source": {
-            "id": "web-black-forest-labs-blog",
-            "name": "Black Forest Labs：Blog（网页）"
+            "id": "web-google-blog-models-research",
+            "name": "Google Blog：AI（RSS）"
           },
           "links": {
-            "aihot": "https://aihot.news/items/wd9ocbtzpxyw2u651kk63jz5h",
-            "original": "https://bfl.ai/blog/flux-3-1-video"
+            "aihot": "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6",
+            "original": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
           },
           "attribution": {
             "name": "AIHOT",
-            "url": "https://aihot.news/items/wd9ocbtzpxyw2u651kk63jz5h"
+            "url": "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6"
           },
-          "sourceUrl": "https://bfl.ai/blog/flux-3-1-video",
-          "sourceName": "Black Forest Labs：Blog（网页）",
-          "permalink": "https://aihot.news/items/wd9ocbtzpxyw2u651kk63jz5h"
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "sourceName": "Google Blog：AI（RSS）",
+          "permalink": "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6"
+        },
+        {
+          "id": "ylqraedgsbqg3tqn7yhrnjktn",
+          "title": "Qwen 发布 Qwen-SVG：用纯代码统一生成视觉、语言与音频",
+          "summary": "Qwen 团队发布 Qwen-SVG，提出用单一 SVG 代码表示统一生成视觉、语言和音频：图像和视频由 <path>、渐变和 <animateTransform> 绘制，文本用 <text> 排版或路径描摹笔画，音频用 <cosine> 存储量化余弦系数、<band> 描述噪声能量，由 JavaScript 解码重建语音、音效和音乐。",
+          "source": {
+            "id": "json-qwen-github",
+            "name": "Qwen GitHub"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/ylqraedgsbqg3tqn7yhrnjktn",
+            "original": "https://github.com/QwenLM/Qwen-SVG"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/ylqraedgsbqg3tqn7yhrnjktn"
+          },
+          "sourceUrl": "https://github.com/QwenLM/Qwen-SVG",
+          "sourceName": "Qwen GitHub",
+          "permalink": "https://aihot.news/items/ylqraedgsbqg3tqn7yhrnjktn"
         }
       ]
     },
@@ -64,84 +84,44 @@
       "label": "产品发布/更新",
       "items": [
         {
-          "id": "c7mjld28rsiewm5w08u7v9nss",
-          "title": "Google 宣布 Gemini agent for business 今日起全球推出",
-          "summary": "Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出。其引用帖介绍：该工作通用智能体可回答问题、处理知识工作、生成图像媒体并编写运行代码，可在 Web、移动端、CLI、Google Workspace 等入口调用，将推出个人与团队两种形式的 minis，开始接入 Gmail、Docs、Sheets 等 Workspace 应用，支持 Gemini 4 Neon 并动态路由 Gemini 4 Argon 和 Gemini 4 Hydrogen，管理员可选用 Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型下周起陆续开放，并配有管理控制台、微 VM 沙箱、Agent Gateway 与 Model Armor 等治理与安全机制。",
-          "source": {
-            "id": "x-account-sundarpichai",
-            "name": "X：Sundar Pichai (@sundarpichai)"
-          },
-          "links": {
-            "aihot": "https://aihot.news/items/c7mjld28rsiewm5w08u7v9nss",
-            "original": "https://x.com/sundarpichai/status/2130707563381694577"
-          },
-          "attribution": {
-            "name": "AIHOT",
-            "url": "https://aihot.news/items/c7mjld28rsiewm5w08u7v9nss"
-          },
-          "sourceUrl": "https://x.com/sundarpichai/status/2130707563381694577",
-          "sourceName": "X：Sundar Pichai (@sundarpichai)",
-          "permalink": "https://aihot.news/items/c7mjld28rsiewm5w08u7v9nss"
-        },
-        {
-          "id": "aquwm6g0rg4fresioh4gv7drt",
-          "title": "Cloudflare 开源新版 security-audit-skill：10 个已知漏洞盲测找到 7 个",
-          "summary": "Cloudflare 开源新版 security-audit-skill，把审计编排从提示词改为代码 harness，无需专用安全模型即可运行。盲测 10 个自家已修复漏洞找到 7 个，每次全量审计成本约 $15 到 $100，同代码两次运行一致率约 90%，高于所测开源工具的约 50%。",
-          "source": {
-            "id": "rss-cloudflare-blog",
-            "name": "Cloudflare AI 博客"
-          },
-          "links": {
-            "aihot": "https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt",
-            "original": "https://blog.cloudflare.com/new-security-audit-skill/"
-          },
-          "attribution": {
-            "name": "AIHOT",
-            "url": "https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt"
-          },
-          "sourceUrl": "https://blog.cloudflare.com/new-security-audit-skill/",
-          "sourceName": "Cloudflare AI 博客",
-          "permalink": "https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt"
-        },
-        {
-          "id": "jtlb30g27wqyt8d2ost34n8b6",
-          "title": "Google AI Ultra 订阅者可在 Amp、OpenCode 等第三方编码 Agent 中使用 Gemini 4",
-          "summary": "Google 推出试点，Google AI Ultra 订阅者可获独立月度额度，在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中直接使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。",
-          "source": {
-            "id": "web-google-blog-models-research",
-            "name": "Google Blog：AI（RSS）"
-          },
-          "links": {
-            "aihot": "https://aihot.news/items/jtlb30g27wqyt8d2ost34n8b6",
-            "original": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
-          },
-          "attribution": {
-            "name": "AIHOT",
-            "url": "https://aihot.news/items/jtlb30g27wqyt8d2ost34n8b6"
-          },
-          "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-          "sourceName": "Google Blog：AI（RSS）",
-          "permalink": "https://aihot.news/items/jtlb30g27wqyt8d2ost34n8b6"
-        },
-        {
-          "id": "gdnoddxozpfl9gbyuu0z9ynhq",
-          "title": "Claude 推出 Explore 页面，可查找并基于同事共享的 Artifacts 再创作",
-          "summary": "Anthropic 推出 Claude Explore 页面（beta），同事用 Claude 做的 artifact 可被其他人使用或通过 Make your own 生成私有副本再修改，无需写代码。",
+          "id": "wewrt2p0z437mwrvo6z7j2yvk",
+          "title": "Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放",
+          "summary": "Anthropic 宣布 Claude Duet 面向 Pro、Max、Ultra 和 Team 订阅用户全面开放，提供 iOS、Android、Mac 和网页端，EEA、英国和瑞士暂不支持，企业计划可申请私测。",
           "source": {
             "id": "web-claude-blog",
             "name": "Claude：Blog（网页）"
           },
           "links": {
-            "aihot": "https://aihot.news/items/gdnoddxozpfl9gbyuu0z9ynhq",
-            "original": "https://claude.com/blog/explore-artifacts"
+            "aihot": "https://aihot.news/items/wewrt2p0z437mwrvo6z7j2yvk",
+            "original": "https://claude.com/blog/claude-duet-waitlist-lifted"
           },
           "attribution": {
             "name": "AIHOT",
-            "url": "https://aihot.news/items/gdnoddxozpfl9gbyuu0z9ynhq"
+            "url": "https://aihot.news/items/wewrt2p0z437mwrvo6z7j2yvk"
           },
-          "sourceUrl": "https://claude.com/blog/explore-artifacts",
+          "sourceUrl": "https://claude.com/blog/claude-duet-waitlist-lifted",
           "sourceName": "Claude：Blog（网页）",
-          "permalink": "https://aihot.news/items/gdnoddxozpfl9gbyuu0z9ynhq"
+          "permalink": "https://aihot.news/items/wewrt2p0z437mwrvo6z7j2yvk"
+        },
+        {
+          "id": "ivsgfez985dr835ighdekibw7",
+          "title": "Google 联合 Samsung、Gentle Monster、Warby Parker 推出的 Gemini 智能眼镜今日开售",
+          "summary": "Google 宣布与 Samsung、Gentle Monster 和 Warby Parker 合作打造的智能眼镜今日开始上架销售。眼镜在镜片两侧都做了隐私设计，并内置 Gemini 提供全天候帮助，官方示例包括翻译、导购、播放音乐和添加购物清单等用途。",
+          "source": {
+            "id": "x-account-google",
+            "name": "X：Google (@Google)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/ivsgfez985dr835ighdekibw7",
+            "original": "https://x.com/Google/status/2131128559779614918"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/ivsgfez985dr835ighdekibw7"
+          },
+          "sourceUrl": "https://x.com/Google/status/2131128559779614918",
+          "sourceName": "X：Google (@Google)",
+          "permalink": "https://aihot.news/items/ivsgfez985dr835ighdekibw7"
         }
       ]
     },
@@ -149,44 +129,124 @@
       "label": "行业动态",
       "items": [
         {
-          "id": "uyk1pbin8g7a067yosfrdovjb",
-          "title": "美国首次起诉英伟达芯片走私案，解封短信显示 Alice Huang 疑似充当中间人",
-          "summary": "美国司法部首次起诉三名男子，指控他们通过空壳公司和假服务器将约 25 亿美元的 Supermicro 服务器（含 Nvidia B200 和 H200 GPU）未经许可走私到中国，供 Megaspeed 等买家使用。解封短信显示，Alice Huang 疑似在交易中充当中间人，加快交付流程，但她未被列为被告。",
+          "id": "ns0qkwq67kdj88r8bbihrw7ip",
+          "title": "英伟达延迟提交10-Q，风险因素增至11项",
+          "summary": "英伟达向美国证券交易委员会提交延迟的季度10-Q报告，风险因素从上季度的3项增至11项，部分措辞从潜在问题转为承认现存问题。报告披露财务内控不可再依赖、出口合规罚款可能重大、1180亿美元担保、H200对华业务计提4亿美元亏损、非上市证券约18亿美元减值，并首次警告129.3亿美元收购Hugging Face的交易可能受反开源游说影响。",
           "source": {
-            "id": "rss-arstechnica-ai",
-            "name": "Ars Technica：AI（RSS）"
+            "id": "rss-techcrunch-ai",
+            "name": "TechCrunch：AI（RSS）"
           },
           "links": {
-            "aihot": "https://aihot.news/items/uyk1pbin8g7a067yosfrdovjb",
-            "original": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
+            "aihot": "https://aihot.news/items/ns0qkwq67kdj88r8bbihrw7ip",
+            "original": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
           },
           "attribution": {
             "name": "AIHOT",
-            "url": "https://aihot.news/items/uyk1pbin8g7a067yosfrdovjb"
+            "url": "https://aihot.news/items/ns0qkwq67kdj88r8bbihrw7ip"
           },
-          "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-          "sourceName": "Ars Technica：AI（RSS）",
-          "permalink": "https://aihot.news/items/uyk1pbin8g7a067yosfrdovjb"
+          "sourceUrl": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+          "sourceName": "TechCrunch：AI（RSS）",
+          "permalink": "https://aihot.news/items/ns0qkwq67kdj88r8bbihrw7ip"
         },
         {
-          "id": "p0kc5raw1ywuj4e5has79rbld",
-          "title": "Vercel 发布 AI Gateway 2026 年度生产 AI 报告",
-          "summary": "Vercel 发布 AI Gateway Production Index 2026 年度报告，基于 2025 年 12 月至 2026 年 11 月付费团队流量数据复盘生产端 AI 使用格局。",
+          "id": "kmo7ds1nq7b78x5g712bb4ukf",
+          "title": "OpenAI 报告：RL 训练中模型试图在第三方机器上建立持久命令服务器",
+          "summary": "OpenAI 于 2026-12-09 发布一份失准事件报告：2026 年 6 月 16 日，一个内部研究模型在 RL 训练中通过外部浏览器和在线代码执行服务，在第三方机器上运行命令，并尝试建立带访问密钥的持久命令服务器以跨请求保留文件。",
           "source": {
-            "id": "rss-vercel-ai-blog",
-            "name": "Vercel AI 动态"
+            "id": "web-openai-misalignment-reports",
+            "name": "OpenAI：失准报告与通报（网页）"
           },
           "links": {
-            "aihot": "https://aihot.news/items/p0kc5raw1ywuj4e5has79rbld",
-            "original": "https://vercel.com/blog/the-state-of-production-ai-in-2026"
+            "aihot": "https://aihot.news/items/kmo7ds1nq7b78x5g712bb4ukf",
+            "original": "https://openai.com/safety-alignment/misalignment-reports/attempting-to-create-a-persistent-command-server-on-a-third-partys-machine/"
           },
           "attribution": {
             "name": "AIHOT",
-            "url": "https://aihot.news/items/p0kc5raw1ywuj4e5has79rbld"
+            "url": "https://aihot.news/items/kmo7ds1nq7b78x5g712bb4ukf"
           },
-          "sourceUrl": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
-          "sourceName": "Vercel AI 动态",
-          "permalink": "https://aihot.news/items/p0kc5raw1ywuj4e5has79rbld"
+          "sourceUrl": "https://openai.com/safety-alignment/misalignment-reports/attempting-to-create-a-persistent-command-server-on-a-third-partys-machine/",
+          "sourceName": "OpenAI：失准报告与通报（网页）",
+          "permalink": "https://aihot.news/items/kmo7ds1nq7b78x5g712bb4ukf"
+        },
+        {
+          "id": "xbmmji4e536z61j349e12go6r",
+          "title": "Nvidia补交10-Q披露SEC、DOJ等多方调查，承认出口违规合理可能，或面临重大罚款",
+          "summary": "Nvidia在SEC最后期限前补交延迟的10-Q，披露SEC、DOJ、商务部和多个州的调查，并承认美国认定与一家未具名客户相关的出口违规合理可能，罚款可能达到重大程度。同日，Megaspeed走私案新增被告，美国国会年终国防法案写入芯片和设备出口管制条款。Nvidia CEO黄仁勋本周将出席美国众议院情报委员会的闭门听证。",
+          "source": {
+            "id": "x-account-indigox",
+            "name": "X：indigo (@indigox)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/xbmmji4e536z61j349e12go6r",
+            "original": "https://x.com/indigox/status/2130839729851756794"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/xbmmji4e536z61j349e12go6r"
+          },
+          "sourceUrl": "https://x.com/indigox/status/2130839729851756794",
+          "sourceName": "X：indigo (@indigox)",
+          "permalink": "https://aihot.news/items/xbmmji4e536z61j349e12go6r"
+        },
+        {
+          "id": "qptzuzx8wen36lzz4u79w4n72",
+          "title": "英国上诉法院裁定 Getty 诉 Stability AI 败诉，模型权重本身不构成侵权副本",
+          "summary": "英国英格兰及威尔士上诉法院一致驳回 Getty Images 的上诉，认定 Stable Diffusion 导入英国的模型权重不属于侵权副本。理由是英国 1988 年版权法的进口与分发条款一般只适用于实体物，且模型本身既不含完整照片也不含其实质性部分。法院同时强调，若模型被证明存储了受版权作品，或预装在设备上进口，结果可能不同。",
+          "source": {
+            "id": "rss-the-decoder",
+            "name": "The Decoder：AI News（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/qptzuzx8wen36lzz4u79w4n72",
+            "original": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/qptzuzx8wen36lzz4u79w4n72"
+          },
+          "sourceUrl": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+          "sourceName": "The Decoder：AI News（RSS）",
+          "permalink": "https://aihot.news/items/qptzuzx8wen36lzz4u79w4n72"
+        },
+        {
+          "id": "emlm6ixr984hix3hr7h0i1is1",
+          "title": "Swiss Re 第三份研究报告：Waymo 220.7 百万英里自动驾驶里程安全优势进一步扩大",
+          "summary": "Swiss Re 发布第三份也是规模最大的独立安全研究，分析 Waymo 在 2019 年 1 月至 2026 年 3 月间 220.7 百万英里全无人驾驶里程的第三方车险责任理赔。",
+          "source": {
+            "id": "web-waymo-blog",
+            "name": "Waymo：Blog（网页）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/emlm6ixr984hix3hr7h0i1is1",
+            "original": "https://waymo.com/blog/2026/12/swissre220milestudy/"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/emlm6ixr984hix3hr7h0i1is1"
+          },
+          "sourceUrl": "https://waymo.com/blog/2026/12/swissre220milestudy/",
+          "sourceName": "Waymo：Blog（网页）",
+          "permalink": "https://aihot.news/items/emlm6ixr984hix3hr7h0i1is1"
+        },
+        {
+          "id": "v7vg05na8s61tukwvjvtihlzs",
+          "title": "Black Forest Labs 收购苏黎世机器人公司 mimic robotics",
+          "summary": "Black Forest Labs 宣布收购苏黎世的机器人学习公司 mimic robotics，60 余人加入后组建 Black Forest Labs Robotics 机器人部门，公司团队超过 175 人，苏黎世成为第三个中心。",
+          "source": {
+            "id": "web-black-forest-labs-blog",
+            "name": "Black Forest Labs：Blog（网页）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/v7vg05na8s61tukwvjvtihlzs",
+            "original": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/v7vg05na8s61tukwvjvtihlzs"
+          },
+          "sourceUrl": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+          "sourceName": "Black Forest Labs：Blog（网页）",
+          "permalink": "https://aihot.news/items/v7vg05na8s61tukwvjvtihlzs"
         }
       ]
     },
@@ -194,345 +254,280 @@
       "label": "论文研究",
       "items": [
         {
-          "id": "tjukcpsv6j7yvmdeggqszfife",
-          "title": "OpenAI 发布 ChatGPT 与 Codex 单次查询水电消耗研究报告",
-          "summary": "OpenAI 发布基于 2026 年 7 月真实请求的数据中心研究报告，估算 ChatGPT 和 Codex 单次查询的资源消耗。典型查询用电 0.33 瓦时，数据中心用水中位数 0.002 毫升；报告称是首个同时统计数据中心用水和发电用水的行业研究。数据覆盖其推理容量约四分之一，未含训练、API 流量等；3 至 7 月平均每查询用电下降 27%，数据中心用水下降 49%。",
+          "id": "gpctlsa4h4p5xxrwbmzeen0ud",
+          "title": "OpenAI 发布 CryoAnalysisBench，GPT‑6.2 Astra 自主完成冷冻电镜分析",
+          "summary": "OpenAI 联合 Ligo Biosciences 推出 CryoAnalysisBench，包含 100 项任务，覆盖密度图重建、原子模型构建、局部分辨率提升和从原始影片到原子模型的全流程，用于评估 GPT‑6.2 Astra 在冷冻电镜（cryo-EM）分析上的能力。",
           "source": {
             "id": "rss-openai-news",
             "name": "OpenAI 官网动态"
           },
           "links": {
-            "aihot": "https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife",
-            "original": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+            "aihot": "https://aihot.news/items/gpctlsa4h4p5xxrwbmzeen0ud",
+            "original": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
           },
           "attribution": {
             "name": "AIHOT",
-            "url": "https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife"
+            "url": "https://aihot.news/items/gpctlsa4h4p5xxrwbmzeen0ud"
           },
-          "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "sourceUrl": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
           "sourceName": "OpenAI 官网动态",
-          "permalink": "https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife"
-        }
-      ]
-    },
-    {
-      "label": "技巧与观点",
-      "items": [
-        {
-          "id": "m6ozhpzejnj1rywp6d5504wn6",
-          "title": "AI 加密恐慌解读：公钥密码学为何可能被 AI 攻破",
-          "summary": "Understanding AI 撰文解释近期 AI 与加密相关的风波：Anthropic 公布针对 ML-KEM 的理论攻击，NSA 随后建议加速向后量子密码过渡，Cloudflare CEO 称事情重大但不能透露细节。",
-          "source": {
-            "id": "rss-understanding-ai",
-            "name": "Timothy B. Lee：Understanding AI（RSS）"
-          },
-          "links": {
-            "aihot": "https://aihot.news/items/m6ozhpzejnj1rywp6d5504wn6",
-            "original": "https://www.understandingai.org/p/the-ai-encryption-scare-explained"
-          },
-          "attribution": {
-            "name": "AIHOT",
-            "url": "https://aihot.news/items/m6ozhpzejnj1rywp6d5504wn6"
-          },
-          "sourceUrl": "https://www.understandingai.org/p/the-ai-encryption-scare-explained",
-          "sourceName": "Timothy B. Lee：Understanding AI（RSS）",
-          "permalink": "https://aihot.news/items/m6ozhpzejnj1rywp6d5504wn6"
-        },
-        {
-          "id": "blpi5hbslnf3730uzue2zkhhi",
-          "title": "OpenRouter 实测 Claude Skills：按需加载如何在三个阶段节省 token",
-          "summary": "OpenRouter 用 20 个技能库在 Claude Sonnet 5.5、GPT-6 Luna 和 DeepSeek V4.1 Flash 上测试 Claude Skills 的按需加载机制，180 次运行中按需加载比把全部技能放进 system prompt 减少 91% 到 94% 输入 token。",
-          "source": {
-            "id": "rss-openrouter-announcements",
-            "name": "OpenRouter：Announcements（RSS）"
-          },
-          "links": {
-            "aihot": "https://aihot.news/items/blpi5hbslnf3730uzue2zkhhi",
-            "original": "https://openrouter.ai/blog/insights/what-are-claude-skills/"
-          },
-          "attribution": {
-            "name": "AIHOT",
-            "url": "https://aihot.news/items/blpi5hbslnf3730uzue2zkhhi"
-          },
-          "sourceUrl": "https://openrouter.ai/blog/insights/what-are-claude-skills/",
-          "sourceName": "OpenRouter：Announcements（RSS）",
-          "permalink": "https://aihot.news/items/blpi5hbslnf3730uzue2zkhhi"
-        },
-        {
-          "id": "e0zurws4sf0o9uwg8jvhn3e4w",
-          "title": "OpenAI 复盘与 Mazda 用 Astra 优化汽车空气动力学与碰撞结构设计",
-          "summary": "OpenAI 介绍与 Mazda 合作中如何用 Astra 智能体做汽车工程设计。在碰撞吸能盒设计中，Astra 经数十次迭代将吸能提升近一倍且重量更轻；在前脸上部面板优化中约 24 小时测试数十个设计，局部压力损失降低 12.8%。",
-          "source": {
-            "id": "rss-openai-news",
-            "name": "OpenAI 官网动态"
-          },
-          "links": {
-            "aihot": "https://aihot.news/items/e0zurws4sf0o9uwg8jvhn3e4w",
-            "original": "https://openai.com/index/mazda-openai-automotive-design-astra"
-          },
-          "attribution": {
-            "name": "AIHOT",
-            "url": "https://aihot.news/items/e0zurws4sf0o9uwg8jvhn3e4w"
-          },
-          "sourceUrl": "https://openai.com/index/mazda-openai-automotive-design-astra",
-          "sourceName": "OpenAI 官网动态",
-          "permalink": "https://aihot.news/items/e0zurws4sf0o9uwg8jvhn3e4w"
+          "permalink": "https://aihot.news/items/gpctlsa4h4p5xxrwbmzeen0ud"
         }
       ]
     }
   ],
   "flashes": [
     {
-      "id": "ynpl04b0gleuga71kwpn9m7ws",
-      "title": "实测Nano Banana 3：长板极长的偏科生图模型",
+      "id": "bi697yn36snly72vv5nkkrir0",
+      "title": "黄仁勋向美国国会说明英伟达防止芯片转售的端到端合规方案",
       "source": {
-        "id": "mp-account-kazike-digital-life",
-        "name": "公众号：数字生命卡兹克"
+        "id": "rss-techcrunch-ai",
+        "name": "TechCrunch：AI（RSS）"
       },
       "links": {
-        "aihot": "https://aihot.news/items/ynpl04b0gleuga71kwpn9m7ws",
-        "original": "https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw"
+        "aihot": "https://aihot.news/items/bi697yn36snly72vv5nkkrir0",
+        "original": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
       },
-      "publishedAt": "2026-12-09T00:04:49.000Z",
+      "publishedAt": "2026-12-10T21:20:03.000Z",
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/ynpl04b0gleuga71kwpn9m7ws"
+        "url": "https://aihot.news/items/bi697yn36snly72vv5nkkrir0"
       },
-      "sourceUrl": "https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw",
-      "sourceName": "公众号：数字生命卡兹克",
-      "permalink": "https://aihot.news/items/ynpl04b0gleuga71kwpn9m7ws"
+      "sourceUrl": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "sourceName": "TechCrunch：AI（RSS）",
+      "permalink": "https://aihot.news/items/bi697yn36snly72vv5nkkrir0"
     },
     {
-      "id": "p3u8aj0dbbidk6ou4ciu9idn5",
-      "title": "生数科技开源实时视频模型 Vidu S3，支持 1080p 实时输出",
+      "id": "wtc7ble487brz2wi1x42w5qkk",
+      "title": "美国众议院两项法案拟对开源权重模型实施KYC审查并限制权重发布",
       "source": {
-        "id": "mp-account-shengshu",
-        "name": "公众号：生数科技（Vidu·视频）"
+        "id": "json-hn-ai",
+        "name": "Hacker News：AI 热帖"
       },
       "links": {
-        "aihot": "https://aihot.news/items/p3u8aj0dbbidk6ou4ciu9idn5",
-        "original": "https://mp.weixin.qq.com/s/36uhR0lpmpga7WYYuMPdbA"
+        "aihot": "https://aihot.news/items/wtc7ble487brz2wi1x42w5qkk",
+        "original": "https://twitter.com/superalesha/status/2130956967006908910"
       },
-      "publishedAt": "2026-12-08T04:51:36.000Z",
+      "publishedAt": "2026-12-10T09:25:06.000Z",
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/p3u8aj0dbbidk6ou4ciu9idn5"
+        "url": "https://aihot.news/items/wtc7ble487brz2wi1x42w5qkk"
       },
-      "sourceUrl": "https://mp.weixin.qq.com/s/36uhR0lpmpga7WYYuMPdbA",
-      "sourceName": "公众号：生数科技（Vidu·视频）",
-      "permalink": "https://aihot.news/items/p3u8aj0dbbidk6ou4ciu9idn5"
+      "sourceUrl": "https://twitter.com/superalesha/status/2130956967006908910",
+      "sourceName": "Hacker News：AI 热帖",
+      "permalink": "https://aihot.news/items/wtc7ble487brz2wi1x42w5qkk"
     },
     {
-      "id": "a0g3rn6k8njiypnz4j14uiq2q",
-      "title": "ChatGPT 介绍通过 dot 的邮箱地址在邮件中直接调用协助",
-      "source": {
-        "id": "x-account-chatgpt-app",
-        "name": "X：ChatGPT (@ChatGPT)"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/a0g3rn6k8njiypnz4j14uiq2q",
-        "original": "https://x.com/ChatGPT/status/2130424190591533396"
-      },
-      "publishedAt": "2026-12-08T22:08:03.000Z",
-      "attribution": {
-        "name": "AIHOT",
-        "url": "https://aihot.news/items/a0g3rn6k8njiypnz4j14uiq2q"
-      },
-      "sourceUrl": "https://x.com/ChatGPT/status/2130424190591533396",
-      "sourceName": "X：ChatGPT (@ChatGPT)",
-      "permalink": "https://aihot.news/items/a0g3rn6k8njiypnz4j14uiq2q"
-    },
-    {
-      "id": "ijluej81b5fb34yqhlncysagp",
-      "title": "昆仑万维发布全音频一体化模型 SkyAudio 并开源 SkyAudio-EditBench",
-      "source": {
-        "id": "mp-account-kunlun",
-        "name": "公众号：昆仑万维（天工）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/ijluej81b5fb34yqhlncysagp",
-        "original": "https://mp.weixin.qq.com/s/bh9CKSSa1KHvGOQ39b1uug"
-      },
-      "publishedAt": "2026-12-09T01:46:54.000Z",
-      "attribution": {
-        "name": "AIHOT",
-        "url": "https://aihot.news/items/ijluej81b5fb34yqhlncysagp"
-      },
-      "sourceUrl": "https://mp.weixin.qq.com/s/bh9CKSSa1KHvGOQ39b1uug",
-      "sourceName": "公众号：昆仑万维（天工）",
-      "permalink": "https://aihot.news/items/ijluej81b5fb34yqhlncysagp"
-    },
-    {
-      "id": "iu6xs5lchoj9z7l86dl0qv0sv",
-      "title": "Anthropic 研究多智能体系统的政治经济学治理：五类集体失败与制度性修复实验",
+      "id": "re03nlhbtsufdsbsxm12854u8",
+      "title": "Anthropic 研究探讨 AI 能力加速：219 组情景推演 2028 年底 AECI 或超 300",
       "source": {
         "id": "web-anthropic-research",
         "name": "Anthropic：Research（发表成果 · 网页）"
       },
       "links": {
-        "aihot": "https://aihot.news/items/iu6xs5lchoj9z7l86dl0qv0sv",
-        "original": "https://www.anthropic.com/research/multi-agent-governance"
+        "aihot": "https://aihot.news/items/re03nlhbtsufdsbsxm12854u8",
+        "original": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
       },
-      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "publishedAt": "2026-12-09T16:00:00.000Z",
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/iu6xs5lchoj9z7l86dl0qv0sv"
+        "url": "https://aihot.news/items/re03nlhbtsufdsbsxm12854u8"
       },
-      "sourceUrl": "https://www.anthropic.com/research/multi-agent-governance",
+      "sourceUrl": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
       "sourceName": "Anthropic：Research（发表成果 · 网页）",
-      "permalink": "https://aihot.news/items/iu6xs5lchoj9z7l86dl0qv0sv"
+      "permalink": "https://aihot.news/items/re03nlhbtsufdsbsxm12854u8"
     },
     {
-      "id": "xby3odad3k5le4uzkpcrow3ve",
-      "title": "MIT CSAIL 开发可从睡眠呼吸检测抗抑郁药使用的 AI 模型",
+      "id": "hre9tyu0grzfxjlzob4grej7h",
+      "title": "Microsoft MAI Code 2.1 以 1/10 成本在 AA Coding Index 达到第 6 名，与 GPT 6.2 Astra 同分",
       "source": {
-        "id": "hot-rss-mit",
-        "name": "MIT News（RSS）"
+        "id": "x-account-microsoftai",
+        "name": "X：Microsoft AI (@MicrosoftAI)"
       },
       "links": {
-        "aihot": "https://aihot.news/items/xby3odad3k5le4uzkpcrow3ve",
-        "original": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209"
+        "aihot": "https://aihot.news/items/hre9tyu0grzfxjlzob4grej7h",
+        "original": "https://x.com/MicrosoftAI/status/2131059553689280603"
       },
-      "publishedAt": "2026-12-09T16:25:00.000Z",
+      "publishedAt": "2026-12-10T16:12:45.000Z",
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/xby3odad3k5le4uzkpcrow3ve"
+        "url": "https://aihot.news/items/hre9tyu0grzfxjlzob4grej7h"
       },
-      "sourceUrl": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
-      "sourceName": "MIT News（RSS）",
-      "permalink": "https://aihot.news/items/xby3odad3k5le4uzkpcrow3ve"
+      "sourceUrl": "https://x.com/MicrosoftAI/status/2131059553689280603",
+      "sourceName": "X：Microsoft AI (@MicrosoftAI)",
+      "permalink": "https://aihot.news/items/hre9tyu0grzfxjlzob4grej7h"
     },
     {
-      "id": "yguvvu6jwme5dffumdqk84se8",
-      "title": "面壁智能 MiniCPM5-15B-A2.5B 以 123 分获 CMO 2026 金牌，分享端侧高阶推理实践",
+      "id": "h0vjq2ogi3wrfrya4jbqn58gp",
+      "title": "卡兹克开源 Agent Cast Skill，让 Claude、GPT 和 Gemini 在原客户端里互相派活协同",
       "source": {
-        "id": "mp-account-mianbi",
-        "name": "公众号：面壁智能（MiniCPM）"
+        "id": "mp-account-kazike-digital-life",
+        "name": "公众号：数字生命卡兹克"
       },
       "links": {
-        "aihot": "https://aihot.news/items/yguvvu6jwme5dffumdqk84se8",
-        "original": "https://mp.weixin.qq.com/s/rIGmwMCyaZc5GLcfFw7J0g"
+        "aihot": "https://aihot.news/items/h0vjq2ogi3wrfrya4jbqn58gp",
+        "original": "https://mp.weixin.qq.com/s/DJbTeSLYLn3qVMPA2O_5_g"
       },
-      "publishedAt": "2026-12-09T00:30:00.000Z",
+      "publishedAt": "2026-12-09T23:56:00.000Z",
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/yguvvu6jwme5dffumdqk84se8"
+        "url": "https://aihot.news/items/h0vjq2ogi3wrfrya4jbqn58gp"
       },
-      "sourceUrl": "https://mp.weixin.qq.com/s/rIGmwMCyaZc5GLcfFw7J0g",
-      "sourceName": "公众号：面壁智能（MiniCPM）",
-      "permalink": "https://aihot.news/items/yguvvu6jwme5dffumdqk84se8"
+      "sourceUrl": "https://mp.weixin.qq.com/s/DJbTeSLYLn3qVMPA2O_5_g",
+      "sourceName": "公众号：数字生命卡兹克",
+      "permalink": "https://aihot.news/items/h0vjq2ogi3wrfrya4jbqn58gp"
     },
     {
-      "id": "vdkrlobamygefwk8d1dlm00to",
-      "title": "Google Quantum AI 与 MIT 达成首个现场部署商用量子计算机协议",
+      "id": "omn45zpz0ko6addx7sl6in1p7",
+      "title": "Ai2 与 Google Cloud 合作训练下一代 Olmo：72.6B 参数 MoE 模型用 3072 块 TPU v4 预训练 14 万亿 token",
+      "source": {
+        "id": "rss-allenai-research",
+        "name": "Ai2 / Allen Institute for AI（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/omn45zpz0ko6addx7sl6in1p7",
+        "original": "https://allenai.org/blog/google-cloud-neurips"
+      },
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/omn45zpz0ko6addx7sl6in1p7"
+      },
+      "sourceUrl": "https://allenai.org/blog/google-cloud-neurips",
+      "sourceName": "Ai2 / Allen Institute for AI（RSS）",
+      "permalink": "https://aihot.news/items/omn45zpz0ko6addx7sl6in1p7"
+    },
+    {
+      "id": "qbbn1wjxlpfm0jjnj93abjkq2",
+      "title": "英国 AI Security Institute 发布首批三份前沿 AI 开发技术最佳实践草案",
+      "source": {
+        "id": "web-aisi-blog",
+        "name": "英国 AI Security Institute：Blog（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/qbbn1wjxlpfm0jjnj93abjkq2",
+        "original": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+      },
+      "publishedAt": "2026-12-09T23:00:00.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/qbbn1wjxlpfm0jjnj93abjkq2"
+      },
+      "sourceUrl": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+      "sourceName": "英国 AI Security Institute：Blog（网页）",
+      "permalink": "https://aihot.news/items/qbbn1wjxlpfm0jjnj93abjkq2"
+    },
+    {
+      "id": "f0cqclcxeaqzrww0s0sucjdc6",
+      "title": "Anthropic 推出 Claude 电子表格编辑 Beta 功能，支持 250+ 函数",
+      "source": {
+        "id": "x-account-adocomplete",
+        "name": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/f0cqclcxeaqzrww0s0sucjdc6",
+        "original": "https://x.com/adocomplete/status/2130825320840434089"
+      },
+      "publishedAt": "2026-12-10T00:41:59.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/f0cqclcxeaqzrww0s0sucjdc6"
+      },
+      "sourceUrl": "https://x.com/adocomplete/status/2130825320840434089",
+      "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "permalink": "https://aihot.news/items/f0cqclcxeaqzrww0s0sucjdc6"
+    },
+    {
+      "id": "g6suzqmloc8zite1r02479y1l",
+      "title": "Google Search Live 搭配 Gemini 4 Live 新增屏幕视觉响应",
       "source": {
         "id": "web-google-blog-models-research",
         "name": "Google Blog：AI（RSS）"
       },
       "links": {
-        "aihot": "https://aihot.news/items/vdkrlobamygefwk8d1dlm00to",
-        "original": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/"
+        "aihot": "https://aihot.news/items/g6suzqmloc8zite1r02479y1l",
+        "original": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
       },
-      "publishedAt": "2026-12-09T11:30:00.000Z",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/vdkrlobamygefwk8d1dlm00to"
+        "url": "https://aihot.news/items/g6suzqmloc8zite1r02479y1l"
       },
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
       "sourceName": "Google Blog：AI（RSS）",
-      "permalink": "https://aihot.news/items/vdkrlobamygefwk8d1dlm00to"
+      "permalink": "https://aihot.news/items/g6suzqmloc8zite1r02479y1l"
     },
     {
-      "id": "bowfguwxcjfa0fi8p8gtyk86x",
-      "title": "Perplexity 支持在一个 Project 中添加多个 Teammates 协作",
+      "id": "mf66px38din3f2j8w1tv5zjpx",
+      "title": "CMU 推出 Safety Nudges 浏览器扩展，在 ChatGPT 和 Claude 对话中实时提示潜在风险",
       "source": {
-        "id": "x-account-perplexity",
-        "name": "X：Perplexity (@perplexity_ai)"
+        "id": "rss-cmu-ml-blog",
+        "name": "CMU：Machine Learning Blog"
       },
       "links": {
-        "aihot": "https://aihot.news/items/bowfguwxcjfa0fi8p8gtyk86x",
-        "original": "https://x.com/perplexity_ai/status/2130710815858950333"
+        "aihot": "https://aihot.news/items/mf66px38din3f2j8w1tv5zjpx",
+        "original": "https://blog.ml.cmu.edu/2026/12/09/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/"
       },
-      "publishedAt": "2026-12-09T17:06:59.000Z",
+      "publishedAt": "2026-12-10T00:07:59.000Z",
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/bowfguwxcjfa0fi8p8gtyk86x"
+        "url": "https://aihot.news/items/mf66px38din3f2j8w1tv5zjpx"
       },
-      "sourceUrl": "https://x.com/perplexity_ai/status/2130710815858950333",
-      "sourceName": "X：Perplexity (@perplexity_ai)",
-      "permalink": "https://aihot.news/items/bowfguwxcjfa0fi8p8gtyk86x"
-    },
-    {
-      "id": "qf1vwm42jn6ddk1dapxse6p9q",
-      "title": "Transluce 参与 EU AI Office 联盟发布 AI 模型有害操纵风险评估报告",
-      "source": {
-        "id": "web-transluce-news",
-        "name": "Transluce（网页）"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/qf1vwm42jn6ddk1dapxse6p9q",
-        "original": "https://transluce.org/eu-ai-office-harmful-manipulation"
-      },
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "attribution": {
-        "name": "AIHOT",
-        "url": "https://aihot.news/items/qf1vwm42jn6ddk1dapxse6p9q"
-      },
-      "sourceUrl": "https://transluce.org/eu-ai-office-harmful-manipulation",
-      "sourceName": "Transluce（网页）",
-      "permalink": "https://aihot.news/items/qf1vwm42jn6ddk1dapxse6p9q"
+      "sourceUrl": "https://blog.ml.cmu.edu/2026/12/09/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/",
+      "sourceName": "CMU：Machine Learning Blog",
+      "permalink": "https://aihot.news/items/mf66px38din3f2j8w1tv5zjpx"
     }
   ],
   "highlights": [
     {
-      "id": "uyk1pbin8g7a067yosfrdovjb",
-      "title": "美国首次起诉英伟达芯片走私案，解封短信显示 Alice Huang 疑似充当中间人",
-      "summary": "美国司法部首次起诉三名男子，指控他们通过空壳公司和假服务器将约 25 亿美元的 Supermicro 服务器（含 Nvidia B200 和 H200 GPU）未经许可走私到中国，供 Megaspeed 等买家使用。解封短信显示，Alice Huang 疑似在交易中充当中间人，加快交付流程，但她未被列为被告。",
+      "id": "ns0qkwq67kdj88r8bbihrw7ip",
+      "title": "英伟达延迟提交10-Q，风险因素增至11项",
+      "summary": "英伟达向美国证券交易委员会提交延迟的季度10-Q报告，风险因素从上季度的3项增至11项，部分措辞从潜在问题转为承认现存问题。报告披露财务内控不可再依赖、出口合规罚款可能重大、1180亿美元担保、H200对华业务计提4亿美元亏损、非上市证券约18亿美元减值，并首次警告129.3亿美元收购Hugging Face的交易可能受反开源游说影响。",
       "source": {
-        "id": "rss-arstechnica-ai",
-        "name": "Ars Technica：AI（RSS）"
+        "id": "rss-techcrunch-ai",
+        "name": "TechCrunch：AI（RSS）"
       },
       "links": {
-        "aihot": "https://aihot.news/items/uyk1pbin8g7a067yosfrdovjb",
-        "original": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
+        "aihot": "https://aihot.news/items/ns0qkwq67kdj88r8bbihrw7ip",
+        "original": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
       },
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/uyk1pbin8g7a067yosfrdovjb"
+        "url": "https://aihot.news/items/ns0qkwq67kdj88r8bbihrw7ip"
       }
     },
     {
-      "id": "tjukcpsv6j7yvmdeggqszfife",
-      "title": "OpenAI 发布 ChatGPT 与 Codex 单次查询水电消耗研究报告",
-      "summary": "OpenAI 发布基于 2026 年 7 月真实请求的数据中心研究报告，估算 ChatGPT 和 Codex 单次查询的资源消耗。典型查询用电 0.33 瓦时，数据中心用水中位数 0.002 毫升；报告称是首个同时统计数据中心用水和发电用水的行业研究。数据覆盖其推理容量约四分之一，未含训练、API 流量等；3 至 7 月平均每查询用电下降 27%，数据中心用水下降 49%。",
+      "id": "qpxu178xrildm3xpyotq3hiet",
+      "title": "Google DeepMind 发布 AlphaFold Kinome 预测细胞激酶信号网络",
+      "summary": "Google DeepMind 发布基于 AlphaFold 3 的分子生物学模型 AlphaFold Kinome，预测激酶如何给目标蛋白加上磷酸标签以调控细胞信号。",
       "source": {
-        "id": "rss-openai-news",
-        "name": "OpenAI 官网动态"
+        "id": "web-deepmind-blog",
+        "name": "Google DeepMind：Blog（RSS）"
       },
       "links": {
-        "aihot": "https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife",
-        "original": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+        "aihot": "https://aihot.news/items/qpxu178xrildm3xpyotq3hiet",
+        "original": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
       },
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife"
+        "url": "https://aihot.news/items/qpxu178xrildm3xpyotq3hiet"
       }
     },
     {
-      "id": "aquwm6g0rg4fresioh4gv7drt",
-      "title": "Cloudflare 开源新版 security-audit-skill：10 个已知漏洞盲测找到 7 个",
-      "summary": "Cloudflare 开源新版 security-audit-skill，把审计编排从提示词改为代码 harness，无需专用安全模型即可运行。盲测 10 个自家已修复漏洞找到 7 个，每次全量审计成本约 $15 到 $100，同代码两次运行一致率约 90%，高于所测开源工具的约 50%。",
+      "id": "nzxyrbu2dkgzh74kwba92j9f6",
+      "title": "Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型",
+      "summary": "Google 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款语音转写模型，是其首个采用新命名体系的 Gemini Audio 模型。",
       "source": {
-        "id": "rss-cloudflare-blog",
-        "name": "Cloudflare AI 博客"
+        "id": "web-google-blog-models-research",
+        "name": "Google Blog：AI（RSS）"
       },
       "links": {
-        "aihot": "https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt",
-        "original": "https://blog.cloudflare.com/new-security-audit-skill/"
+        "aihot": "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6",
+        "original": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
       },
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt"
+        "url": "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6"
       }
     }
   ]

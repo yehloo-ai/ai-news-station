@@ -1943,5 +1943,50 @@
     "summary": "OpenAI 发布基于 2026 年 7 月真实请求的数据中心研究报告，估算 ChatGPT 和 Codex 单次查询的资源消耗。典型查询用电 0.33 瓦时，数据中心用水中位数 0.002 毫升；报告称是首个同时统计数据中心用水和发电用水的行业研究。数据覆盖其推理容量约四分之一，未含训练、API 流量等；3 至 7 月平均每查询用电下降 27%，数据中心用水下降 49%。",
     "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
     "sourceName": "OpenAI 官网动态"
+  },
+  {
+    "observedDate": "2026-12-11",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Google DeepMind 发布 AlphaFold Kinome 预测细胞激酶信号网络",
+    "summary": "Google DeepMind 发布基于 AlphaFold 3 的分子生物学模型 AlphaFold Kinome，预测激酶如何给目标蛋白加上磷酸标签以调控细胞信号。",
+    "sourceUrl": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "sourceName": "Google DeepMind：Blog（RSS）"
+  },
+  {
+    "observedDate": "2026-12-11",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型",
+    "summary": "Google 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款语音转写模型，是其首个采用新命名体系的 Gemini Audio 模型。",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "sourceName": "Google Blog：AI（RSS）"
+  },
+  {
+    "observedDate": "2026-12-11",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Qwen 发布 Qwen-SVG：用纯代码统一生成视觉、语言与音频",
+    "summary": "Qwen 团队发布 Qwen-SVG，提出用单一 SVG 代码表示统一生成视觉、语言和音频：图像和视频由 <path>、渐变和 <animateTransform> 绘制，文本用 <text> 排版或路径描摹笔画，音频用 <cosine> 存储量化余弦系数、<band> 描述噪声能量，由 JavaScript 解码重建语音、音效和音乐。",
+    "sourceUrl": "https://github.com/QwenLM/Qwen-SVG",
+    "sourceName": "Qwen GitHub"
+  },
+  {
+    "observedDate": "2026-12-11",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Google 联合 Samsung、Gentle Monster、Warby Parker 推出的 Gemini 智能眼镜今日开售",
+    "summary": "Google 宣布与 Samsung、Gentle Monster 和 Warby Parker 合作打造的智能眼镜今日开始上架销售。眼镜在镜片两侧都做了隐私设计，并内置 Gemini 提供全天候帮助，官方示例包括翻译、导购、播放音乐和添加购物清单等用途。",
+    "sourceUrl": "https://x.com/Google/status/2131128559779614918",
+    "sourceName": "X：Google (@Google)"
+  },
+  {
+    "observedDate": "2026-12-11",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "OpenAI 发布 CryoAnalysisBench，GPT‑6.2 Astra 自主完成冷冻电镜分析",
+    "summary": "OpenAI 联合 Ligo Biosciences 推出 CryoAnalysisBench，包含 100 项任务，覆盖密度图重建、原子模型构建、局部分辨率提升和从原始影片到原子模型的全流程，用于评估 GPT‑6.2 Astra 在冷冻电镜（cryo-EM）分析上的能力。",
+    "sourceUrl": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "sourceName": "OpenAI 官网动态"
   }
 ]
