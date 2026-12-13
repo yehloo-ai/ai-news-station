@@ -2060,5 +2060,14 @@
     "summary": "OpenAI 发布 GPT-6.3 Astra 系统卡，评估该模型与上一代 GPT-6.2 Astra 一样达到 Preparedness Framework 中生物与化学能力的 High 门槛，但未达到 Critical 门槛。",
     "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-3-astra",
     "sourceName": "OpenAI：部署安全与系统卡（网页）"
+  },
+  {
+    "observedDate": "2026-12-13",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
+    "summary": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
+    "sourceUrl": "https://x.com/arena/status/2131844174781845787",
+    "sourceName": "X：Arena (@arena)"
   }
 ]
