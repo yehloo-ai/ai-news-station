@@ -5,8 +5,40 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 23:59:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 13:13:02 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境</title>
+      <link>https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/</link>
+      <description>OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。</description>
+      <pubDate>Sun, 13 Dec 2026 11:22:52 +0000</pubDate>
+      <guid isPermaLink="true">https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/</guid>
+      <source url="https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/">The Decoder：AI News（RSS）</source>
+    </item>
+    <item>
+      <title>OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变</title>
+      <link>https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/</link>
+      <description>OpenAI 发布旗舰模型 GPT-6.3 Astra，接替 GPT-6.2 Astra，API 价格不变（$8/$40 每 1M tokens），上下文窗口 1,050,000 tokens。</description>
+      <pubDate>Sun, 13 Dec 2026 03:17:46 +0000</pubDate>
+      <guid isPermaLink="true">https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/</guid>
+      <source url="https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/">MarkTechPost（RSS）</source>
+    </item>
+    <item>
+      <title>刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜</title>
+      <link>https://www.ifanr.com/1700755?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>GitHub 快成「野生数学顶刊」了#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Sun, 13 Dec 2026 03:00:08 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1700755?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1700755?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>华为：2026 营收望超万亿，昇腾发货破百万；比尔·盖茨：黄仁勋并非无可替代；国际汽联：F1 需要中国车队，已有多家意向</title>
+      <link>http://www.geekpark.net/news/375295</link>
+      <description>华为徐直军：今年营收有望超过万亿元，昇腾发货量突破百万 12 月 12 日，华为「心声社区」公布了华为轮值董事长徐直军在「2026 全球核心供应伙伴大会」上的致辞，徐直军表示，华为经受住了最严峻的考验，今年公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。 徐直军提到，2026 年昇腾发货量突破百万，发货大幅增长，超出年初预期，未来 5 年昇腾有望取得 10 倍增长。昇腾芯片将以几乎一年一代算力翻倍的速度持续演进。（来源：澎湃新闻） OpenAI 将不会按计划于 2026 年发布硬件设备 据报道，OpenAI 神秘的消费级硬件产品，将推迟至 2027 年才对外亮相，不再按最初</description>
+      <pubDate>Sun, 13 Dec 2026 08:21:04 +0800</pubDate>
+      <guid isPermaLink="true">http://www.geekpark.net/news/375295</guid>
+      <source url="http://www.geekpark.net/news/375295">极客公园</source>
+    </item>
     <item>
       <title>GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个</title>
       <link>https://x.com/arena/status/2131883829619290542</link>
@@ -134,38 +166,6 @@
       <pubDate>Sat, 12 Dec 2026 08:44:27 +0800</pubDate>
       <guid isPermaLink="true">http://www.geekpark.net/news/375291</guid>
       <source url="http://www.geekpark.net/news/375291">极客公园</source>
-    </item>
-    <item>
-      <title>OpenAI 发布 GPT-6.3 Astra，实测原生音视频感知与24小时持续模式</title>
-      <link>https://mp.weixin.qq.com/s/hyMTfYGVwqakF9zPK97Prg</link>
-      <description>OpenAI 发布 GPT-6.3 Astra，已在 ChatGPT、Codex 和 API 全面推送，上下文窗口105万 Token，价格不变，订阅可用量提升至上一代3倍，生成速度提升25%。</description>
-      <pubDate>Sat, 12 Dec 2026 00:02:00 +0000</pubDate>
-      <guid isPermaLink="true">https://mp.weixin.qq.com/s/hyMTfYGVwqakF9zPK97Prg</guid>
-      <source url="https://mp.weixin.qq.com/s/hyMTfYGVwqakF9zPK97Prg">公众号：数字生命卡兹克</source>
-    </item>
-    <item>
-      <title>Google 的合成ID检测器正在检查 C2PA 元数据</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</link>
-      <description>现在Google的合成ID检测器也可以发现C2PA内容认证,以标出更多人工智能生成或人工智能编辑的媒体实例,并给出其制作的背景. 合成ID是一种由Google开发的水上标记方法,可以表示上传是否是用人工智能制作或编辑的,但是它只是suppor.</description>
-      <pubDate>Fri, 11 Dec 2026 18:13:05 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video">The Verge AI</source>
-    </item>
-    <item>
-      <title>GPT-6.3 工作中的Astra</title>
-      <link>https://www.youtube.com/watch?v=jgPRijtENYI</link>
-      <description>Astra 帮助团队开展更宏大的工作。在 Bench 4.1号终端上, Astra 超越了相互竞争的模型,而成本则降低91%。</description>
-      <pubDate>Fri, 11 Dec 2026 22:21:53 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=jgPRijtENYI</guid>
-      <source url="https://www.youtube.com/watch?v=jgPRijtENYI">OpenAI</source>
-    </item>
-    <item>
-      <title>GPT-6.3 Astra:与安东·比柳科夫在兰普的第一印象</title>
-      <link>https://www.youtube.com/watch?v=w8gtRpm40QA</link>
-      <description>Anton Biryukov at Ramp使用GPT-6.3 Astra来制作物理解谜游戏,测试人工智能模型如何解决问题并从错误中吸取教训。当他要求Astra解释游戏的部分内容时,他期望有一个文本答案。 Astra 创建了一个详细的视频浏览器。</description>
-      <pubDate>Fri, 11 Dec 2026 21:26:27 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=w8gtRpm40QA</guid>
-      <source url="https://www.youtube.com/watch?v=w8gtRpm40QA">OpenAI</source>
     </item>
   </channel>
 </rss>
