@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T00:00:00.523Z",
+  "windowStart": "2026-12-13T00:00:00.000Z",
+  "windowEnd": "2026-12-14T00:00:00.000Z",
+  "links": {
+    "aihot": "https://aihot.news/daily/2026-12-14"
+  },
+  "attribution": {
+    "name": "AIHOT",
+    "url": "https://aihot.news/daily/2026-12-14"
+  },
+  "lead": {
+    "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+    "leadParagraph": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。"
+  },
+  "sections": [
+    {
+      "label": "产品发布/更新",
+      "items": [
+        {
+          "id": "ow10kqsgafqdww9560hrxw1dj",
+          "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
+          "summary": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。官方预置的 pptx、xlsx、docx、pdf Skills 以及用户自行上传的 Skills 都能在请求中加载。",
+          "source": {
+            "id": "x-account-adocomplete",
+            "name": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj",
+            "original": "https://x.com/adocomplete/status/2132219006992142626"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj"
+          },
+          "sourceUrl": "https://x.com/adocomplete/status/2132219006992142626",
+          "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "permalink": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj"
+        }
+      ]
+    },
+    {
+      "label": "行业动态",
+      "items": [
+        {
+          "id": "x0elp4jpmq1w5lgk4dchajgeh",
+          "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+          "summary": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。",
+          "source": {
+            "id": "rss-the-decoder",
+            "name": "The Decoder：AI News（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh",
+            "original": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh"
+          },
+          "sourceUrl": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+          "sourceName": "The Decoder：AI News（RSS）",
+          "permalink": "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh"
+        }
+      ]
+    }
+  ],
+  "flashes": [
+    {
+      "id": "qmkkrlr6gnhhqguil1f68dxbd",
+      "title": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变",
+      "source": {
+        "id": "rss-marktechpost",
+        "name": "MarkTechPost（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
+        "original": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/"
+      },
+      "publishedAt": "2026-12-13T03:17:46.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd"
+      },
+      "sourceUrl": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+      "sourceName": "MarkTechPost（RSS）",
+      "permalink": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd"
+    }
+  ],
+  "highlights": [
+    {
+      "id": "ow10kqsgafqdww9560hrxw1dj",
+      "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
+      "summary": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。官方预置的 pptx、xlsx、docx、pdf Skills 以及用户自行上传的 Skills 都能在请求中加载。",
+      "source": {
+        "id": "x-account-adocomplete",
+        "name": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj",
+        "original": "https://x.com/adocomplete/status/2132219006992142626"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj"
+      }
+    },
+    {
+      "id": "azki8ksl70qxpdm7ubld5bfr6",
+      "title": "AI 筛查发现 500 篇论文涉嫌用随机数冒充实验数据",
+      "summary": "科研诚信初创公司 Blacklight 筛查超一百万篇论文，发现 500 篇的实验数据可用 NumPy、MATLAB 随机数生成器复刻，其中 168 篇发表于《自然·通讯》、20 篇发表于《自然》。一篇 2026 年《PLOS ONE》论文的数据仅用种子值 42 便精确重现到小数点后 14 位。Blacklight 称过去一年此类论文比例翻倍，但强调不一定意味着蓄意造假。",
+      "source": {
+        "id": "rss-ithome",
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/azki8ksl70qxpdm7ubld5bfr6",
+        "original": "https://www.ithome.com/1/041/280.htm"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/azki8ksl70qxpdm7ubld5bfr6"
+      }
+    },
+    {
+      "id": "b4tm38z105x2rlwewtwc04k2s",
+      "title": "OpenAI 首款 Jony Ive 硬件亮相推迟至 2027 年",
+      "summary": "据 Fortune 报道，OpenAI 已将 Jony Ive 设计硬件的首次公开亮相推迟到 2027 年，放弃原定 2026 年的目标。这是 OpenAI 硬件计划今年第二次延期：2 月 Peter Welinder 的宣誓法庭陈述已排除 2027 年 2 月底前向客户发货的可能。报道称设计至少自 7 月起就已定稿，延期更可能源于供应链与算力，而非工业设计。",
+      "source": {
+        "id": "x-account-rohanpaulai",
+        "name": "X：Rohan Paul (@rohanpaul_ai)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/b4tm38z105x2rlwewtwc04k2s",
+        "original": "https://x.com/rohanpaul_ai/status/2131917024003530799"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/b4tm38z105x2rlwewtwc04k2s"
+      }
+    }
+  ]
+}
