@@ -5,8 +5,48 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 13:13:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 04:59:26 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件</title>
+      <link>https://www.ifanr.com/1700857?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>AI 手机的先行者退场#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Mon, 14 Dec 2026 04:12:13 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1700857?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1700857?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>Checkpoint Forensics 更新：估算中国运营方可获取约 12.6 万块 Blackwell GPU</title>
+      <link>https://x.com/rohanpaul_ai/status/2132268402618343702</link>
+      <description>Rohan Paul 转发 @willdepue 的 Checkpoint Forensics 更新，新增两家中国 AI 实验室至六家，并给出中国境内存在 Blackwell 集群的直接证据。估算中国运营方可访问约 12.6 万块数据中心版 Blackwell GPU（B200、B300、GB200、GB300），其中约 2.7 万至 4 万块在中国境内，其余约 8.5 万块位于亚洲离岸集群；16 个带指纹的开源模型训练案例如共享 GPU 池约需 1.1 万块，独立池中位数为 19,576 块。分析还发现伪装硬件、仓促清理的仓库及潜在网络瓶颈的迹象。</description>
+      <pubDate>Mon, 14 Dec 2026 00:16:17 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2132268402618343702</guid>
+      <source url="https://x.com/rohanpaul_ai/status/2132268402618343702">X：Rohan Paul (@rohanpaul_ai)</source>
+    </item>
+    <item>
+      <title>早报｜苹果明年新品曝光，智能眼镜、四曲面iPhone或将亮相/充电宝乘机新规拟收紧，仅有3C或不够/OiiOii推出视频模型「大众点评」</title>
+      <link>https://www.ifanr.com/1700774?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>· OpenAI 公开 12 篇数学手稿，提交 abc 猜想等难题的证明 · 国家发改委将应对 AI 对就业的影响列入 2027 年工作部署 · 11 月国内手机出货量同比下滑三成#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Mon, 14 Dec 2026 00:01:23 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1700774?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1700774?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班</title>
+      <link>https://sspai.com/post/120643</link>
+      <description>民航局将充电宝 3C 要求扩大到境内始发国际航班OpenAI 发布 GPT-6.3 AstraTGA 2026 奖项公布澳大利亚青少年社交媒体禁令实施半年效果不佳闲鱼禁售境外大模型账号及境内外 API、Token 中转服务苹果计划在 2027 年全面更新产品线看看就行的简讯少数派的近期动态你可能错过的好文章查看全文</description>
+      <pubDate>Mon, 14 Dec 2026 07:31:44 +0800</pubDate>
+      <guid isPermaLink="true">https://sspai.com/post/120643</guid>
+      <source url="https://sspai.com/post/120643">少数派</source>
+    </item>
+    <item>
+      <title>Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx</title>
+      <link>https://x.com/adocomplete/status/2132219006992142626</link>
+      <description>Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。官方预置的 pptx、xlsx、docx、pdf Skills 以及用户自行上传的 Skills 都能在请求中加载。</description>
+      <pubDate>Sun, 13 Dec 2026 21:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/adocomplete/status/2132219006992142626</guid>
+      <source url="https://x.com/adocomplete/status/2132219006992142626">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</source>
+    </item>
     <item>
       <title>数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境</title>
       <link>https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/</link>
@@ -14,6 +54,38 @@
       <pubDate>Sun, 13 Dec 2026 11:22:52 +0000</pubDate>
       <guid isPermaLink="true">https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/</guid>
       <source url="https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/">The Decoder：AI News（RSS）</source>
+    </item>
+    <item>
+      <title>采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027</title>
+      <link>https://www.qbitai.com/2026/12/516849.html</link>
+      <description>大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。</description>
+      <pubDate>Sun, 13 Dec 2026 06:52:53 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/516849.html</guid>
+      <source url="https://www.qbitai.com/2026/12/516849.html">量子位</source>
+    </item>
+    <item>
+      <title>OpenAI证明π与e代数独立，只用21页</title>
+      <link>https://www.qbitai.com/2026/12/516837.html</link>
+      <description>人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。</description>
+      <pubDate>Sun, 13 Dec 2026 06:30:06 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/516837.html</guid>
+      <source url="https://www.qbitai.com/2026/12/516837.html">量子位</source>
+    </item>
+    <item>
+      <title>仅145页论文！黎曼猜想被OpenAI用全新方法证明</title>
+      <link>https://www.qbitai.com/2026/12/516751.html</link>
+      <description>数学家已验证</description>
+      <pubDate>Sun, 13 Dec 2026 03:54:26 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/516751.html</guid>
+      <source url="https://www.qbitai.com/2026/12/516751.html">量子位</source>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2</title>
+      <link>https://www.qbitai.com/2026/12/516739.html</link>
+      <description>奥特曼：OpenAI彻底回来了</description>
+      <pubDate>Sun, 13 Dec 2026 03:52:06 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/516739.html</guid>
+      <source url="https://www.qbitai.com/2026/12/516739.html">量子位</source>
     </item>
     <item>
       <title>OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变</title>
@@ -94,78 +166,6 @@
       <pubDate>Sat, 12 Dec 2026 07:00:00 -0500</pubDate>
       <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman</guid>
       <source url="https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman">The Verge AI</source>
-    </item>
-    <item>
-      <title>OpenAI 11 月几乎全部季度目标未达成，仍瞄准 2027 上半年 IPO</title>
-      <link>https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/</link>
-      <description>据《华尔街日报》数据，OpenAI 11 月几乎全部季度目标未达成，企业业务缺口达 42%，总营收环比仅增长 3%。</description>
-      <pubDate>Sat, 12 Dec 2026 11:01:38 +0000</pubDate>
-      <guid isPermaLink="true">https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/</guid>
-      <source url="https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/">The Decoder：AI News（RSS）</source>
-    </item>
-    <item>
-      <title>OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏</title>
-      <link>https://www.ithome.com/1/040/972.htm</link>
-      <description>OpenAI 核心产品与平台负责人 Thibault Sottiaux 表示，GPT-6.3 Astra 能较好响应用户的时间限制，可用“两分钟内要答案”或“可花 20 分钟、更看重质量”等指令调整响应节奏和输出质量。</description>
-      <pubDate>Sat, 12 Dec 2026 08:32:33 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ithome.com/1/040/972.htm</guid>
-      <source url="https://www.ithome.com/1/040/972.htm">IT之家·人工智能</source>
-    </item>
-    <item>
-      <title>Qwen-SVG离大谱，连声音都能Coding了</title>
-      <link>https://www.qbitai.com/2026/12/516721.html</link>
-      <description>纯代码Coding出有声视频</description>
-      <pubDate>Sat, 12 Dec 2026 06:51:10 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/516721.html</guid>
-      <source url="https://www.qbitai.com/2026/12/516721.html">量子位</source>
-    </item>
-    <item>
-      <title>2026 全球主流 AI 大模型实测盘点</title>
-      <link>https://sspai.com/post/120297</link>
-      <description>从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？查看全文</description>
-      <pubDate>Sat, 12 Dec 2026 14:40:34 +0800</pubDate>
-      <guid isPermaLink="true">https://sspai.com/post/120297</guid>
-      <source url="https://sspai.com/post/120297">少数派</source>
-    </item>
-    <item>
-      <title>OpenAI 发布 GPT-6.3 Astra：单任务成本大幅降低，新增 24 小时持久推理与原生音视频</title>
-      <link>https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/</link>
-      <description>OpenAI 在成立 11 周年当天发布旗舰模型 GPT-6.3 Astra，定位为编码、专业工作和设计模型，面向 Plus、Pro、Business、Enterprise、Edu 及 API 开放。官方称其单任务成本显著低于前代，API 定价与 6.2 持平但速度提升约 25%，并新增最长 24 小时的持久推理模式以及原生音频、视频理解能力。第三方评测显示其在多项基准上接近或领先同期前沿模型，同时在成本效率、3D 渲染与设计任务上获得较多正面反馈。</description>
-      <pubDate>Sat, 12 Dec 2026 04:30:34 +0000</pubDate>
-      <guid isPermaLink="true">https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/</guid>
-      <source url="https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/">Latent Space（RSS）</source>
-    </item>
-    <item>
-      <title>通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027</title>
-      <link>https://www.qbitai.com/2026/12/516713.html</link>
-      <description>机器人必须及时应对变化</description>
-      <pubDate>Sat, 12 Dec 2026 04:21:43 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/516713.html</guid>
-      <source url="https://www.qbitai.com/2026/12/516713.html">量子位</source>
-    </item>
-    <item>
-      <title>作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语</title>
-      <link>https://x.com/aiwarts/status/2131591452425912595</link>
-      <description>作者为 GPT-6.3 Astra Persistent Mode（持久模式）编写了一个新提示语，加入执行过程中自我打分和自我修正的逻辑。提示词要求模型开工前复述理解并确认红线、及格线和止损线，之后进入自我打回循环，逐项核查未通过就改到通过，最终按成品、自检证据和待人工复核事项三部分交卷。</description>
-      <pubDate>Sat, 12 Dec 2026 03:26:19 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/aiwarts/status/2131591452425912595</guid>
-      <source url="https://x.com/aiwarts/status/2131591452425912595">X：卡尔的 AI 沃茨 (@aiwarts)</source>
-    </item>
-    <item>
-      <title>早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司</title>
-      <link>https://www.ifanr.com/1700690?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>· iPhone 分期逾期可被贷款方限制使用，电话和信息仍可用 · Google 工程师因 AI 安全担忧离职，称公司违背武器开发承诺 · 任天堂公布《黄昏血族》限定版 Switch 2，明年 3 月与游戏同日发售#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Sat, 12 Dec 2026 01:00:13 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1700690?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1700690?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>GPT-6.3 Astra发布，解锁音频理解；央视曝光 AI 短剧课程骗局；《GTA 6》获 TGA 2026 年度游戏｜极客早知道</title>
-      <link>http://www.geekpark.net/news/375291</link>
-      <description>OpenAI 最强 AI 模型：GPT-6.3 Astra 速度飙升 25%，首次解锁原生音视频理解 12 月 12 日消息，OpenAI 发布全新旗舰 AI 模型 GPT-6.3 Astra，官方称其更聪明、更快速，也更善于协作，在编程、视觉设计和专业工作领域全面拓展能力边界。 GPT‑6.3 Astra 即日起在 ChatGPT 和 Codex 中向所有 Plus、Pro、Business、Edu 和 Enterprise 用户逐步推出，同时在 API 中以 gpt-6.3-astra 的名称提供。 API 中每百万 Token 的价格与 GPT-6.2 Astra 保持不变：输入为 8</description>
-      <pubDate>Sat, 12 Dec 2026 08:44:27 +0800</pubDate>
-      <guid isPermaLink="true">http://www.geekpark.net/news/375291</guid>
-      <source url="http://www.geekpark.net/news/375291">极客公园</source>
     </item>
   </channel>
 </rss>
