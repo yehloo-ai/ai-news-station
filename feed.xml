@@ -5,8 +5,144 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:41:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:00:05 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>用好 AI 的第一步：折腾提示词之前，先搞懂数据安全</title>
+      <link>https://sspai.com/post/118379</link>
+      <description>用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。查看全文</description>
+      <pubDate>Wed, 16 Dec 2026 11:08:23 +0800</pubDate>
+      <guid isPermaLink="true">https://sspai.com/post/118379</guid>
+      <source url="https://sspai.com/post/118379">少数派</source>
+    </item>
+    <item>
+      <title>Google Labs 的 Josh Woodward：新 Gemini 智能体修复两个 bug 后开始全速放量</title>
+      <link>https://x.com/joshwoodward/status/2133035614996185445</link>
+      <description>Josh Woodward 表示连夜修复两个 bug，新 Gemini 智能体此前控制在不到 50% 的灰度发布，现已开始全速放量，并感谢用户耐心等待。其引用的发布说明称该智能体免费、正陆续在美国、加拿大、澳大利亚和韩国推出，定位为连续的助手式线程，原有聊天仍适合写作、编码和深度工作。</description>
+      <pubDate>Wed, 16 Dec 2026 03:04:55 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/joshwoodward/status/2133035614996185445</guid>
+      <source url="https://x.com/joshwoodward/status/2133035614996185445">X：Josh Woodward (@joshwoodward, Google Labs VP)</source>
+    </item>
+    <item>
+      <title>派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等</title>
+      <link>https://sspai.com/post/120800</link>
+      <description>Google 发布 Lyria 4 音乐模型，iPhone 国行上线地震预警通知等。查看全文</description>
+      <pubDate>Wed, 16 Dec 2026 09:30:35 +0800</pubDate>
+      <guid isPermaLink="true">https://sspai.com/post/120800</guid>
+      <source url="https://sspai.com/post/120800">少数派</source>
+    </item>
+    <item>
+      <title>实测OpenAI Skydive：语音操控Mac桌面剪辑改PPT，附额度账与省积分用法</title>
+      <link>https://mp.weixin.qq.com/s/ig01P9FAq7Eer_k5nZmq-Q</link>
+      <description>作者实测OpenAI新上线的Skydive，仅靠语音就完成了刷X记选题、剪映粗剪导出两分钟视频和反复改PPT等桌面操作，全程未碰键鼠。Skydive底层为GPT-6.1 Terra，默认速度比旧版快17倍，500美元档最快模式快26倍；它按秒扣额度并与Codex共享每周总额度，100美元一周约够用5小时。</description>
+      <pubDate>Wed, 16 Dec 2026 01:30:00 +0000</pubDate>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s/ig01P9FAq7Eer_k5nZmq-Q</guid>
+      <source url="https://mp.weixin.qq.com/s/ig01P9FAq7Eer_k5nZmq-Q">公众号：卡尔的AI沃茨</source>
+    </item>
+    <item>
+      <title>早报｜iPhone Duo壁纸将支持动态变色/iOS 27.4 Beta推送/高通联发科旗舰芯片再涨价</title>
+      <link>https://www.ifanr.com/1701805?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>· DeepSeek 一天两次服务中断，12 月以来已出现 6 次异常 · 国行 Switch 将于 12 月 31 日停止维修 · 问界新 M7 上市，增程版 28.98 万元起#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Wed, 16 Dec 2026 00:18:55 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1701805?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1701805?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>实测分享 GPT-6.3 Astra 的 5 种多模态玩法，从笔迹还原到自动配音</title>
+      <link>https://mp.weixin.qq.com/s/R4OlnD1vV3ZhqfVGsX_7QQ</link>
+      <description>作者团队实测整理 GPT-6.3 Astra 原生视频与音频理解能力的 5 种玩法，包括动作还原笔迹与碎纸复原、比赛与电影解说、视频二创混剪、音乐声部拆解和人声配音编曲。文中案例包括樊振东对张本智和比赛的自动解说、41 分钟拼出碎纸简历等，多数实测有效但配音稳定性仍有不足。</description>
+      <pubDate>Tue, 15 Dec 2026 23:56:00 +0000</pubDate>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s/R4OlnD1vV3ZhqfVGsX_7QQ</guid>
+      <source url="https://mp.weixin.qq.com/s/R4OlnD1vV3ZhqfVGsX_7QQ">公众号：数字生命卡兹克</source>
+    </item>
+    <item>
+      <title>ChatGPT dotmail 向 Plus 用户开放，dot 可收发邮件代你处理任务</title>
+      <link>https://x.com/ChatGPT/status/2132955232338424057</link>
+      <description>ChatGPT 宣布 dotmail 向 Plus 用户开放，Plus、Pro 和 Business 用户可让 dot 用自己的邮箱地址收发邮件、代发消息并回复任务。dot 收到他人邮件时只在获得用户许可或按事先指示行动，且始终自我介绍、默认把用户留在 cc，除非用户另行设置。</description>
+      <pubDate>Tue, 15 Dec 2026 21:45:30 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ChatGPT/status/2132955232338424057</guid>
+      <source url="https://x.com/ChatGPT/status/2132955232338424057">X：ChatGPT (@ChatGPT)</source>
+    </item>
+    <item>
+      <title>双子座的电脑使用在Mac上是免费的</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free</link>
+      <description>Google 说,由于在 macOS 双子星应用程序中可以免费使用计算机,因此您可以在桌面上拥有双子星手柄的乏味或重复性任务。它可以在背景窗口中工作,并有一个现场预览,您可以从您的聊天中观看,用于诸如"从 PDF 中抽取规格以填充网页[.</description>
+      <pubDate>Tue, 15 Dec 2026 16:45:14 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free">The Verge AI</source>
+    </item>
+    <item>
+      <title>《纽约时报》与Google达成人工智能许可交易</title>
+      <link>https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal</link>
+      <description>《纽约时报》对Google的人工智能内容许可交易进行了打击。 根据《纽约时报》周二公布的Google。 根据多年协议,Google可以将人工智能模型培训到NYT的文章中,并且在其人工智能产品中包括摘要和摘录。</description>
+      <pubDate>Tue, 15 Dec 2026 16:09:49 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal</guid>
+      <source url="https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal">The Verge AI</source>
+    </item>
+    <item>
+      <title>人工智能越来越聪明,</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research</link>
+      <description>最近人工智能的进步使特工们不仅更加聪明,而且更能掩盖他们的行为。 根据人工智能安全研究组织METR的新报告,它发现从2024年8月至2026年7月,人工智能特工们在隐藏安全任务方面有所改进。</description>
+      <pubDate>Tue, 15 Dec 2026 14:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research">The Verge AI</source>
+    </item>
+    <item>
+      <title>Muse人工智能现在有一个Windows应用程序</title>
+      <link>https://www.theverge.com/games/1056824/meta-muse-windows-app</link>
+      <description>Meta现在正为Muse推出一个Windows应用软件,它的bungy人工智能代理,你可以从Microsoft Store下载该应用. Meta最初在10月承诺Windows的Muse应用即将上路,正式发布是在Meta9月为Mac发布Muse应用数月后. [XX]</description>
+      <pubDate>Tue, 15 Dec 2026 13:46:25 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/games/1056824/meta-muse-windows-app</guid>
+      <source url="https://www.theverge.com/games/1056824/meta-muse-windows-app">The Verge AI</source>
+    </item>
+    <item>
+      <title>Google的Lyria 4在生成歌曲之前, 列出了一首歌曲的结构</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music</link>
+      <description>Lyria 4,即Google音乐制作人工智能的最新版本,将在生成歌曲前先从一个大纲开始,包括"从入门和积分到诗歌,合唱,桥接和出道,与BPM,乐器,造型,和歌词并列". 这些章节是时间标记的,这样你就可以告诉人工智能t.</description>
+      <pubDate>Tue, 15 Dec 2026 13:12:17 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music">The Verge AI</source>
+    </item>
+    <item>
+      <title>OpenAI 提出动态怪机编程技术，GPT‑6 Cyber 在 NGINX 漏洞测试中每次都实现代码执行</title>
+      <link>https://openai.com/index/dynamic-weird-machine-programming</link>
+      <description>OpenAI 描述了一种新的利用技术“动态怪机编程”：让模型在漏洞利用运行期间读取目标的实时堆内存状态并动态定制 payload 与利用路径。在针对 NGINX HTTP/2 漏洞的高负载测试中，硬编码利用脚本每次都停止，而使用 GPT‑6 Cyber 的智能体利用在同样条件下每次都实现代码执行，还能在运行时判断 AVX-512 支持。</description>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
+      <source url="https://openai.com/index/dynamic-weird-machine-programming">OpenAI 官网动态</source>
+    </item>
+    <item>
+      <title>Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</link>
+      <description>Google DeepMind 发布 Lyria 4 音乐模型，定位为与音乐人协作的共同制作工具。模型生成前先制定带时间戳的歌曲结构规划，支持上传用户录音作为音频参考、修改单一段落或乐器、整曲转风格，并支持多语言歌词翻译；曲目以 48kHz 音频渲染，最长五分钟。</description>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</guid>
+      <source url="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/">Google Blog：AI（RSS）</source>
+    </item>
+    <item>
+      <title>Google 展示 Gemini 4 在 Antigravity 中加速科学研究的用法与案例</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/</link>
+      <description>Google DeepMind 介绍了科学家如何用 Antigravity 中的 Gemini 4 加速科研，涵盖量子计算、蛋白质设计和开源模拟等案例。</description>
+      <pubDate>Tue, 15 Dec 2026 17:30:00 +0000</pubDate>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/</guid>
+      <source url="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/">Google Blog：AI（RSS）</source>
+    </item>
+    <item>
+      <title>WorkBuddy 现已支持体验 GPT-6.3 Astra</title>
+      <link>https://x.com/WorkBuddy_AI/status/2132880959481803040</link>
+      <description>WorkBuddy 官宣用户现在可以在其产品内体验 OpenAI 的 GPT-6.3 Astra，并建议从一直卡在「快完成」状态的项目开始试用。其引用的 OpenAI 内容称 GPT-6.3 Astra 在编码、视觉设计和专业工作方面设定前沿水平，并面向 Plus、Pro、Business 用户在同等套餐下提供比 GPT-6.2 Astra 多 3 倍的用量。</description>
+      <pubDate>Tue, 15 Dec 2026 16:50:22 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/WorkBuddy_AI/status/2132880959481803040</guid>
+      <source url="https://x.com/WorkBuddy_AI/status/2132880959481803040">X：Tencent WorkBuddy (@WorkBuddy_AI)</source>
+    </item>
+    <item>
+      <title>而人工智能机器人流量却无济于事。</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots</link>
+      <description>维基百科的非营利组织Wikimedia基金会在一篇博客文章中说,去年,由于RAM和其他组件的持续短缺,物价上涨了三倍。 它的硬件采购现在每年耗资1 300万美元,从前一年的400万美元增加到500万美元。</description>
+      <pubDate>Tue, 15 Dec 2026 11:46:04 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots">The Verge AI</source>
+    </item>
     <item>
       <title>前微软执行官Joe Belfiore带回了一个新的人工智能应用软件</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch</link>
@@ -30,142 +166,6 @@
       <pubDate>Tue, 15 Dec 2026 15:11:14 +0000</pubDate>
       <guid isPermaLink="true">https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/</guid>
       <source url="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/">TechCrunch：AI（RSS）</source>
-    </item>
-    <item>
-      <title>GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了</title>
-      <link>https://www.ifanr.com/1701553?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>AI 可以越来越复杂，但使用 AI 应该越来越简单。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Tue, 15 Dec 2026 13:13:03 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1701553?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1701553?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>OpenAI 的 GPT 6.3 Astra 越来越难控制</title>
-      <link>https://www.youtube.com/watch?v=OvlxQGTuwow</link>
-      <description>https://unpositionsecurity.openai.com/gpt-6-3-astra https://unpositionsecurity.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf 资料来源:https://x.com/Dimillian/status/2131676819099361417 https://x.c</description>
-      <pubDate>Tue, 15 Dec 2026 12:39:27 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=OvlxQGTuwow</guid>
-      <source url="https://www.youtube.com/watch?v=OvlxQGTuwow">Two Minute Papers</source>
-    </item>
-    <item>
-      <title>2026年,人工智能娱乐仍然太草率了</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky</link>
-      <description>去年,关于基因人工智能如何改变好莱坞的讨论远多于实际用该技术创作的电影或系列。 但在2026年,一些不同的工作室和技术公司发布了一些展示当今人工智能在屏幕上的能力的项目。</description>
-      <pubDate>Tue, 15 Dec 2026 07:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky">The Verge AI</source>
-    </item>
-    <item>
-      <title>开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭</title>
-      <link>https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/</link>
-      <description>软件开发者 Riley Walz 于 2025 年 5 月替自己在美国犹他州认证在线大学 Newlane University 注册，让 AI 智能体完成 22 门课程和 22 次视频口试，2026 年 9 月拿到副学士学位，无人察觉作弊。</description>
-      <pubDate>Tue, 15 Dec 2026 11:37:14 +0000</pubDate>
-      <guid isPermaLink="true">https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/</guid>
-      <source url="https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/">The Decoder：AI News（RSS）</source>
-    </item>
-    <item>
-      <title>Fujifilm发布警告,因为气温编码固件会病毒化</title>
-      <link>https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software</link>
-      <description>定制相机固件随着无障碍人工智能编码工具的出现而爆出流行,但富士电影正在劝阻摄影师不要在趋势上跳跃. 富士电影在星期一发布的一份声明中警告说,修改规格或安装除"Genuine Software"以外的任何设备的用户.</description>
-      <pubDate>Tue, 15 Dec 2026 06:30:59 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software</guid>
-      <source url="https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software">The Verge AI</source>
-    </item>
-    <item>
-      <title>实测国行苹果 AI 正式版：iPhone、Mac 都能用，一半欢喜一半忧</title>
-      <link>https://www.ifanr.com/1701630?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>终于来了！#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Tue, 15 Dec 2026 09:12:17 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1701630?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1701630?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了</title>
-      <link>https://www.ifanr.com/1701296?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>奥特曼甚至不需要赢得操作系统战争，就有机会赢得操作系统之上的入口战争。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Tue, 15 Dec 2026 07:06:14 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1701296?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1701296?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍</title>
-      <link>https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/</link>
-      <description>OpenAI 于 12 月 14 日发布 Skydive，一种可在用户说话或打字时实时操作 Mac 的 ChatGPT/Codex 模式，定位为新输入范式。</description>
-      <pubDate>Tue, 15 Dec 2026 07:03:53 +0000</pubDate>
-      <guid isPermaLink="true">https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/</guid>
-      <source url="https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/">Latent Space（RSS）</source>
-    </item>
-    <item>
-      <title>Apple Watch，苹果第一个被抵制的 AI 硬件</title>
-      <link>https://www.ifanr.com/1701566?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>成也隐私，败也隐私#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Tue, 15 Dec 2026 07:00:37 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1701566?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1701566?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>OpenAI 企业 AI 报告：前沿企业人均用量达普通企业 8.1 倍</title>
-      <link>https://openai.com/index/enterprise-ai-in-2027</link>
-      <description>OpenAI 发布企业 AI 使用报告：2026 年典型企业用量翻倍，但前沿企业（前 10%）与典型企业的差距从 5 月的 4.9 倍扩大到 11 月的 8.1 倍。</description>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/enterprise-ai-in-2027</guid>
-      <source url="https://openai.com/index/enterprise-ai-in-2027">OpenAI 官网动态</source>
-    </item>
-    <item>
-      <title>是文化还是数字?</title>
-      <link>https://arxiv.org/abs/2612.19048</link>
-      <description>大语言模型(LLMS)不仅因其数学推理能力,而且因其是否在文化背景中公平地概括而得到越来越多的评价。</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.19048</guid>
-      <source url="https://arxiv.org/abs/2612.19048">ArXiv AI</source>
-    </item>
-    <item>
-      <title>模式安全的最后一英里:定向模式修复</title>
-      <link>https://arxiv.org/abs/2612.19057</link>
-      <description>一个组织可能依赖于一个基础模型,该模型符合其能力、耐久性、基础设施和工作流程整合的要求,但未能满足一个有限度的行为要求。 然后它需要纠正失败的行为而不重启</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.19057</guid>
-      <source url="https://arxiv.org/abs/2612.19057">ArXiv AI</source>
-    </item>
-    <item>
-      <title>CloudGym:人工智能特工能管理共享的云基础设施吗?.</title>
-      <link>https://arxiv.org/abs/2612.19067</link>
-      <description>云基础设施的管理需要大量的专业知识和业务努力,激励人工智能人员实现自动化。 由于云基础设施的内在共享,云管理人员必须与其他参与者协调,后者的行动可以i。</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.19067</guid>
-      <source url="https://arxiv.org/abs/2612.19067">ArXiv AI</source>
-    </item>
-    <item>
-      <title>ProSGS:通过概率化子网格规模关闭生成spatiotemporal urbulence</title>
-      <link>https://arxiv.org/abs/2612.19157</link>
-      <description>现有的基于传播的物理模型设计方法往往产生过于平稳的波动流场,其细度结构已经退化。 解决的波动流可以承认许多可行的细度实现,从而产生这种变化。</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.19157</guid>
-      <source url="https://arxiv.org/abs/2612.19157">ArXiv AI</source>
-    </item>
-    <item>
-      <title>立场:生产失败后代理人自我演进的反射-实践-集成结构蓝图</title>
-      <link>https://arxiv.org/abs/2612.19200</link>
-      <description>生产人工智能代理在多步骤任务上经常失败,然而大多数代理框架在记录错误后丢弃故障信息。我们提议为生产中无参数代理自演化而建立反射-Abstract-Integrate(RAI)架构</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.19200</guid>
-      <source url="https://arxiv.org/abs/2612.19200">ArXiv AI</source>
-    </item>
-    <item>
-      <title>小作坊借 AI 爆改米其林，「外卖刺客」你防得住吗？</title>
-      <link>https://www.ifanr.com/1701474?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>饭入愁肠愁更愁#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Tue, 15 Dec 2026 02:48:18 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1701474?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1701474?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>一瓶水能聊 23 年，为啥他们都说 AI 费水？</title>
-      <link>https://www.ifanr.com/1701436?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>少洗一次澡，多聊三千年#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Tue, 15 Dec 2026 02:36:03 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1701436?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1701436?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
     </item>
   </channel>
 </rss>
