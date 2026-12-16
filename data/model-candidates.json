@@ -2069,5 +2069,86 @@
     "summary": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
     "sourceUrl": "https://x.com/arena/status/2131844174781845787",
     "sourceName": "X：Arena (@arena)"
+  },
+  {
+    "observedDate": "2026-12-15",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "DeepSeek-V4.1-Flash-1214 发布，强化 Computer Use 与并行工具调用",
+    "summary": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214，网页端、APP 与 API 已同步更新，API 调用方式与价格不变，仍用 deepseek-flash 访问。",
+    "sourceUrl": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-%E6%9B%B4%E6%96%B0",
+    "sourceName": "DeepSeek：API 更新日志"
+  },
+  {
+    "observedDate": "2026-12-15",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频",
+    "summary": "可灵（Kling）发布 Kling 4.5 Preview，向订阅者开放，并为部分企业客户和开发者提供 API 访问及 MCP、CLI 支持。模型单次可生成最长 45 秒视频，提示词最多支持 16,000 token，并新增 480p 低成本草稿模式、18 种新语言的对话支持，以及随剧情演进的立体声音乐生成。",
+    "sourceUrl": "https://x.com/Kling_ai/status/2132491106470564172",
+    "sourceName": "X：可灵 Kling AI (@Kling_ai)"
+  },
+  {
+    "observedDate": "2026-12-15",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
+    "summary": "OpenAI 推出 Skydive，一个内置于 macOS ChatGPT 桌面应用的电脑操作界面，用户通过语音或文字指挥它实时点击、输入和导航，速度比现有 ChatGPT computer use 快 10 倍以上。",
+    "sourceUrl": "https://openai.com/index/meet-skydive",
+    "sourceName": "OpenAI 官网动态"
+  },
+  {
+    "observedDate": "2026-12-15",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言",
+    "summary": "Google 宣布在 Android 和 iOS 的 Gemini Live 中推出新的智能体能力，面向 70+ 语言免费开放。用户可指向摄像头或共享屏幕将所见内容转为 Docs、Sheets 或愿望清单，用自然语音交办多项事务、中途停顿或改变方向，并可在挂断电话后由 Gemini 继续代办。",
+    "sourceUrl": "https://x.com/Google/status/2132523568323870951",
+    "sourceName": "X：Google (@Google)"
+  },
+  {
+    "observedDate": "2026-12-15",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Claude 推出手机主屏小组件功能，可用自然语言自建桌面组件",
+    "summary": "Claude 推出 beta 版主屏小组件功能，用户用自然语言描述即可生成会议准备、发布倒计时、店铺订单、复古记分牌等组件，可连接一个已授权应用或网站并按需调用 Claude 提炼信息。",
+    "sourceUrl": "https://claude.com/blog/make-widgets",
+    "sourceName": "Claude：Blog（网页）"
+  },
+  {
+    "observedDate": "2026-12-16",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作",
+    "summary": "Google DeepMind 发布 Lyria 4 音乐模型，定位为与音乐人协作的共同制作工具。模型生成前先制定带时间戳的歌曲结构规划，支持上传用户录音作为音频参考、修改单一段落或乐器、整曲转风格，并支持多语言歌词翻译；曲目以 48kHz 音频渲染，最长五分钟。",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+    "sourceName": "Google Blog：AI（RSS）"
+  },
+  {
+    "observedDate": "2026-12-16",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Google DeepMind 发布 Gemini Decision 2 决策模型",
+    "summary": "Google DeepMind 发布决策模型 Gemini Decision 2，在 Artificial Analysis Decision Index 以 79 分并列第一，较上代提升 13 分，端到端 API 延迟降至 120-170 ms。",
+    "sourceUrl": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "sourceName": "Google DeepMind：Blog（RSS）"
+  },
+  {
+    "observedDate": "2026-12-16",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "NVIDIA 发布 Nemotron 3.5 Decision：面向 AI 智能体的 8B 决策模型",
+    "summary": "NVIDIA 发布开放可定制的 8B 决策模型 Nemotron 3.5 Decision，输入状态、问题和选项后直接输出各选项概率，不生成文本。该模型在 Decision Index 上单卡中位延迟约 18 ms，为 5B–10B 参数模型中最快，并支持 fast 与 accurate 两种模式。",
+    "sourceUrl": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+    "sourceName": "NVIDIA Technical Blog：Agentic AI / Generative AI"
+  },
+  {
+    "observedDate": "2026-12-16",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Sakana AI 发布 Sakana Code 开源编码 Agent 与 Fugu Max v2 编排模型",
+    "summary": "Sakana AI 发布开源编码 Agent Sakana Code（核心引擎与 CLI 以 Apache 2.0 协议上架 GitHub）和新一代编排模型 Fugu Max v2，默认搭配使用，API 定价为每 1M 输入/输出/缓存 token $1.0/$4.5/$0.1。",
+    "sourceUrl": "https://sakana.ai/sakana-code-release/",
+    "sourceName": "Sakana AI：Blog（网页）"
   }
 ]

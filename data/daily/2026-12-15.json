@@ -1,0 +1,534 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T00:00:00.419Z",
+  "windowStart": "2026-12-14T00:00:00.000Z",
+  "windowEnd": "2026-12-15T00:00:00.000Z",
+  "links": {
+    "aihot": "https://aihot.news/daily/2026-12-15"
+  },
+  "attribution": {
+    "name": "AIHOT",
+    "url": "https://aihot.news/daily/2026-12-15"
+  },
+  "lead": {
+    "title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
+    "leadParagraph": "OpenAI 推出 Skydive，一个内置于 macOS ChatGPT 桌面应用的电脑操作界面，用户通过语音或文字指挥它实时点击、输入和导航，速度比现有 ChatGPT computer use 快 10 倍以上。"
+  },
+  "sections": [
+    {
+      "label": "模型发布/更新",
+      "items": [
+        {
+          "id": "u6hvs5td40v3gdd4s3frj82pj",
+          "title": "DeepSeek-V4.1-Flash-1214 发布，强化 Computer Use 与并行工具调用",
+          "summary": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214，网页端、APP 与 API 已同步更新，API 调用方式与价格不变，仍用 deepseek-flash 访问。",
+          "source": {
+            "id": "web-deepseek-api-updates",
+            "name": "DeepSeek：API 更新日志"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/u6hvs5td40v3gdd4s3frj82pj",
+            "original": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-更新"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/u6hvs5td40v3gdd4s3frj82pj"
+          },
+          "sourceUrl": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-%E6%9B%B4%E6%96%B0",
+          "sourceName": "DeepSeek：API 更新日志",
+          "permalink": "https://aihot.news/items/u6hvs5td40v3gdd4s3frj82pj"
+        },
+        {
+          "id": "znqcu4aylkpngn8lw72topfp6",
+          "title": "可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频",
+          "summary": "可灵（Kling）发布 Kling 4.5 Preview，向订阅者开放，并为部分企业客户和开发者提供 API 访问及 MCP、CLI 支持。模型单次可生成最长 45 秒视频，提示词最多支持 16,000 token，并新增 480p 低成本草稿模式、18 种新语言的对话支持，以及随剧情演进的立体声音乐生成。",
+          "source": {
+            "id": "x-account-kling",
+            "name": "X：可灵 Kling AI (@Kling_ai)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/znqcu4aylkpngn8lw72topfp6",
+            "original": "https://x.com/Kling_ai/status/2132491106470564172"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/znqcu4aylkpngn8lw72topfp6"
+          },
+          "sourceUrl": "https://x.com/Kling_ai/status/2132491106470564172",
+          "sourceName": "X：可灵 Kling AI (@Kling_ai)",
+          "permalink": "https://aihot.news/items/znqcu4aylkpngn8lw72topfp6"
+        }
+      ]
+    },
+    {
+      "label": "产品发布/更新",
+      "items": [
+        {
+          "id": "bmyeqhrjzv7kug05nh2vpkmmo",
+          "title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
+          "summary": "OpenAI 推出 Skydive，一个内置于 macOS ChatGPT 桌面应用的电脑操作界面，用户通过语音或文字指挥它实时点击、输入和导航，速度比现有 ChatGPT computer use 快 10 倍以上。",
+          "source": {
+            "id": "rss-openai-news",
+            "name": "OpenAI 官网动态"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/bmyeqhrjzv7kug05nh2vpkmmo",
+            "original": "https://openai.com/index/meet-skydive"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/bmyeqhrjzv7kug05nh2vpkmmo"
+          },
+          "sourceUrl": "https://openai.com/index/meet-skydive",
+          "sourceName": "OpenAI 官网动态",
+          "permalink": "https://aihot.news/items/bmyeqhrjzv7kug05nh2vpkmmo"
+        },
+        {
+          "id": "q9n0abof5x8p52jx77ixuaccb",
+          "title": "Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新",
+          "summary": "Google Gemini 宣布新的智能体功能开始推出：支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务（如查找优惠、致电本地商家、用 Google Pay 结账），实时查看进度并随时接手。",
+          "source": {
+            "id": "x-account-geminiapp",
+            "name": "X：Gemini (@GeminiApp)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/q9n0abof5x8p52jx77ixuaccb",
+            "original": "https://x.com/GeminiApp/status/2132522045238051174"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/q9n0abof5x8p52jx77ixuaccb"
+          },
+          "sourceUrl": "https://x.com/GeminiApp/status/2132522045238051174",
+          "sourceName": "X：Gemini (@GeminiApp)",
+          "permalink": "https://aihot.news/items/q9n0abof5x8p52jx77ixuaccb"
+        },
+        {
+          "id": "c0fwbn35w4nkyphcrn93g7c5l",
+          "title": "ChatGPT 合并 Chat 与 Work 为统一体验，Instant 支持自动启用更高推理",
+          "summary": "ChatGPT 官方宣布 Chat 与 Work 合并为一个简化体验，用户可在同一对话中从快速提问到建站、做幻灯片或完成网页任务。Instant 模式会对复杂任务自动使用更高推理，可用滑块调整思考深度；更高推理下任意模型可使用内置浏览器并在云端创建或编辑文件。今日起向 Pro 用户推出，本周稍后覆盖 Plus 和 Business 用户，支持移动端、网页和桌面端。",
+          "source": {
+            "id": "x-account-chatgpt-app",
+            "name": "X：ChatGPT (@ChatGPT)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/c0fwbn35w4nkyphcrn93g7c5l",
+            "original": "https://x.com/ChatGPT/status/2132537083780825269"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/c0fwbn35w4nkyphcrn93g7c5l"
+          },
+          "sourceUrl": "https://x.com/ChatGPT/status/2132537083780825269",
+          "sourceName": "X：ChatGPT (@ChatGPT)",
+          "permalink": "https://aihot.news/items/c0fwbn35w4nkyphcrn93g7c5l"
+        },
+        {
+          "id": "plh9wc09o6hvzwp09jqr0ga9h",
+          "title": "Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言",
+          "summary": "Google 宣布在 Android 和 iOS 的 Gemini Live 中推出新的智能体能力，面向 70+ 语言免费开放。用户可指向摄像头或共享屏幕将所见内容转为 Docs、Sheets 或愿望清单，用自然语音交办多项事务、中途停顿或改变方向，并可在挂断电话后由 Gemini 继续代办。",
+          "source": {
+            "id": "x-account-google",
+            "name": "X：Google (@Google)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/plh9wc09o6hvzwp09jqr0ga9h",
+            "original": "https://x.com/Google/status/2132523568323870951"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/plh9wc09o6hvzwp09jqr0ga9h"
+          },
+          "sourceUrl": "https://x.com/Google/status/2132523568323870951",
+          "sourceName": "X：Google (@Google)",
+          "permalink": "https://aihot.news/items/plh9wc09o6hvzwp09jqr0ga9h"
+        },
+        {
+          "id": "jzgpu4ylpv71667cqkn2damj2",
+          "title": "Claude 推出手机主屏小组件功能，可用自然语言自建桌面组件",
+          "summary": "Claude 推出 beta 版主屏小组件功能，用户用自然语言描述即可生成会议准备、发布倒计时、店铺订单、复古记分牌等组件，可连接一个已授权应用或网站并按需调用 Claude 提炼信息。",
+          "source": {
+            "id": "web-claude-blog",
+            "name": "Claude：Blog（网页）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/jzgpu4ylpv71667cqkn2damj2",
+            "original": "https://claude.com/blog/make-widgets"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/jzgpu4ylpv71667cqkn2damj2"
+          },
+          "sourceUrl": "https://claude.com/blog/make-widgets",
+          "sourceName": "Claude：Blog（网页）",
+          "permalink": "https://aihot.news/items/jzgpu4ylpv71667cqkn2damj2"
+        },
+        {
+          "id": "l9iqjr2b24van64fqxwfdbu8o",
+          "title": "Gemini 应用上线 Agent 优先的新体验",
+          "summary": "Logan Kilpatrick 宣布 Gemini 应用上线全新的 Agent 优先体验。新体验支持在单一连续会话线程中使用 Gemini、通过 iMessage 集成访问，以及基于个人上下文主动推送提醒。作者称已使用数周，感觉像魔法。",
+          "source": {
+            "id": "x-account-officiallogank",
+            "name": "X：Logan Kilpatrick (@OfficialLoganK)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/l9iqjr2b24van64fqxwfdbu8o",
+            "original": "https://x.com/OfficialLoganK/status/2132529795909259707"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/l9iqjr2b24van64fqxwfdbu8o"
+          },
+          "sourceUrl": "https://x.com/OfficialLoganK/status/2132529795909259707",
+          "sourceName": "X：Logan Kilpatrick (@OfficialLoganK)",
+          "permalink": "https://aihot.news/items/l9iqjr2b24van64fqxwfdbu8o"
+        }
+      ]
+    },
+    {
+      "label": "行业动态",
+      "items": [
+        {
+          "id": "pxpttlfermmst3y8p0twysdi8",
+          "title": "解封文件披露 Meta 曾计划购买并销毁数百万本书用于 AI 训练",
+          "summary": "newly unsealed 法庭文件显示，Meta 在 Anthropic 版权案判决认定盗版书籍训练可能违法、但购买扫描合法后，从 torrented 书籍转向购书扫描。",
+          "source": {
+            "id": "hot-rss-404media",
+            "name": "404 Media（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/pxpttlfermmst3y8p0twysdi8",
+            "original": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/pxpttlfermmst3y8p0twysdi8"
+          },
+          "sourceUrl": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+          "sourceName": "404 Media（RSS）",
+          "permalink": "https://aihot.news/items/pxpttlfermmst3y8p0twysdi8"
+        },
+        {
+          "id": "c3q0k2k4aux7z1zp2mtot3kmq",
+          "title": "微软 IIS 漏洞曝出后美国约 80 个政府机构遭 AI 黑客攻击",
+          "summary": "路透社报道称，黑客利用微软 IIS 软件近期曝光的漏洞并借助 AI 工具，攻击了 NASA、能源部、专利商标局等约 80 个美国联邦、州和地方机构。",
+          "source": {
+            "id": "rss-ithome",
+            "name": "IT之家·人工智能"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/c3q0k2k4aux7z1zp2mtot3kmq",
+            "original": "https://www.ithome.com/1/041/828.htm"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/c3q0k2k4aux7z1zp2mtot3kmq"
+          },
+          "sourceUrl": "https://www.ithome.com/1/041/828.htm",
+          "sourceName": "IT之家·人工智能",
+          "permalink": "https://aihot.news/items/c3q0k2k4aux7z1zp2mtot3kmq"
+        },
+        {
+          "id": "o0itqrdje1lwwdp6gwlrs6g8h",
+          "title": "Checkpoint Forensics 更新：估算中国运营方可获取约 12.6 万块 Blackwell GPU",
+          "summary": "Rohan Paul 转发 @willdepue 的 Checkpoint Forensics 更新，新增两家中国 AI 实验室至六家，并给出中国境内存在 Blackwell 集群的直接证据。估算中国运营方可访问约 12.6 万块数据中心版 Blackwell GPU（B200、B300、GB200、GB300），其中约 2.7 万至 4 万块在中国境内，其余约 8.5 万块位于亚洲离岸集群；16 个带指纹的开源模型训练案例如共享 GPU 池约需 1.1 万块，独立池中位数为 19,576 块。分析还发现伪装硬件、仓促清理的仓库及潜在网络瓶颈的迹象。",
+          "source": {
+            "id": "x-account-rohanpaulai",
+            "name": "X：Rohan Paul (@rohanpaul_ai)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/o0itqrdje1lwwdp6gwlrs6g8h",
+            "original": "https://x.com/rohanpaul_ai/status/2132268402618343702"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/o0itqrdje1lwwdp6gwlrs6g8h"
+          },
+          "sourceUrl": "https://x.com/rohanpaul_ai/status/2132268402618343702",
+          "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+          "permalink": "https://aihot.news/items/o0itqrdje1lwwdp6gwlrs6g8h"
+        }
+      ]
+    },
+    {
+      "label": "技巧与观点",
+      "items": [
+        {
+          "id": "oa9pxaczgofbue8lw0a2xropy",
+          "title": "Apple 27.3 软件更新带来 Siri AI 10 项实用技巧，新增四种语言支持",
+          "summary": "Apple 发布 27.3 软件更新，Siri AI 新增邮件批量整理（单次最多 1000 封）、照片整理、日历冲突改期、Safari 标签页管理与网页内容问答、健康数据查询、语音留言问答、历史对话回溯、Mac 桌面清理、iPad 相机批量添加日历事件和 Apple Pencil 圈选 Visual Intelligence 等 10 项用法。",
+          "source": {
+            "id": "rss-apple-newsroom",
+            "name": "Apple：Newsroom（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/oa9pxaczgofbue8lw0a2xropy",
+            "original": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/oa9pxaczgofbue8lw0a2xropy"
+          },
+          "sourceUrl": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
+          "sourceName": "Apple：Newsroom（RSS）",
+          "permalink": "https://aihot.news/items/oa9pxaczgofbue8lw0a2xropy"
+        }
+      ]
+    }
+  ],
+  "flashes": [
+    {
+      "id": "ec2ud6y2b664nfiovn7rlzpsp",
+      "title": "OpenAI 开发者演示如何用 GPT-6.3 Astra 打造带全局光照的浏览器写实游戏 Afterlight",
+      "source": {
+        "id": "web-openai-developers-blog",
+        "name": "OpenAI Developers：Blog（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ec2ud6y2b664nfiovn7rlzpsp",
+        "original": "https://developers.openai.com/blog/building-afterlight-with-astra"
+      },
+      "publishedAt": "2026-12-13T07:00:00.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ec2ud6y2b664nfiovn7rlzpsp"
+      },
+      "sourceUrl": "https://developers.openai.com/blog/building-afterlight-with-astra",
+      "sourceName": "OpenAI Developers：Blog（网页）",
+      "permalink": "https://aihot.news/items/ec2ud6y2b664nfiovn7rlzpsp"
+    },
+    {
+      "id": "iffidgp9tsro7uf1400nq0kl0",
+      "title": "Apple 因隐私争议推迟 Apple Watch 的 Live Rewind 与 Siri Recap 功能",
+      "source": {
+        "id": "hot-rss-404media",
+        "name": "404 Media（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/iffidgp9tsro7uf1400nq0kl0",
+        "original": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/"
+      },
+      "publishedAt": "2026-12-14T21:28:01.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/iffidgp9tsro7uf1400nq0kl0"
+      },
+      "sourceUrl": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/",
+      "sourceName": "404 Media（RSS）",
+      "permalink": "https://aihot.news/items/iffidgp9tsro7uf1400nq0kl0"
+    },
+    {
+      "id": "axtwk4i55x4q5jsfvja94p2bp",
+      "title": "破产公司员工数据成 AI 训练资产，CAIDP 敦促 FTC 介入调查",
+      "source": {
+        "id": "rss-arstechnica-ai",
+        "name": "Ars Technica：AI（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/axtwk4i55x4q5jsfvja94p2bp",
+        "original": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/"
+      },
+      "publishedAt": "2026-12-14T12:00:59.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/axtwk4i55x4q5jsfvja94p2bp"
+      },
+      "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "sourceName": "Ars Technica：AI（RSS）",
+      "permalink": "https://aihot.news/items/axtwk4i55x4q5jsfvja94p2bp"
+    },
+    {
+      "id": "dxbp8fpzkmsfsjygj5wwse77x",
+      "title": "Grok Bot 新增应用构建与部署能力，内置托管、数据库和用户登录",
+      "source": {
+        "id": "x-account-grok-bot",
+        "name": "X：Grok Bot (@bot)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/dxbp8fpzkmsfsjygj5wwse77x",
+        "original": "https://x.com/bot/status/2132582066567123369"
+      },
+      "publishedAt": "2026-12-14T21:02:40.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/dxbp8fpzkmsfsjygj5wwse77x"
+      },
+      "sourceUrl": "https://x.com/bot/status/2132582066567123369",
+      "sourceName": "X：Grok Bot (@bot)",
+      "permalink": "https://aihot.news/items/dxbp8fpzkmsfsjygj5wwse77x"
+    },
+    {
+      "id": "smjrtakw0zn4pt8hbr0w6t9m7",
+      "title": "Modal 发布 Windows Sandboxes 公测",
+      "source": {
+        "id": "rss-modal-blog",
+        "name": "Modal 官方工程博客（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/smjrtakw0zn4pt8hbr0w6t9m7",
+        "original": "https://modal.com/blog/windows-sandboxes-available-beta"
+      },
+      "publishedAt": "2026-12-13T16:00:00.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/smjrtakw0zn4pt8hbr0w6t9m7"
+      },
+      "sourceUrl": "https://modal.com/blog/windows-sandboxes-available-beta",
+      "sourceName": "Modal 官方工程博客（RSS）",
+      "permalink": "https://aihot.news/items/smjrtakw0zn4pt8hbr0w6t9m7"
+    },
+    {
+      "id": "ev9g69z9olqfe5llgm7rdbn37",
+      "title": "Suno 发布 v6.1 和 v6.1-wild 音乐模型",
+      "source": {
+        "id": "web-suno-blog",
+        "name": "Suno：Blog（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ev9g69z9olqfe5llgm7rdbn37",
+        "original": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration"
+      },
+      "publishedAt": "2026-12-14T16:53:00.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ev9g69z9olqfe5llgm7rdbn37"
+      },
+      "sourceUrl": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
+      "sourceName": "Suno：Blog（网页）",
+      "permalink": "https://aihot.news/items/ev9g69z9olqfe5llgm7rdbn37"
+    },
+    {
+      "id": "ghgd7hpdd79w9y3f80qibegx3",
+      "title": "ZeroDay.Cloud 2026 比赛揭晓 12 个零日漏洞并发放 81 万美元奖金",
+      "source": {
+        "id": "rss-wiz-research",
+        "name": "Wiz：Research（安全研究）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ghgd7hpdd79w9y3f80qibegx3",
+        "original": "https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results"
+      },
+      "publishedAt": "2026-12-14T18:17:37.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ghgd7hpdd79w9y3f80qibegx3"
+      },
+      "sourceUrl": "https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results",
+      "sourceName": "Wiz：Research（安全研究）",
+      "permalink": "https://aihot.news/items/ghgd7hpdd79w9y3f80qibegx3"
+    },
+    {
+      "id": "em31sb0pwouj6z09m64go6lzb",
+      "title": "ChatGPT 与 Codex 共用额度，官方说明订阅计划几项变化",
+      "source": {
+        "id": "x-account-chatgpt-app",
+        "name": "X：ChatGPT (@ChatGPT)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/em31sb0pwouj6z09m64go6lzb",
+        "original": "https://x.com/ChatGPT/status/2132537085676732642"
+      },
+      "publishedAt": "2026-12-14T18:03:56.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/em31sb0pwouj6z09m64go6lzb"
+      },
+      "sourceUrl": "https://x.com/ChatGPT/status/2132537085676732642",
+      "sourceName": "X：ChatGPT (@ChatGPT)",
+      "permalink": "https://aihot.news/items/em31sb0pwouj6z09m64go6lzb"
+    },
+    {
+      "id": "hvw8vgsunz0boqvvgue1ujs3l",
+      "title": "Microsoft 研究发现 Claude Opus 5.5 仅改 0.04–0.39% 权重即可移除 Qwen3-14B 与 Qwen3.5-27B 的拒绝行为，但 Fool's Gold 防御仍然有效",
+      "source": {
+        "id": "rss-microsoft-research",
+        "name": "Microsoft Research 博客（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/hvw8vgsunz0boqvvgue1ujs3l",
+        "original": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+      },
+      "publishedAt": "2026-12-14T17:01:03.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/hvw8vgsunz0boqvvgue1ujs3l"
+      },
+      "sourceUrl": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "sourceName": "Microsoft Research 博客（RSS）",
+      "permalink": "https://aihot.news/items/hvw8vgsunz0boqvvgue1ujs3l"
+    },
+    {
+      "id": "uyzps2a3zb3z3ejw7g2991lay",
+      "title": "OpenAI 的 Chat 与 Work 本周合并，GPT-6.3 Astra 进入 Chat",
+      "source": {
+        "id": "x-account-thsottiaux",
+        "name": "X：Tibo (@thsottiaux)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/uyzps2a3zb3z3ejw7g2991lay",
+        "original": "https://x.com/thsottiaux/status/2132540349994438860"
+      },
+      "publishedAt": "2026-12-14T18:16:54.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/uyzps2a3zb3z3ejw7g2991lay"
+      },
+      "sourceUrl": "https://x.com/thsottiaux/status/2132540349994438860",
+      "sourceName": "X：Tibo (@thsottiaux)",
+      "permalink": "https://aihot.news/items/uyzps2a3zb3z3ejw7g2991lay"
+    }
+  ],
+  "highlights": [
+    {
+      "id": "u6hvs5td40v3gdd4s3frj82pj",
+      "title": "DeepSeek-V4.1-Flash-1214 发布，强化 Computer Use 与并行工具调用",
+      "summary": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214，网页端、APP 与 API 已同步更新，API 调用方式与价格不变，仍用 deepseek-flash 访问。",
+      "source": {
+        "id": "web-deepseek-api-updates",
+        "name": "DeepSeek：API 更新日志"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/u6hvs5td40v3gdd4s3frj82pj",
+        "original": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-更新"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/u6hvs5td40v3gdd4s3frj82pj"
+      }
+    },
+    {
+      "id": "q9n0abof5x8p52jx77ixuaccb",
+      "title": "Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新",
+      "summary": "Google Gemini 宣布新的智能体功能开始推出：支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务（如查找优惠、致电本地商家、用 Google Pay 结账），实时查看进度并随时接手。",
+      "source": {
+        "id": "x-account-geminiapp",
+        "name": "X：Gemini (@GeminiApp)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/q9n0abof5x8p52jx77ixuaccb",
+        "original": "https://x.com/GeminiApp/status/2132522045238051174"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/q9n0abof5x8p52jx77ixuaccb"
+      }
+    },
+    {
+      "id": "pxpttlfermmst3y8p0twysdi8",
+      "title": "解封文件披露 Meta 曾计划购买并销毁数百万本书用于 AI 训练",
+      "summary": "newly unsealed 法庭文件显示，Meta 在 Anthropic 版权案判决认定盗版书籍训练可能违法、但购买扫描合法后，从 torrented 书籍转向购书扫描。",
+      "source": {
+        "id": "hot-rss-404media",
+        "name": "404 Media（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/pxpttlfermmst3y8p0twysdi8",
+        "original": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/pxpttlfermmst3y8p0twysdi8"
+      }
+    }
+  ]
+}
