@@ -2150,5 +2150,41 @@
     "summary": "Sakana AI 发布开源编码 Agent Sakana Code（核心引擎与 CLI 以 Apache 2.0 协议上架 GitHub）和新一代编排模型 Fugu Max v2，默认搭配使用，API 定价为每 1M 输入/输出/缓存 token $1.0/$4.5/$0.1。",
     "sourceUrl": "https://sakana.ai/sakana-code-release/",
     "sourceName": "Sakana AI：Blog（网页）"
+  },
+  {
+    "observedDate": "2026-12-17",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+    "summary": "Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款实时音频视频对话模型。",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "sourceName": "Google Blog：AI（RSS）"
+  },
+  {
+    "observedDate": "2026-12-17",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium",
+    "summary": "Google DeepMind 发布面向网络防御的前沿安全模型 Gemini Titanium，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供。",
+    "sourceUrl": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "sourceName": "Google DeepMind：Blog（RSS）"
+  },
+  {
+    "observedDate": "2026-12-17",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Meta 发布 Muse Video 2 与 Muse Image 2 视频和图像生成模型",
+    "summary": "Meta 于 12 月 16 日发布 Muse Video 2 与 Muse Image 2，支持在 Muse 应用内或通过 Agent 和 API 使用，Muse Video 2 定价 $0.08 / second 输入与输出视频，Muse Image 2 为 $0.01 / image。",
+    "sourceUrl": "https://research.meta.ai/blog/muse-video2-and-image2",
+    "sourceName": "Meta AI：Research Blog（网页）"
+  },
+  {
+    "observedDate": "2026-12-17",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4",
+    "summary": "Requesty 发布对 DeepSeek V4.1 Flash 1214 的编码基准结果：模型解决 129 个真实 Go 后端任务中的 113 个（87.6%），与 Claude Sonnet 5.5 和 GPT-6 Astra 并列 36 个模型中的第 4，每解决一个任务成本 $0.13，排在其前的三款模型成本高 7.7x 到 30x。",
+    "sourceUrl": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+    "sourceName": "Hacker News：AI 热帖"
   }
 ]
