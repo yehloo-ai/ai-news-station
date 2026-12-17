@@ -5,8 +5,64 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:53:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:08:39 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RSIGraph:可缩放图形的自我改进规划师</title>
+      <link>https://arxiv.org/abs/2612.25152</link>
+      <description>大型语言模型(LLMs)在数学推理方面表现出了强大的能力,然而图形算法任务仍然具有挑战性,特别是随着图形大小和地貌复杂性的增加. 一个自然的方法就是将一个图中分隔出.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.25152</guid>
+      <source url="https://arxiv.org/abs/2612.25152">ArXiv AI</source>
+    </item>
+    <item>
+      <title>临床预测校准剂LLMs</title>
+      <link>https://arxiv.org/abs/2612.25160</link>
+      <description>代理大语言模型(LLMs)在使用现实世界临床数据进行临床预测方面表现出了巨大的希望。 虽然最近的研究主要研究了它们的区别性能,但校正性能(即,是否预测的Prob )</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.25160</guid>
+      <source url="https://arxiv.org/abs/2612.25160">ArXiv AI</source>
+    </item>
+    <item>
+      <title>教育任务的业绩是否取决于法学硕士的数学能力?</title>
+      <link>https://arxiv.org/abs/2612.25177</link>
+      <description>大语言模型日益成为数学教育任务的基础模型,然而他们的数学能力在下游教育任务绩效中的作用仍然不明确。 我们引入了GradeDescent,它直接研究这个关系hi。</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.25177</guid>
+      <source url="https://arxiv.org/abs/2612.25177">ArXiv AI</source>
+    </item>
+    <item>
+      <title>机器学习纸张复制的自改进Rubric-Generation代理</title>
+      <link>https://arxiv.org/abs/2612.25198</link>
+      <description>评估长期科学工作流程中的智能体需要详细的、针对具体任务的标准,以证明有意义的中间进展。 纸本奇通过专家书写的等级制度为机器学习纸张复制提供了这种标准。</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.25198</guid>
+      <source url="https://arxiv.org/abs/2612.25198">ArXiv AI</source>
+    </item>
+    <item>
+      <title>AIDE:可伸缩电子反向结构设计的端到端代理人工智能</title>
+      <link>https://arxiv.org/abs/2612.25217</link>
+      <description>可伸缩电子能与软的、可曲折的和活性的生物组织紧密结合,但其结构设计仍然缓慢,而且需要大量的专门知识,因为提高可伸缩性的特性往往会损害电气性能。</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.25217</guid>
+      <source url="https://arxiv.org/abs/2612.25217">ArXiv AI</source>
+    </item>
+    <item>
+      <title>MIXI 如何使用 Codex 测试游戏和帮助员工构建软件</title>
+      <link>https://www.youtube.com/watch?v=UOM938uBhm0</link>
+      <description>MIXI 使用 Codex 来播放像 Monster Strike 那样的测试移动游戏, 并帮助整个公司的员工建立软件. 看看没有编程经验的商业团队成员如何在一天内为MIXI 的对话机器人Romi 原型软件. Read the full story: https://openai.com/business/custo</description>
+      <pubDate>Thu, 17 Dec 2026 04:55:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=UOM938uBhm0</guid>
+      <source url="https://www.youtube.com/watch?v=UOM938uBhm0">OpenAI</source>
+    </item>
+    <item>
+      <title>派早报：Google 发布决策模型 Gemini Decision 2 等</title>
+      <link>https://sspai.com/post/120876</link>
+      <description>字节跳动发布新款模型、微软推出多款小型 AI 模型等。查看全文</description>
+      <pubDate>Thu, 17 Dec 2026 08:40:09 +0800</pubDate>
+      <guid isPermaLink="true">https://sspai.com/post/120876</guid>
+      <source url="https://sspai.com/post/120876">少数派</source>
+    </item>
     <item>
       <title>Meta Muse Video 2 登顶 Artificial Analysis 六个视频榜单中的五项第一</title>
       <link>https://x.com/ArtificialAnlys/status/2133359406905761985</link>
@@ -110,62 +166,6 @@
       <pubDate>Wed, 16 Dec 2026 13:30:00 -0500</pubDate>
       <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse</guid>
       <source url="https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse">The Verge AI</source>
-    </item>
-    <item>
-      <title>Google废料计划迫使学校允许人工智能摘要使用搜索</title>
-      <link>https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc</link>
-      <description>Google在与联邦贸易委员会(FTC)的解决方案中扭转了其要求人工智能综述以及学校重点产品中的其他特征的策略. 星期三,Google VP和教育总经理Chris Phillips在博客文章中写道,Google很快会让学校管理员".</description>
-      <pubDate>Wed, 16 Dec 2026 13:20:59 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc</guid>
-      <source url="https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc">The Verge AI</source>
-    </item>
-    <item>
-      <title>编辑 riya 4( Ep. 2) 的音轨和扩展音轨 。</title>
-      <link>https://www.youtube.com/watch?v=a22ukUDFHgY</link>
-      <description>在“如何与Lyria 4”的第2集中, 创意科技家Arlander和研究工程师Andrea演示了如何孤立特定干线元素, 并作出精确、有针对性的改变。</description>
-      <pubDate>Wed, 16 Dec 2026 18:15:50 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=a22ukUDFHgY</guid>
-      <source url="https://www.youtube.com/watch?v=a22ukUDFHgY">DeepMind</source>
-    </item>
-    <item>
-      <title>Google Notebook 推出沉浸式音频概览，支持配乐与最多 10 位主持人</title>
-      <link>https://x.com/joshwoodward/status/2133262953063534669</link>
-      <description>Google Labs 宣布在 Notebook 中逐步推出沉浸式音频概览，是对原有播客格式的最大升级。新功能支持添加音乐和音效、最多 10 位主持人并自定义其角色（如双主播、主持加嘉宾等）。目前面向 Pro 和 Ultra 用户的移动端与网页端开放，未来几周内将逐步覆盖免费用户。</description>
-      <pubDate>Wed, 16 Dec 2026 18:08:16 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/joshwoodward/status/2133262953063534669</guid>
-      <source url="https://x.com/joshwoodward/status/2133262953063534669">X：Josh Woodward (@joshwoodward, Google Labs VP)</source>
-    </item>
-    <item>
-      <title>Perplexity 开放 Hydra 1 Flash 模型权重并发布论文</title>
-      <link>https://x.com/perplexity_ai/status/2133248617842622697</link>
-      <description>Perplexity 宣布 Hydra 1 Flash 模型权重与独立 harness 现已开放，论文 PDF 发布在 r2cdn.perplexity.ai/research/perplexity-hydra-1.pdf。权重托管于 Hugging Face 的 perplexity-ai/hydra-1-flash 仓库，代码位于 GitHub 的 perplexityai/hydra 仓库。</description>
-      <pubDate>Wed, 16 Dec 2026 17:11:18 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/perplexity_ai/status/2133248617842622697</guid>
-      <source url="https://x.com/perplexity_ai/status/2133248617842622697">X：Perplexity (@perplexity_ai)</source>
-    </item>
-    <item>
-      <title>Brex是如何测试 OpenAI 黎明进行安全审查的</title>
-      <link>https://www.youtube.com/shorts/qGPcbMvx6ew</link>
-      <description>Brex的信托负责人Eileen Filmus解释了她的团队如何测试OpenAI Daybreak以标出调查结果以供审查。 Brex的工程师们仍然决定需要解决什么问题,需要更多的时间进行复杂的调查。 https://openai.com/business/custier-stories/brex-daybreak-security-reviews/</description>
-      <pubDate>Wed, 16 Dec 2026 16:38:28 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/shorts/qGPcbMvx6ew</guid>
-      <source url="https://www.youtube.com/shorts/qGPcbMvx6ew">OpenAI</source>
-    </item>
-    <item>
-      <title>Brex是如何测试 OpenAI Daybreak 以加快安全审查的</title>
-      <link>https://www.youtube.com/watch?v=QVjQIHkpx1I</link>
-      <description>Brex公司的信托负责人Eileen Filmus解释了她的团队是如何在应用安全方面测试OpenAI Daybreak的。 由于需要审查的假警报较少,有经验的工程师可以花更多的时间进行复杂的调查。他们仍然决定哪些结果需要修正。探索Brex是如何测试Daybreak to s的。</description>
-      <pubDate>Wed, 16 Dec 2026 16:37:59 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=QVjQIHkpx1I</guid>
-      <source url="https://www.youtube.com/watch?v=QVjQIHkpx1I">OpenAI</source>
-    </item>
-    <item>
-      <title>OpenAI认为人工智能特工需要更简单些</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview</link>
-      <description>自从围绕人工智能特工的喧闹加速以来,该行业宣布了一个松散的科技发展年度主题:有思想之年,实验之年,部署之年,以及最近实际能够处理现实世界任务的一年. Thibau.</description>
-      <pubDate>Wed, 16 Dec 2026 11:33:19 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview">The Verge AI</source>
     </item>
   </channel>
 </rss>
