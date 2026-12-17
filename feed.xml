@@ -5,8 +5,104 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 18:53:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:53:49 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Meta Muse Video 2 登顶 Artificial Analysis 六个视频榜单中的五项第一</title>
+      <link>https://x.com/ArtificialAnlys/status/2133359406905761985</link>
+      <description>Artificial Analysis 报告 Meta 的 Muse Video 2 在其六个视频榜单中的五个排名第一，Text to Video with audio 超过次优模型 50 Elo 以上。</description>
+      <pubDate>Thu, 17 Dec 2026 00:31:33 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2133359406905761985</guid>
+      <source url="https://x.com/ArtificialAnlys/status/2133359406905761985">X：Artificial Analysis (@ArtificialAnlys)</source>
+    </item>
+    <item>
+      <title>早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键</title>
+      <link>https://www.ifanr.com/1702057?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>· 新国标充电宝卖到四五百元、民航局回应将预留过渡期 · 蔡浩宇创业后的首款 AI 游戏《群星低语》将停服，玩家可申请全额退款 · 百度回应文心智能体平台停运：相关能力已并入「百度一镜」#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:36 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1702057?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1702057?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra 实测破解马赛克：从聊天记录到股票持仓都能还原</title>
+      <link>https://mp.weixin.qq.com/s/pw3WuZI4l0ZUOJeMETWwVw</link>
+      <description>公众号作者用多张打码截图实测 GPT-6.3 Astra 的解马赛克能力，13分钟还原微信聊天原文、破解同花顺持仓（包钢股份、三花智控等，总资产48288.10元）和外卖、快递地址。</description>
+      <pubDate>Wed, 16 Dec 2026 23:56:00 +0000</pubDate>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s/pw3WuZI4l0ZUOJeMETWwVw</guid>
+      <source url="https://mp.weixin.qq.com/s/pw3WuZI4l0ZUOJeMETWwVw">公众号：数字生命卡兹克</source>
+    </item>
+    <item>
+      <title>梅西让ChatGPT计划一个家庭度假</title>
+      <link>https://www.youtube.com/shorts/7XmtxeF4mck</link>
+      <description>梅西正在计划一个家庭度假,ChatGPT帮助整理了一个果酱包的行程。他做了一个改变:一天毫无计划。你自己试试 : “ 帮我们计划一个为所有人带来乐趣的旅程 。 ”</description>
+      <pubDate>Wed, 16 Dec 2026 23:39:22 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/7XmtxeF4mck</guid>
+      <source url="https://www.youtube.com/shorts/7XmtxeF4mck">OpenAI</source>
+    </item>
+    <item>
+      <title>刚刚，Gemini 又发新模型，但这次不敢给你用</title>
+      <link>https://www.ifanr.com/1702019?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>当「强到不能公开」成为 AI 厂商的新营销话术#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Wed, 16 Dec 2026 22:55:08 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1702019?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1702019?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>Amazon 用 LLM 在机器码层面形式化验证并优化 ML-KEM 实现</title>
+      <link>https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level</link>
+      <description>Amazon Science 团队扩展了 mlkem-native 与 mldsa-native 的机器码级形式化验证：用 GCC 和 Clang 在多个优化级别编译出 11 个二进制文件，由 Claude Opus 5.5 基于 ML-KEM 形式规格证明其功能正确性，每个二进制的证明最多用时三天。</description>
+      <pubDate>Wed, 16 Dec 2026 21:39:50 +0000</pubDate>
+      <guid isPermaLink="true">https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level</guid>
+      <source url="https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level">Amazon Science（RSS）</source>
+    </item>
+    <item>
+      <title>Suno 专访韩国榜首 AI 歌曲背后创作者 MEOMURU</title>
+      <link>https://x.com/suno/status/2133311980177944755</link>
+      <description>Suno 发布对 MEOMURU 的访谈帖，介绍了韩国第一歌曲《The Adult I Dreamed of》背后创作者的故事。其引用的 @PopBase 内容提到，这首 AI 生成歌曲达成 Perfect All-Kill，登顶韩国各大流媒体平台日榜和实时榜。</description>
+      <pubDate>Wed, 16 Dec 2026 21:23:05 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/suno/status/2133311980177944755</guid>
+      <source url="https://x.com/suno/status/2133311980177944755">X：Suno (@suno)</source>
+    </item>
+    <item>
+      <title>四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布</title>
+      <link>https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/</link>
+      <description>四州总检察长（罗德岛、肯塔基、新墨西哥、新罕布什尔）起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 及阿里、DeepSeek、Moonshot AI、Z.ai，主张现有法律已足以约束前沿 AI，请求联邦法官在安全可独立验证前叫停高风险 AI 系统的开发与发布。</description>
+      <pubDate>Wed, 16 Dec 2026 20:48:54 +0000</pubDate>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/</guid>
+      <source url="https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/">TechCrunch：AI（RSS）</source>
+    </item>
+    <item>
+      <title>Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</link>
+      <description>Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款实时音频视频对话模型。</description>
+      <pubDate>Wed, 16 Dec 2026 20:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</guid>
+      <source url="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">Google Blog：AI（RSS）</source>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra 在 ARC-AGI-3 Verified 上取得 100% 成绩</title>
+      <link>https://x.com/sherwinwu/status/2133286493053747385</link>
+      <description>作者转发 @arcprize 的测试结果，GPT-6.3 Astra 在 ARC-AGI（Verified）上，ARC-AGI-3 为 100.0%（$12.9K，provider adapter）和 83.0%（$22.1K，standard），ARC-AGI-2 为 95.8%（$0.66/task），ARC-AGI-1 为 98.5%（$0.17/task）。ARC Prize 称其以标准测试框架在 ARC-AGI-3 上取得 83.0% 的 SOTA 分数。</description>
+      <pubDate>Wed, 16 Dec 2026 19:41:49 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/sherwinwu/status/2133286493053747385</guid>
+      <source url="https://x.com/sherwinwu/status/2133286493053747385">X：Sherwin Wu（@sherwinwu）</source>
+    </item>
+    <item>
+      <title>Anthropic 员工解释近期 Claude 账号封禁增多原因并给出申诉入口</title>
+      <link>https://x.com/lydiahallie/status/2133283399297298466</link>
+      <description>Anthropic 的 Lydia Hallie 说明近期 Claude 账号封禁增多的背景，部分正常账号被误封。封禁针对账号农场转售访问、大规模知识蒸馏、网络攻击，以及在不支持的国家使用或规避封禁新建账号。被误封用户应登录被封账号通过 http://claude.ai/restricted 申诉，而不是重新注册账号。</description>
+      <pubDate>Wed, 16 Dec 2026 19:29:31 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/lydiahallie/status/2133283399297298466</guid>
+      <source url="https://x.com/lydiahallie/status/2133283399297298466">X：Lydia Hallie（Anthropic，Claude Code） (@lydiahallie)</source>
+    </item>
+    <item>
+      <title>Claude Code 推出 /ship 命令，自动提交、开 PR 并跟进最长七天</title>
+      <link>https://x.com/adocomplete/status/2133275980990914957</link>
+      <description>Anthropic 开发者关系团队 Ado Kukic 演示 Claude Code 的新命令 /ship：改动完成后输入 /ship，Claude 会自动提交、创建 PR 并进行审查。之后最长七天内持续跟进，修复红掉的检查、解决冲突并回复审阅者，用户只需按下合并。</description>
+      <pubDate>Wed, 16 Dec 2026 19:00:02 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/adocomplete/status/2133275980990914957</guid>
+      <source url="https://x.com/adocomplete/status/2133275980990914957">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</source>
+    </item>
     <item>
       <title>你可以用Meta的人工智能智能眼镜跟Muse谈谈了</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse</link>
@@ -70,102 +166,6 @@
       <pubDate>Wed, 16 Dec 2026 11:33:19 -0500</pubDate>
       <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview</guid>
       <source url="https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview">The Verge AI</source>
-    </item>
-    <item>
-      <title>Google DeepMind 发布前沿网络安全模型 Gemini Titanium</title>
-      <link>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</link>
-      <description>Google DeepMind 发布面向网络防御的前沿安全模型 Gemini Titanium，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供。</description>
-      <pubDate>Wed, 16 Dec 2026 16:00:35 +0000</pubDate>
-      <guid isPermaLink="true">https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</guid>
-      <source url="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/">Google DeepMind：Blog（RSS）</source>
-    </item>
-    <item>
-      <title>照片店和灯房会让你失去基因人工智能</title>
-      <link>https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai</link>
-      <description>Adobe 正在让用户能够完全屏蔽这些功能。 该公司正在推出一个新的设定, 关闭“创意云中所有基因人工智能特征 ” , 以 Photoshop 和 Lightroom 开头,</description>
-      <pubDate>Wed, 16 Dec 2026 10:45:27 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai</guid>
-      <source url="https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai">The Verge AI</source>
-    </item>
-    <item>
-      <title>人工智能能帮助我们发现什么?</title>
-      <link>https://www.youtube.com/shorts/1I5ty4lQl2c</link>
-      <description>人工智能能否将一个世纪的科学进步压缩成十年? 遇上试图实现这一点的科学家们, 并听到他们最初发现的背后的故事。 无论你在哪里得到播客, 请听内安特罗皮克语。 https://www. harmic.com/podcast</description>
-      <pubDate>Wed, 16 Dec 2026 15:38:16 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/shorts/1I5ty4lQl2c</guid>
-      <source url="https://www.youtube.com/shorts/1I5ty4lQl2c">Anthropic</source>
-    </item>
-    <item>
-      <title>实测 OpenAI Skydive：语音操控桌面、额度成本与省额度用法</title>
-      <link>https://x.com/aiwarts/status/2133205921606275227</link>
-      <description>作者实测 OpenAI 新推出的桌面操作功能 Skydive，全程不碰键鼠完成改错字、刷 X 记选题、剪映剪视频、改 PPT 和多 Agent 协同等任务。</description>
-      <pubDate>Wed, 16 Dec 2026 14:21:39 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/aiwarts/status/2133205921606275227</guid>
-      <source url="https://x.com/aiwarts/status/2133205921606275227">X：卡尔的 AI 沃茨 (@aiwarts)</source>
-    </item>
-    <item>
-      <title>美国四州起诉 OpenAI、Anthropic 等 AI 公司，要求叫停最危险模型开发</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity</link>
-      <description>新墨西哥、罗德岛、肯塔基和新罕布什尔四州总检察长向罗德岛联邦地区法院起诉 OpenAI、Anthropic、Google、Meta、SpaceX 及 DeepSeek、月之暗面、阿里巴巴等公司，指控其明知危险仍开发缺乏足够防护的 AI 产品。</description>
-      <pubDate>Wed, 16 Dec 2026 13:13:06 +0000</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity">The Verge：AI（RSS）</source>
-    </item>
-    <item>
-      <title>ChatGPT的Skydive是人工智能计算机未来的野生视觉</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on</link>
-      <description>我通常不喜欢在存在合理替代品时与科技交谈。 但是在使用ChatGPT的 Skydive 语音控制模式一段时间后, 我完全重新思考了这一立场。 它很快而且几乎是易怒的。 最重要的是, 它是一个沉默的伙伴。 Skydive是ChatGPT 的一部分 。</description>
-      <pubDate>Wed, 16 Dec 2026 08:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on">The Verge AI</source>
-    </item>
-    <item>
-      <title>建立有音频编辑歌词的音轨 &amp; QQ 如何与 Lyria 4 (Ep. 1)</title>
-      <link>https://www.youtube.com/watch?v=kqsnjxIbCTg</link>
-      <description>学习如何从录音、编辑歌词和翻译Lyria 4的声线上建立音轨。在“如何与Lyria 4”第1集,创造性的技术学家Arlander和研究工程师Andrea 演示如何利用音频参考和本地化控制启动你的制作过程。</description>
-      <pubDate>Wed, 16 Dec 2026 12:05:24 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=kqsnjxIbCTg</guid>
-      <source url="https://www.youtube.com/watch?v=kqsnjxIbCTg">DeepMind</source>
-    </item>
-    <item>
-      <title>人工智能的购物是杂乱无章的 对生意来说也许很好</title>
-      <link>https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism</link>
-      <description>1916年9月,企业精神在田纳西州孟菲斯的一家新杂货店生机勃勃,在第一个Piggly Wiggly的开业典礼上,引入了一种新的购物方式:客户走过过过道,检查了商店的供货,挑选并抢走了自己的杂货店.</description>
-      <pubDate>Wed, 16 Dec 2026 07:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism</guid>
-      <source url="https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism">The Verge AI</source>
-    </item>
-    <item>
-      <title>用双子座 4 和 Lean 验证被动 3D 量子内存</title>
-      <link>https://www.youtube.com/watch?v=gDcIGyv1BKI</link>
-      <description>量子计算机极其敏感,花费了99.9%的时间来纠正错误。 一个“被动”量子存储器,能够像常规硬盘存储古典比特那样可靠地存储脆弱的量子比特(qubits),自早期以来就一直是该领域的一个梦想。</description>
-      <pubDate>Wed, 16 Dec 2026 10:28:33 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=gDcIGyv1BKI</guid>
-      <source url="https://www.youtube.com/watch?v=gDcIGyv1BKI">DeepMind</source>
-    </item>
-    <item>
-      <title>DeepSeek的新人工智能:这是它疯狂之处</title>
-      <link>https://www.youtube.com/watch?v=WsdgTvE8N4A</link>
-      <description>https://api-docs.diepseek.com/news/news261214 资料来源:https://x.com/stevibe/status/2132463675219091664 https://x.com/Dav338876/status/213249835078581585 https://x.com/Super_Nius/status/</description>
-      <pubDate>Wed, 16 Dec 2026 10:26:22 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=WsdgTvE8N4A</guid>
-      <source url="https://www.youtube.com/watch?v=WsdgTvE8N4A">Two Minute Papers</source>
-    </item>
-    <item>
-      <title>Agent 太闹腾，亚马逊云科技「用 AI 管 AI」立规矩了</title>
-      <link>https://www.ifanr.com/1701064?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>AI 时代需要一朵安全云#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Wed, 16 Dec 2026 09:31:35 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1701064?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1701064?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>打破语言障碍 — — 德国Telekom的Julia Blankenheim</title>
-      <link>https://www.youtube.com/watch?v=dh-zHx-YEYU</link>
-      <description>Deutsche Telekom正在使用OpenAI模型帮助人们通过日常电话进行跨语言交流. Deutsche Telekom的产品总监Julia Blankenheim解释了她的团队如何将人类需求置于产品开发的核心,使人工智能感觉像对话的自然部分.</description>
-      <pubDate>Wed, 16 Dec 2026 09:30:28 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=dh-zHx-YEYU</guid>
-      <source url="https://www.youtube.com/watch?v=dh-zHx-YEYU">OpenAI</source>
     </item>
   </channel>
 </rss>
