@@ -2186,5 +2186,68 @@
     "summary": "Requesty 发布对 DeepSeek V4.1 Flash 1214 的编码基准结果：模型解决 129 个真实 Go 后端任务中的 113 个（87.6%），与 Claude Sonnet 5.5 和 GPT-6 Astra 并列 36 个模型中的第 4，每解决一个任务成本 $0.13，排在其前的三款模型成本高 7.7x 到 30x。",
     "sourceUrl": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
     "sourceName": "Hacker News：AI 热帖"
+  },
+  {
+    "observedDate": "2026-12-18",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源",
+    "summary": "Mistral 宣布 Mistral 5 家族（NemoChonks）预览版：Nano 为 95B 参数（7B 激活），可在单张 NVIDIA Hopper GPU 上运行；Flash 为 422B（24B 激活），AA Intelligence Index 得分 40.4，对标 DeepSeek、GLM 和 Qwen 的最新模型。",
+    "sourceUrl": "https://mistral.ai/news/mistral-5/",
+    "sourceName": "Mistral AI：News（网页）"
+  },
+  {
+    "observedDate": "2026-12-18",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Meta 发布语音到语音模型 Muse Realtime Voice 并开放开发者使用",
+    "summary": "Meta 发布语音到语音模型 Muse Realtime Voice，用于驱动 AI 智能体的流畅对话，已接入 Muse 并通过 Meta Model API、LiveKit 和 Pipecat 开放给开发者。",
+    "sourceUrl": "https://research.meta.ai/blog/muse-realtime-voice",
+    "sourceName": "Meta AI：Research Blog（网页）"
+  },
+  {
+    "observedDate": "2026-12-18",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "腾讯混元发布 Hy Image3.5 正式版图像生成与编辑模型",
+    "summary": "腾讯混元发布 Hy Image3.5 正式版，相比 9 月的 preview 版提升了文生图与图生图的可控性、一致性和图像质量，新增视觉指代、透明图生成和组图生成功能，并支持更多小语种。腾讯云 API 生成 2K 图像定价为中国 0.2 元/张、国际 0.032USD/张；官方同时表示该模型在指令遵循和画面美感方面与 GPT-Image 2.6-sunburst-max 仍有差距。",
+    "sourceUrl": "https://hunyuan.tencent.com/research/100154?langVersion=zh",
+    "sourceName": "腾讯混元：Research（API）"
+  },
+  {
+    "observedDate": "2026-12-18",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Meta Muse Video 2 登顶 Artificial Analysis 六个视频榜单中的五项第一",
+    "summary": "Artificial Analysis 报告 Meta 的 Muse Video 2 在其六个视频榜单中的五个排名第一，Text to Video with audio 超过次优模型 50 Elo 以上。",
+    "sourceUrl": "https://x.com/ArtificialAnlys/status/2133359406905761985",
+    "sourceName": "X：Artificial Analysis (@ArtificialAnlys)"
+  },
+  {
+    "observedDate": "2026-12-18",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Thinking Machines Lab 发布实时交互模型 Inkling Interaction",
+    "summary": "Thinking Machines Lab 开放 Inkling Interaction 供试用，该模型基于 Inkling 2 家族（约 410B 总参数、约 11.6B 激活参数），主打交互本身具备智能与并行输出。",
+    "sourceUrl": "https://thinkingmachines.ai/news/inkling-interaction/",
+    "sourceName": "Thinking Machines Lab：News（网页）"
+  },
+  {
+    "observedDate": "2026-12-18",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+    "summary": "Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智能体从 DNA 等数据中挖出数万个候选发现，首批公开数百条猜想，并提供最高 1 亿美元资助和 Claude credits 供科学家独立验证。其中 RNA 引导的 DNA 切割酶家族 FRIDGE 在智能体提出后仅两周即获团队实验验证，所有猜想仍需实验确认。",
+    "sourceUrl": "https://x.com/DarioAmodei/status/2133656852638634030",
+    "sourceName": "X：Dario Amodei (@DarioAmodei)"
+  },
+  {
+    "observedDate": "2026-12-18",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Anthropic 发布 Claude Conjectures：Claude 智能体产出数百条生物学猜想并开放目录",
+    "summary": "Anthropic 发布 Claude Conjectures，其分子生物学团队与数千个 Claude 智能体协作，从公开基因组与蛋白质数据中做出数万个候选发现，并精选数百条猜想开放成目录，供研究者查看证据并开展验证。",
+    "sourceUrl": "https://www.anthropic.com/conjectures",
+    "sourceName": "Anthropic：Newsroom（网页）"
   }
 ]
