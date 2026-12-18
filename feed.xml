@@ -5,8 +5,48 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:11:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:45:38 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>在 ChatGPT 语音中看到实况视频</title>
+      <link>https://www.youtube.com/watch?v=WRarB-E3Yyw</link>
+      <description>ChatGPT现在可以同时看到、聆听和说话。通过由GPT-Live-1.2提供动力的ChatGPT Voice的直播视频,你可以显示ChatGPT在你周围的事物,询问问题,并告诉它何时输入。在 iOS 或 Android 上启动 ChatGPT 应用程序中的语音对话,然后对视频图标 i 进行点击。</description>
+      <pubDate>Fri, 18 Dec 2026 16:24:12 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=WRarB-E3Yyw</guid>
+      <source url="https://www.youtube.com/watch?v=WRarB-E3Yyw">OpenAI</source>
+    </item>
+    <item>
+      <title>GPT -Live 1.2 在这里</title>
+      <link>https://www.youtube.com/watch?v=gTyzGrtjL8Y</link>
+      <description>API现在支持视频直播输入,因此您可以同时构建能看到,听,说话的语音代理。现在还在ChatGPT和Codex中为语音提供动力.</description>
+      <pubDate>Fri, 18 Dec 2026 16:24:05 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=gTyzGrtjL8Y</guid>
+      <source url="https://www.youtube.com/watch?v=gTyzGrtjL8Y">OpenAI</source>
+    </item>
+    <item>
+      <title>Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
+      <description>Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。</description>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</guid>
+      <source url="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Google Blog：AI（RSS）</source>
+    </item>
+    <item>
+      <title>Anthropic希望科学家测试克劳德的数千个生物学“发现”</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</link>
+      <description>Anthropic说,它的Claude人工智能特工在生物学中产生了"成千上万"的潜在发现. 现在,公司需要人类科学家帮助测试Claude在现实世界中的"猜想",并且正在提供高达1亿美元的赠款来鼓励他们这样做.</description>
+      <pubDate>Fri, 18 Dec 2026 08:00:03 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses">The Verge AI</source>
+    </item>
+    <item>
+      <title>AI 助理帮我们做了很多，但让我们更自由了吗？｜2026 明日产品榜单年度对话</title>
+      <link>https://www.ifanr.com/1702586?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>在 Agent 时代守护人的意义#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Fri, 18 Dec 2026 12:16:11 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1702586?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1702586?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
     <item>
       <title>博主教我学 AI，ChatGPT 却说这是在毁掉我？</title>
       <link>https://www.ifanr.com/1702504?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
@@ -14,6 +54,22 @@
       <pubDate>Fri, 18 Dec 2026 10:03:05 +0000</pubDate>
       <guid isPermaLink="true">https://www.ifanr.com/1702504?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
       <source url="https://www.ifanr.com/1702504?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
+      <description>OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频，可同时听、说、看，并成为 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT 默认语音模型。</description>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2</guid>
+      <source url="https://openai.com/index/introducing-gpt-live-1-2">OpenAI 官网动态</source>
+    </item>
+    <item>
+      <title>OpenAI 发布 GPT-Live-1.2 系统卡，评其生物化学能力为 High</title>
+      <link>https://deploymentsafety.openai.com/gpt-live-1-2</link>
+      <description>OpenAI 发布 GPT-Live-1.2 与 GPT-Live-1.2 Quip 系统卡，将 GPT-Live-1.2 前端模型在 Preparedness Framework 下评为生物化学能力 High，网络安全与 AI 自我改进为 below High。</description>
+      <pubDate>Fri, 18 Dec 2026 07:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://deploymentsafety.openai.com/gpt-live-1-2</guid>
+      <source url="https://deploymentsafety.openai.com/gpt-live-1-2">OpenAI：部署安全与系统卡（网页）</source>
     </item>
     <item>
       <title>药典中可疑重复报告第二阶段裁定的概率预留方法:算法开发和验证</title>
@@ -110,62 +166,6 @@
       <pubDate>Fri, 18 Dec 2026 03:07:10 +0000</pubDate>
       <guid isPermaLink="true">https://www.ifanr.com/1701933?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
       <source url="https://www.ifanr.com/1701933?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台</title>
-      <link>https://www.ifanr.com/1702137?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>一个既懂你审美，又懂你需求的 AI 工作台#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Fri, 18 Dec 2026 03:00:11 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1702137?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1702137?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>在 Apple Watch 上访问您的点</title>
-      <link>https://www.youtube.com/watch?v=c0lNaI0BaUM</link>
-      <description>您的点正在苹果观察中。 在进行演示的路上, Romain Huet 请求他的点在 Slack 中找到一个门码。 当他到达门时, 密码就在手腕上。 要启动, 在您的iPhone 上更新 ChatGPT 应用程序, 并在您最喜欢的监视面上添加一个快捷键。 请在 http 上学习更多 。</description>
-      <pubDate>Fri, 18 Dec 2026 02:54:31 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=c0lNaI0BaUM</guid>
-      <source url="https://www.youtube.com/watch?v=c0lNaI0BaUM">OpenAI</source>
-    </item>
-    <item>
-      <title>Meta庞大的人工智能数据中心正在测试国会的新许可法。</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law</link>
-      <description>为了给路易斯安那州农村的Meta计划数据中心供电,当地公用事业Entergy希望新建7座燃气电厂,这是能源饥饿的人工智能如何让附近居民在公用事业试图补偿建造新基础设施的费用时承受更高的电费的惊人例子。</description>
-      <pubDate>Thu, 17 Dec 2026 21:01:55 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law">The Verge AI</source>
-    </item>
-    <item>
-      <title>ChatGPT 插件开发者的新内容</title>
-      <link>https://www.youtube.com/watch?v=bu_S9DR5cjs</link>
-      <description>开发者为 ChatGPT 和 Codex 新建了 25,000 个插件。 在此视频中, 来自 OpenAI 的 Corey Ching 正在通过最新的更新来创建、 发布和扩展您的插件。 查看插件扩展如何访问相机和麦克风等设备能力, 如何抓取和解析</description>
-      <pubDate>Fri, 18 Dec 2026 01:18:17 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=bu_S9DR5cjs</guid>
-      <source url="https://www.youtube.com/watch?v=bu_S9DR5cjs">OpenAI</source>
-    </item>
-    <item>
-      <title>早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录</title>
-      <link>https://www.ifanr.com/1702325?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>· 《GTA VI》成为美国历史上首发规模最大的游戏 · 保时捷 CEO：911 永远不会推出纯电版 · 赛力斯首款消费级机器狗 Brio 亮相，搭载豆包大模型#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Fri, 18 Dec 2026 00:30:11 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1702325?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1702325?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>卡兹克分享用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流</title>
-      <link>https://mp.weixin.qq.com/s/S6P9gXTWy1r9B7qc46KfTQ</link>
-      <description>卡兹克完整分享其用 GPT-6.3 Astra 通过 3D 建模复原圆明园的工作流，此前相关视频在单视频号获得近千万播放并登上微博热搜第一。文章给出两段可直接复用的 Prompt，并总结实例化将 Blender 采样内存从 33GB 降到 2GB、模块化工程、自动化性能检查、先糙后精渲染及渲染农场等踩坑经验；作者强调复原的功劳 90% 属于圆明园研究者，并向郭黛姮先生及各研究团队致意。</description>
-      <pubDate>Fri, 18 Dec 2026 00:03:20 +0000</pubDate>
-      <guid isPermaLink="true">https://mp.weixin.qq.com/s/S6P9gXTWy1r9B7qc46KfTQ</guid>
-      <source url="https://mp.weixin.qq.com/s/S6P9gXTWy1r9B7qc46KfTQ">公众号：数字生命卡兹克</source>
-    </item>
-    <item>
-      <title>继续用 ChatGPT 移动 。</title>
-      <link>https://www.youtube.com/watch?v=G0-g_luTZMc</link>
-      <description>ChatGPT可以帮助您实时了解复杂的文档,这样您就可以在一天中移动,并知道您的下一个动作而不会丢失一个节拍.</description>
-      <pubDate>Thu, 17 Dec 2026 22:32:30 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=G0-g_luTZMc</guid>
-      <source url="https://www.youtube.com/watch?v=G0-g_luTZMc">OpenAI</source>
     </item>
   </channel>
 </rss>
