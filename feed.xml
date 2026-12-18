@@ -5,23 +5,39 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:45:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:04:57 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>在 ChatGPT 语音中看到实况视频</title>
-      <link>https://www.youtube.com/watch?v=WRarB-E3Yyw</link>
-      <description>ChatGPT现在可以同时看到、聆听和说话。通过由GPT-Live-1.2提供动力的ChatGPT Voice的直播视频,你可以显示ChatGPT在你周围的事物,询问问题,并告诉它何时输入。在 iOS 或 Android 上启动 ChatGPT 应用程序中的语音对话,然后对视频图标 i 进行点击。</description>
-      <pubDate>Fri, 18 Dec 2026 16:24:12 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=WRarB-E3Yyw</guid>
-      <source url="https://www.youtube.com/watch?v=WRarB-E3Yyw">OpenAI</source>
+      <title>放下你自己最大的点击 与ChatGPT声音。</title>
+      <link>https://www.youtube.com/shorts/dsZYoxcd_zQ</link>
+      <description></description>
+      <pubDate>Fri, 18 Dec 2026 19:52:10 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/dsZYoxcd_zQ</guid>
+      <source url="https://www.youtube.com/shorts/dsZYoxcd_zQ">OpenAI</source>
     </item>
     <item>
-      <title>GPT -Live 1.2 在这里</title>
-      <link>https://www.youtube.com/watch?v=gTyzGrtjL8Y</link>
-      <description>API现在支持视频直播输入,因此您可以同时构建能看到,听,说话的语音代理。现在还在ChatGPT和Codex中为语音提供动力.</description>
-      <pubDate>Fri, 18 Dec 2026 16:24:05 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=gTyzGrtjL8Y</guid>
-      <source url="https://www.youtube.com/watch?v=gTyzGrtjL8Y">OpenAI</source>
+      <title>计划下一场与 ChatGPT 站点的团体旅行</title>
+      <link>https://www.youtube.com/shorts/5QSvEFeWSXc</link>
+      <description>接线员正在待命! 包含在 ChatGPT Plus 和 Pro 中 。</description>
+      <pubDate>Fri, 18 Dec 2026 19:50:56 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/5QSvEFeWSXc</guid>
+      <source url="https://www.youtube.com/shorts/5QSvEFeWSXc">OpenAI</source>
+    </item>
+    <item>
+      <title>来自 OpenAI 的 5 个 ChatGPT 插件</title>
+      <link>https://www.youtube.com/watch?v=QPYTYjiotXQ</link>
+      <description>如果你的产品能生活在ChatGPT内,你会建什么?我们把创始人和开发者聚集在旧金山OpenAI总部,为ChatGPT Hackathon建造。到最后,团队提交了82个项目。见5个建设者,看看他们创造了什么 — — AskMRI — Xiya</description>
+      <pubDate>Fri, 18 Dec 2026 19:00:27 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=QPYTYjiotXQ</guid>
+      <source url="https://www.youtube.com/watch?v=QPYTYjiotXQ">OpenAI</source>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra 如何在文件之间捕获错误</title>
+      <link>https://www.youtube.com/shorts/-R7LTOhCTrg</link>
+      <description>一个文件似乎无害的更改可以打破另一个文件的某样东西. CodeRabbit联合创始人和CEOHarjot Gill分享了GPT-6.3. Astra处理人工智能代码审查中最难的部分之一,发现了其他模型经常错过的文件之间的连接.</description>
+      <pubDate>Fri, 18 Dec 2026 18:00:34 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/-R7LTOhCTrg</guid>
+      <source url="https://www.youtube.com/shorts/-R7LTOhCTrg">OpenAI</source>
     </item>
     <item>
       <title>Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本</title>
@@ -150,22 +166,6 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 -0500</pubDate>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.27474</guid>
       <source url="https://arxiv.org/abs/2612.27474">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>Google DeepMind 用 AlphaProof Code 对 Signal 加密代码完成机器码级形式化验证</title>
-      <link>https://x.com/rohanpaul_ai/status/2133782186000310464</link>
-      <description>Google DeepMind 发布论文，用 AlphaProof Code 数学证明 Signal 的加密有效，即只有发送方和接收方能读取消息，即使攻击者控制网络和 Signal 服务器。</description>
-      <pubDate>Fri, 18 Dec 2026 04:31:31 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2133782186000310464</guid>
-      <source url="https://x.com/rohanpaul_ai/status/2133782186000310464">X：Rohan Paul (@rohanpaul_ai)</source>
-    </item>
-    <item>
-      <title>2026 年度单词：AI 时代，我们更需要「能动性」</title>
-      <link>https://www.ifanr.com/1701933?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>Use agents. Have agency.#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Fri, 18 Dec 2026 03:07:10 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1701933?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1701933?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
     </item>
   </channel>
 </rss>
