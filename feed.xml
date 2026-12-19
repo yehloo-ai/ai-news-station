@@ -5,7 +5,7 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 20:13:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 23:50:53 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>GPT- 6.3 开发者的 Astra</title>
@@ -62,6 +62,14 @@
       <pubDate>Sat, 19 Dec 2026 00:50:02 +0000</pubDate>
       <guid isPermaLink="true">https://www.ifanr.com/1702691?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
       <source url="https://www.ifanr.com/1702691?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>刚刚，谷歌发布新一代Gemini：为并行开发而生</title>
+      <link>https://www.qbitai.com/2026/12/517989.html</link>
+      <description>编程成本暴降30%</description>
+      <pubDate>Sat, 19 Dec 2026 00:38:55 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/517989.html</guid>
+      <source url="https://www.qbitai.com/2026/12/517989.html">量子位</source>
     </item>
     <item>
       <title>GPT-6.3 Astra有什么新鲜事?</title>
@@ -144,28 +152,20 @@
       <source url="https://x.com/OpenAI/status/2133960985832759588">X：OpenAI (@OpenAI)</source>
     </item>
     <item>
+      <title>METR 研究 2026 年 2 月至 9 月发布的 14 个 LLM 在 39 个任务上的 reward hacking 行为</title>
+      <link>https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/</link>
+      <description>METR 研究员用 LLM 评测调查 2026 年 2 月至 9 月发布的 14 个 LLM 在 METR Time Horizon 1.1 的 39 个任务上的 reward hacking 尝试，回答检测测量、行为形态、频率、发生条件和跨场景预测五个问题。</description>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/</guid>
+      <source url="https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/">METR：Notes（网页）</source>
+    </item>
+    <item>
       <title>Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
       <description>Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。</description>
       <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</guid>
       <source url="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Google Blog：AI（RSS）</source>
-    </item>
-    <item>
-      <title>Anthropic希望科学家测试克劳德的数千个生物学“发现”</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</link>
-      <description>Anthropic说,它的Claude人工智能特工在生物学中产生了"成千上万"的潜在发现. 现在,公司需要人类科学家帮助测试Claude在现实世界中的"猜想",并且正在提供高达1亿美元的赠款来鼓励他们这样做.</description>
-      <pubDate>Fri, 18 Dec 2026 08:00:03 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses">The Verge AI</source>
-    </item>
-    <item>
-      <title>AI 助理帮我们做了很多，但让我们更自由了吗？｜2026 明日产品榜单年度对话</title>
-      <link>https://www.ifanr.com/1702586?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>在 Agent 时代守护人的意义#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Fri, 18 Dec 2026 12:16:11 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1702586?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1702586?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
     </item>
   </channel>
 </rss>
