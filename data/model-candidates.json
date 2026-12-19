@@ -2249,5 +2249,50 @@
     "summary": "Anthropic 发布 Claude Conjectures，其分子生物学团队与数千个 Claude 智能体协作，从公开基因组与蛋白质数据中做出数万个候选发现，并精选数百条猜想开放成目录，供研究者查看证据并开展验证。",
     "sourceUrl": "https://www.anthropic.com/conjectures",
     "sourceName": "Anthropic：Newsroom（网页）"
+  },
+  {
+    "observedDate": "2026-12-19",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+    "summary": "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "sourceName": "Google Blog：AI（RSS）"
+  },
+  {
+    "observedDate": "2026-12-19",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频",
+    "summary": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频，可同时听、说、看，并成为 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT 默认语音模型。",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
+    "sourceName": "OpenAI 官网动态"
+  },
+  {
+    "observedDate": "2026-12-19",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5，单张消费级 GPU 可本地运行",
+    "summary": "Meta 发布 30B 参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 开源权重，在单张消费级 GPU 上实现同类最佳 Agentic 和编码性能，官方称达到此前需要数千亿参数模型才有的水平。",
+    "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "sourceName": "Meta AI：Research Blog（网页）"
+  },
+  {
+    "observedDate": "2026-12-19",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API",
+    "summary": "Google AI 宣布 Gemini Helium 当日起向全球推送。",
+    "sourceUrl": "https://x.com/GoogleAI/status/2133964673212895362",
+    "sourceName": "X：Google AI (@GoogleAI)"
+  },
+  {
+    "observedDate": "2026-12-19",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型",
+    "summary": "Google DeepMind 宣布新模型上线，配备 minimal thinking level 以更快处理简单请求，代码编辑更干净、分析更锐利。该模型在 Gemini App 中更擅长多步任务，现已成为 Gemini agent 的默认模型，并正在 Gemini API、Google AI Studio、Google Antigravity 及通过 API 提供的 Gemini for bus",
+    "sourceUrl": "https://x.com/GoogleDeepMind/status/2133963961175314607",
+    "sourceName": "X：Google DeepMind (@GoogleDeepMind)"
   }
 ]
