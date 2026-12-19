@@ -5,8 +5,16 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 16:56:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:13:48 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GPT- 6.3 开发者的 Astra</title>
+      <link>https://www.youtube.com/watch?v=rULRmRt6UT0</link>
+      <description>OpenAI 开发者经验主管 Romain Huet 向您介绍 GBT-6.3 Astra 中的新内容,以及如何在 Codex 和 OpenAI API 中使用它。参见 Astra 的前沿编码能力在操作中,并学习 Codex 中的新持久模式如何帮助您处理像 3D 建模这样的宏大项目。 Ex</description>
+      <pubDate>Sat, 19 Dec 2026 17:04:35 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=rULRmRt6UT0</guid>
+      <source url="https://www.youtube.com/watch?v=rULRmRt6UT0">OpenAI</source>
+    </item>
     <item>
       <title>你会在一天之内在ChatGPT内部建造什么?</title>
       <link>https://www.youtube.com/shorts/EwzbLgHGjj8</link>
@@ -94,14 +102,6 @@
       <pubDate>Fri, 18 Dec 2026 19:52:10 +0000</pubDate>
       <guid isPermaLink="true">https://www.youtube.com/shorts/dsZYoxcd_zQ</guid>
       <source url="https://www.youtube.com/shorts/dsZYoxcd_zQ">OpenAI</source>
-    </item>
-    <item>
-      <title>计划下一场与 ChatGPT 站点的团体旅行</title>
-      <link>https://www.youtube.com/shorts/5QSvEFeWSXc</link>
-      <description>接线员正在待命! 包含在 ChatGPT Plus 和 Pro 中 。</description>
-      <pubDate>Fri, 18 Dec 2026 19:50:56 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/shorts/5QSvEFeWSXc</guid>
-      <source url="https://www.youtube.com/shorts/5QSvEFeWSXc">OpenAI</source>
     </item>
     <item>
       <title>GPT-6.3 Astra (Medium) 上架 Arena，限时开放 Direct Mode 测试</title>
