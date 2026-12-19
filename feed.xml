@@ -5,8 +5,24 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:22:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:05:40 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件</title>
+      <link>https://www.ifanr.com/1702719?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Sat, 19 Dec 2026 01:49:53 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1702719?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1702719?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线</title>
+      <link>https://www.ifanr.com/1702691?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>把智商维持在够用的及格线之上，再把速度和价格卷到极致，也是接下来所有模型厂商都要硬啃的本分。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Sat, 19 Dec 2026 00:50:02 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1702691?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1702691?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
     <item>
       <title>GPT-6.3 Astra有什么新鲜事?</title>
       <link>https://www.youtube.com/watch?v=2Lx_Bgd7ILo</link>
@@ -150,22 +166,6 @@
       <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
       <source url="https://openai.com/index/how-we-built-intelligent-ui">OpenAI 官网动态</source>
-    </item>
-    <item>
-      <title>OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频</title>
-      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
-      <description>OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频，可同时听、说、看，并成为 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT 默认语音模型。</description>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2</guid>
-      <source url="https://openai.com/index/introducing-gpt-live-1-2">OpenAI 官网动态</source>
-    </item>
-    <item>
-      <title>Thinking Machines Lab 发布 TinkerBench：衡量 Agent 在微调任务上的表现</title>
-      <link>https://thinkingmachines.ai/news/tinkerbench/</link>
-      <description>Thinking Machines Lab 发布 TinkerBench 基准，用 20 个任务衡量 Agent 在 Tinker 上端到端微调模型的能力，与 Proximal 合作开发。</description>
-      <pubDate>Fri, 18 Dec 2026 07:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://thinkingmachines.ai/news/tinkerbench/</guid>
-      <source url="https://thinkingmachines.ai/news/tinkerbench/">Thinking Machines Lab：News（网页）</source>
     </item>
   </channel>
 </rss>
