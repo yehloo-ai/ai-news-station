@@ -5,8 +5,40 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:55:39 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 16:56:25 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>你会在一天之内在ChatGPT内部建造什么?</title>
+      <link>https://www.youtube.com/shorts/EwzbLgHGjj8</link>
+      <description>82个项目. OpenAI HQ. 开发人员一天在OpenAI总部建造了ChatGPT插件,可以比较拥有两辆汽车的成本,找出一个办公桌是否适合您的公寓,甚至将磁共振扫描转换成大脑的交互式3D模型. Meet the Built for ChatGPT Hackathon. #ChatGPT #Code.</description>
+      <pubDate>Sat, 19 Dec 2026 15:00:35 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/EwzbLgHGjj8</guid>
+      <source url="https://www.youtube.com/shorts/EwzbLgHGjj8">OpenAI</source>
+    </item>
+    <item>
+      <title>人工智能的一年变得更好,反弹变差</title>
+      <link>https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</link>
+      <description>今天,Verge高级人工智能记者Hayden Field回到了我们年终的人工智能审查中,在那里我们挖掘了你们关于人工智能的问题,以及我们如何掩盖这个问题。我们有很多事情要做。今年,人工智能从聊天机器人变成了特工,当时模型的能力大大提高了,公众得到了[......]。</description>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</guid>
+      <source url="https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review">The Verge AI</source>
+    </item>
+    <item>
+      <title>当然,人工智能不能让GTAVI</title>
+      <link>https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games</link>
+      <description>今年最大的、最有影响力的一部文化作品在很大程度上是因为它是由人制作的。 美国有史以来最大的电子游戏推出量最大的Theft Auto VI是一个巨大的技术成就,但也充满了精心设计的细节,使得我</description>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games</guid>
+      <source url="https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games">The Verge AI</source>
+    </item>
+    <item>
+      <title>我们最爱的2026年安装器</title>
+      <link>https://www.theverge.com/tech/1059462/best-things-installer-2026</link>
+      <description>嗨,朋友们,欢迎收看第156号安装器,你对世界上最优秀和最伟大的事物的指引。 (如果你是新来的,欢迎,请保持温暖,也可以在安装器主页上读到所有旧版。 )这个星期,我一直在阅读米拉·穆拉蒂和人工智能电脑和专业石头。</description>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1059462/best-things-installer-2026</guid>
+      <source url="https://www.theverge.com/tech/1059462/best-things-installer-2026">The Verge AI</source>
+    </item>
     <item>
       <title>刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件</title>
       <link>https://www.ifanr.com/1702719?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
@@ -80,14 +112,6 @@
       <source url="https://x.com/arena/status/2134006040937337336">X：Arena (@arena)</source>
     </item>
     <item>
-      <title>来自 OpenAI 的 5 个 ChatGPT 插件</title>
-      <link>https://www.youtube.com/watch?v=QPYTYjiotXQ</link>
-      <description>如果你的产品能生活在ChatGPT内,你会建什么?我们把创始人和开发者聚集在旧金山OpenAI总部,为ChatGPT Hackathon建造。到最后,团队提交了82个项目。见5个建设者,看看他们创造了什么 — — AskMRI — Xiya</description>
-      <pubDate>Fri, 18 Dec 2026 19:00:27 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=QPYTYjiotXQ</guid>
-      <source url="https://www.youtube.com/watch?v=QPYTYjiotXQ">OpenAI</source>
-    </item>
-    <item>
       <title>Anthropic 员工分享 Claude Code 本地规划加云端执行的混合工作流</title>
       <link>https://x.com/adocomplete/status/2134000754390171915</link>
       <description>作者分享自己的 Claude Code 使用循环：本地做规划，提交并推送计划，用 --cloud 发送到云端执行，再用 claude --teleport 拉回本地手动收尾。他说明云端会话可以拉下来，但正在运行的本地会话不能推上去；该能力面向 Pro、Max、Ultra、Team 和 Enterprise 席位。</description>
@@ -142,30 +166,6 @@
       <pubDate>Fri, 18 Dec 2026 12:16:11 +0000</pubDate>
       <guid isPermaLink="true">https://www.ifanr.com/1702586?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
       <source url="https://www.ifanr.com/1702586?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>OpenAI 发布研究：测量人类对智能体主导 AI 研究的监督能力</title>
-      <link>https://openai.com/index/human-oversight-of-ai-research</link>
-      <description>OpenAI 发布内部调查报告，测量研究者对其 AI 智能体研究决策的监督和理解程度。基于对 4 月 1 日至 11 月 30 日的 150,000 个内部上下文窗口分析，Codex 做出的研究设计决策数量增长 16 倍，同期流量增长为 8 倍；20% 的研究对话包含至少一个智能体驱动的设计决策。</description>
-      <pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/human-oversight-of-ai-research</guid>
-      <source url="https://openai.com/index/human-oversight-of-ai-research">OpenAI 官网动态</source>
-    </item>
-    <item>
-      <title>博主教我学 AI，ChatGPT 却说这是在毁掉我？</title>
-      <link>https://www.ifanr.com/1702504?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>与不确定性共处#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Fri, 18 Dec 2026 10:03:05 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1702504?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1702504?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>OpenAI 解析 ChatGPT Intelligent UI 的构建过程</title>
-      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
-      <description>OpenAI 发文解析如何为 ChatGPT 构建 Intelligent UI，一种可为每个答案生成专属交互界面的响应系统，被称为 ChatGPT 响应系统自上线以来最大更新之一。</description>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
-      <source url="https://openai.com/index/how-we-built-intelligent-ui">OpenAI 官网动态</source>
     </item>
   </channel>
 </rss>
