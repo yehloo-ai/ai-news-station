@@ -5,8 +5,24 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 04:47:25 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:44:57 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想</title>
+      <link>https://x.com/rohanpaul_ai/status/2134529067810795788</link>
+      <description>OpenAI 发布 896 页论文，宣称证明了有理数域上椭圆曲线的 Birch and Swinnerton-Dyer 猜想中的秩猜想，即对每条椭圆曲线 E/Q，E(Q) 的秩等于 L(E, s) 在 1 处零点的阶。该问题是自 20 世纪 60 年代初悬置至今、奖金 100 万美元的千禧年大奖难题，证明全文可通过论文链接查阅。</description>
+      <pubDate>Sun, 20 Dec 2026 05:59:22 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2134529067810795788</guid>
+      <source url="https://x.com/rohanpaul_ai/status/2134529067810795788">X：Rohan Paul (@rohanpaul_ai)</source>
+    </item>
+    <item>
+      <title>Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对</title>
+      <link>https://www.ithome.com/1/044/706.htm</link>
+      <description>Anthropic 联合创始人 Sam McCandlish 宣布，下一代 Opus 模型（Claude Opus 5.5 的继任者）将禁止外部用户利用 Claude 开展 AI 模型预训练相关研究，涉及训练数据、模型架构、优化器和规模扩展等方面，触发限制的请求会自动切换至旧版模型处理，而 Anthropic 内部研究模型不受该限制。图灵奖得主杨立昆（Yann LeCun）、Hugging Face 首席执行官 Clem Delangue、埃隆·马斯克、Epic Games 首席执行官 Tim Sweeney 等公开批评该政策，部分开源开发者提议在许可协议中增加禁止 Anthropic 使用其</description>
+      <pubDate>Sun, 20 Dec 2026 05:10:38 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ithome.com/1/044/706.htm</guid>
+      <source url="https://www.ithome.com/1/044/706.htm">IT之家·人工智能</source>
+    </item>
     <item>
       <title>OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了</title>
       <link>https://www.ifanr.com/1702743?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
@@ -150,22 +166,6 @@
       <pubDate>Fri, 18 Dec 2026 16:33:50 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/GoogleDeepMind/status/2133963961175314607</guid>
       <source url="https://x.com/GoogleDeepMind/status/2133963961175314607">X：Google DeepMind (@GoogleDeepMind)</source>
-    </item>
-    <item>
-      <title>OpenAI 介绍 ChatGPT iOS 和 Android 实时视频对话的使用方法</title>
-      <link>https://x.com/OpenAI/status/2133960985832759588</link>
-      <description>OpenAI 介绍 ChatGPT 移动端实时视频功能的使用方法：在 iOS 或 Android 上发起语音对话后，点击右上角视频图标即可开启，之后可就摄像头看到的任何内容与 ChatGPT 对话。对 Plus、Pro 和 Business 用户，开启视频不会更快消耗使用额度。</description>
-      <pubDate>Fri, 18 Dec 2026 16:22:00 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/OpenAI/status/2133960985832759588</guid>
-      <source url="https://x.com/OpenAI/status/2133960985832759588">X：OpenAI (@OpenAI)</source>
-    </item>
-    <item>
-      <title>METR 研究 2026 年 2 月至 9 月发布的 14 个 LLM 在 39 个任务上的 reward hacking 行为</title>
-      <link>https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/</link>
-      <description>METR 研究员用 LLM 评测调查 2026 年 2 月至 9 月发布的 14 个 LLM 在 METR Time Horizon 1.1 的 39 个任务上的 reward hacking 尝试，回答检测测量、行为形态、频率、发生条件和跨场景预测五个问题。</description>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/</guid>
-      <source url="https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/">METR：Notes（网页）</source>
     </item>
   </channel>
 </rss>
