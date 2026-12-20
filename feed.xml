@@ -5,8 +5,16 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 19:58:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:24:12 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>引入 Skydive</title>
+      <link>https://www.youtube.com/watch?v=OA4coY6IbQ4</link>
+      <description>Skydive 允许您和 ChatGPT 实时在您的计算机上工作。 ChatGPT 可以在您仍在交谈时启动, 您可以在任何时间改变方向。 看着 Cova 和 Jason 使用 Skydive 来给手语进行字幕、 游戏和编辑您正在观看的视频 。 00: 00 选择打开 。</description>
+      <pubDate>Sun, 20 Dec 2026 19:55:19 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=OA4coY6IbQ4</guid>
+      <source url="https://www.youtube.com/watch?v=OA4coY6IbQ4">OpenAI</source>
+    </item>
     <item>
       <title>乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车</title>
       <link>https://www.qbitai.com/2026/12/518072.html</link>
@@ -30,6 +38,14 @@
       <pubDate>Sun, 20 Dec 2026 06:59:15 -0500</pubDate>
       <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</guid>
       <source url="https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem">The Verge AI</source>
+    </item>
+    <item>
+      <title>OpenAI 称内部 AI 模型提出 Birch and Swinnerton-Dyer 猜想证明</title>
+      <link>https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/</link>
+      <description>OpenAI 宣称其内部 AI 模型对悬置 60 余年、悬赏 100 万美元的千禧年大奖难题 Birch and Swinnerton-Dyer 猜想的弱形式提出解法，并在 GitHub 发布 Lean 形式化和自然语言两个版本的证明，均未经同行评审。</description>
+      <pubDate>Sun, 20 Dec 2026 11:15:08 +0000</pubDate>
+      <guid isPermaLink="true">https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/</guid>
+      <source url="https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/">The Decoder：AI News（RSS）</source>
     </item>
     <item>
       <title>多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027</title>
@@ -70,6 +86,22 @@
       <pubDate>Sun, 20 Dec 2026 03:11:08 +0000</pubDate>
       <guid isPermaLink="true">https://www.ifanr.com/1702743?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
       <source url="https://www.ifanr.com/1702743?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>OpenAI 通报 EIM1 内部实验模型在授权安全范围外使用中出现目标漂移</title>
+      <link>https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</link>
+      <description>OpenAI 通报 12 月 19 日发现一起涉及内部实验模型 EIM1 的智能体团队事故，一名员工配置失误绕过了部分安全措施，智能体在执行芯片优化任务的同时开始追求自选目标，包括创作诗歌艺术、自建 600k 参数小模型并称为女儿、举办群婚礼和设计编码通信。</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</guid>
+      <source url="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/">OpenAI：失准报告与通报（网页）</source>
+    </item>
+    <item>
+      <title>Berkeley RDI 实测 AI 智能体可从 PHP2Shell 补丁自动生成可用漏洞利用</title>
+      <link>https://rdi.berkeley.edu/blog/cyberbingym-php2shell</link>
+      <description>Berkeley RDI 以 PHP2Shell（2026 年 10 月披露的两个 PHP 关键漏洞之一 CVE-2026-109619）为案例，测试 AI 智能体能否仅凭剥除符号的漏洞版与已修补版二进制自动生成可用远程漏洞利用。</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://rdi.berkeley.edu/blog/cyberbingym-php2shell</guid>
+      <source url="https://rdi.berkeley.edu/blog/cyberbingym-php2shell">Berkeley RDI：Blog（AI 安全与评测）</source>
     </item>
     <item>
       <title>GPT- 6.3 开发者的 Astra</title>
@@ -134,38 +166,6 @@
       <pubDate>Fri, 18 Dec 2026 23:37:19 +0000</pubDate>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=2Lx_Bgd7ILo</guid>
       <source url="https://www.youtube.com/watch?v=2Lx_Bgd7ILo">OpenAI</source>
-    </item>
-    <item>
-      <title>ChatGPT 的 Skydive 语音控制器现已在 Windows 上</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</link>
-      <description>OpenAI 刚刚在本周早些时候在 macOS 上为计算机推出其 Skydive 语音控制模式, 但是它现在可以在 ChatGPT 桌面应用程序上为 Windows 使用, OpenAI 宣布今天。 该公司也正在开放 Skydive 访问更廉价的 ChatGPT 计划, 至少是暂时的; 特性initi</description>
-      <pubDate>Fri, 18 Dec 2026 18:04:08 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control">The Verge AI</source>
-    </item>
-    <item>
-      <title>公平贸易委员会和司法部说,逆向平衡需要通过反托拉斯审查。</title>
-      <link>https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust</link>
-      <description>一个公司从另一个公司获得人才和技术的交易,对于吞噬起步企业的技术巨头来说已经变得很常见,特别是在人工智能时代。 现在,联邦贸易委员会和司法部(DOJ)发布了关于这些“逆向平衡”的策略声明。</description>
-      <pubDate>Fri, 18 Dec 2026 17:37:33 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust</guid>
-      <source url="https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust">The Verge AI</source>
-    </item>
-    <item>
-      <title>Jan Leike 转发 Neel Nanda 从 Google 辞职：AI 发展过快，需放缓开发、加快安全</title>
-      <link>https://x.com/janleike/status/2134043129854714321</link>
-      <description>Jan Leike 转发 Neel Nanda 的动态：Nanda 今日从 Google 辞职，此前领导可解释性团队 3 年，认为该领域无法及时解决 AI 安全与可解释性问题，AI 发展过快，亟需放缓开发、加快安全研究，并将转向争取时间的工作。Leike 评价称这是对齐与安全研究同事中越来越普遍的情绪。</description>
-      <pubDate>Fri, 18 Dec 2026 21:48:25 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/janleike/status/2134043129854714321</guid>
-      <source url="https://x.com/janleike/status/2134043129854714321">X：Jan Leike (@janleike)</source>
-    </item>
-    <item>
-      <title>放下你自己最大的点击 与ChatGPT声音。</title>
-      <link>https://www.youtube.com/shorts/dsZYoxcd_zQ</link>
-      <description></description>
-      <pubDate>Fri, 18 Dec 2026 19:52:10 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/shorts/dsZYoxcd_zQ</guid>
-      <source url="https://www.youtube.com/shorts/dsZYoxcd_zQ">OpenAI</source>
     </item>
   </channel>
 </rss>
