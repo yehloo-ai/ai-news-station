@@ -5,8 +5,16 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 10:44:57 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 16:04:42 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI声称解决了另一个著名的数学千年奖问题</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</link>
+      <description>OpenAI说,它解决了数学中最虚无的开放问题之一,克服了数十年来世界一些优秀数学家所回避的挑战。 如果得到证实,它将会增加越来越多的开创性人工智能成就,这些成就迅速提升了这个领域,并留下了数学家。</description>
+      <pubDate>Sun, 20 Dec 2026 06:59:15 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem">The Verge AI</source>
+    </item>
     <item>
       <title>OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想</title>
       <link>https://x.com/rohanpaul_ai/status/2134529067810795788</link>
@@ -158,14 +166,6 @@
       <pubDate>Fri, 18 Dec 2026 16:36:39 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/GoogleAI/status/2133964673212895362</guid>
       <source url="https://x.com/GoogleAI/status/2133964673212895362">X：Google AI (@GoogleAI)</source>
-    </item>
-    <item>
-      <title>Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型</title>
-      <link>https://x.com/GoogleDeepMind/status/2133963961175314607</link>
-      <description>Google DeepMind 宣布新模型上线，配备 minimal thinking level 以更快处理简单请求，代码编辑更干净、分析更锐利。该模型在 Gemini App 中更擅长多步任务，现已成为 Gemini agent 的默认模型，并正在 Gemini API、Google AI Studio、Google Antigravity 及通过 API 提供的 Gemini for business 中推出。详情与可用性见 https://goo.gle/4a3M01z</description>
-      <pubDate>Fri, 18 Dec 2026 16:33:50 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/GoogleDeepMind/status/2133963961175314607</guid>
-      <source url="https://x.com/GoogleDeepMind/status/2133963961175314607">X：Google DeepMind (@GoogleDeepMind)</source>
     </item>
   </channel>
 </rss>
