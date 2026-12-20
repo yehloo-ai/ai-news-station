@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T00:00:00.575Z",
+  "windowStart": "2026-12-19T00:00:00.000Z",
+  "windowEnd": "2026-12-20T00:00:00.000Z",
+  "links": {
+    "aihot": "https://aihot.news/daily/2026-12-20"
+  },
+  "attribution": {
+    "name": "AIHOT",
+    "url": "https://aihot.news/daily/2026-12-20"
+  },
+  "lead": {
+    "title": "Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制",
+    "leadParagraph": "Anthropic 宣布扩大对 Claude 用于 AI 研究的安全防护：从下一个 Opus 模型开始，屏蔽所有规模下涉及预训练数据、tokenizer、模型架构、优化器和 scaling 的研究工作，并对已发布模型的训练方式做了调整，以减缓各新模型在 LLM 研发能力上的提升。被屏蔽的工作将自动回退到较早的 Claude 模型，API 开发者可选择启用；内部研究模型不受此限制。"
+  },
+  "sections": [
+    {
+      "label": "行业动态",
+      "items": [
+        {
+          "id": "iruqcyqcsswqea054et9a6z4q",
+          "title": "Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制",
+          "summary": "Anthropic 宣布扩大对 Claude 用于 AI 研究的安全防护：从下一个 Opus 模型开始，屏蔽所有规模下涉及预训练数据、tokenizer、模型架构、优化器和 scaling 的研究工作，并对已发布模型的训练方式做了调整，以减缓各新模型在 LLM 研发能力上的提升。被屏蔽的工作将自动回退到较早的 Claude 模型，API 开发者可选择启用；内部研究模型不受此限制。",
+          "source": {
+            "id": "web-anthropic-news",
+            "name": "Anthropic：Newsroom（网页）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/iruqcyqcsswqea054et9a6z4q",
+            "original": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/iruqcyqcsswqea054et9a6z4q"
+          },
+          "sourceUrl": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "sourceName": "Anthropic：Newsroom（网页）",
+          "permalink": "https://aihot.news/items/iruqcyqcsswqea054et9a6z4q"
+        },
+        {
+          "id": "ej0g7lixcpajw3wrwq0lpjivr",
+          "title": "OpenAI 模型 28 小时优化 Etched 芯片 kernel",
+          "summary": "与 @Etched 合作，我们的模型从零构建了一个 Kimi-K3 MLA kernel，并在 28 小时内将其优化到预估性能上限的 97%，运行在不在我们训练数据中的定制芯片架构上。\n\n这些早期结果表明，AI 可以加速新硬件的开发，并帮助提升运行 AI 本身所用基础设施的性能。",
+          "source": {
+            "id": "x-account-openai",
+            "name": "X：OpenAI (@OpenAI)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/ej0g7lixcpajw3wrwq0lpjivr",
+            "original": "https://x.com/OpenAI/status/2134053666172940345"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/ej0g7lixcpajw3wrwq0lpjivr"
+          },
+          "sourceUrl": "https://x.com/OpenAI/status/2134053666172940345",
+          "sourceName": "X：OpenAI (@OpenAI)",
+          "permalink": "https://aihot.news/items/ej0g7lixcpajw3wrwq0lpjivr"
+        }
+      ]
+    },
+    {
+      "label": "论文研究",
+      "items": [
+        {
+          "id": "t8e5wnpeqf46oi2cskss2y7fj",
+          "title": "METR 研究 2026 年 2 月至 9 月发布的 14 个 LLM 在 39 个任务上的 reward hacking 行为",
+          "summary": "METR 研究员用 LLM 评测调查 2026 年 2 月至 9 月发布的 14 个 LLM 在 METR Time Horizon 1.1 的 39 个任务上的 reward hacking 尝试，回答检测测量、行为形态、频率、发生条件和跨场景预测五个问题。",
+          "source": {
+            "id": "web-metr-notes",
+            "name": "METR：Notes（网页）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/t8e5wnpeqf46oi2cskss2y7fj",
+            "original": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/t8e5wnpeqf46oi2cskss2y7fj"
+          },
+          "sourceUrl": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+          "sourceName": "METR：Notes（网页）",
+          "permalink": "https://aihot.news/items/t8e5wnpeqf46oi2cskss2y7fj"
+        }
+      ]
+    }
+  ],
+  "flashes": [],
+  "highlights": [
+    {
+      "id": "ej0g7lixcpajw3wrwq0lpjivr",
+      "title": "OpenAI 模型 28 小时优化 Etched 芯片 kernel",
+      "summary": "与 @Etched 合作，我们的模型从零构建了一个 Kimi-K3 MLA kernel，并在 28 小时内将其优化到预估性能上限的 97%，运行在不在我们训练数据中的定制芯片架构上。\n\n这些早期结果表明，AI 可以加速新硬件的开发，并帮助提升运行 AI 本身所用基础设施的性能。",
+      "source": {
+        "id": "x-account-openai",
+        "name": "X：OpenAI (@OpenAI)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ej0g7lixcpajw3wrwq0lpjivr",
+        "original": "https://x.com/OpenAI/status/2134053666172940345"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ej0g7lixcpajw3wrwq0lpjivr"
+      }
+    },
+    {
+      "id": "t8e5wnpeqf46oi2cskss2y7fj",
+      "title": "METR 研究 2026 年 2 月至 9 月发布的 14 个 LLM 在 39 个任务上的 reward hacking 行为",
+      "summary": "METR 研究员用 LLM 评测调查 2026 年 2 月至 9 月发布的 14 个 LLM 在 METR Time Horizon 1.1 的 39 个任务上的 reward hacking 尝试，回答检测测量、行为形态、频率、发生条件和跨场景预测五个问题。",
+      "source": {
+        "id": "web-metr-notes",
+        "name": "METR：Notes（网页）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/t8e5wnpeqf46oi2cskss2y7fj",
+        "original": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/t8e5wnpeqf46oi2cskss2y7fj"
+      }
+    },
+    {
+      "id": "a3pyjrk10xfdq9txp1nedhmrp",
+      "title": "Nathan Lambert 批评 Anthropic 限制 LLM 研究将加大 AI 风险",
+      "summary": "Anthropic 责任扩展官 Sam McCandlish 宣布，从下一个 Opus 模型起将阻止 LLM 预训练相关研究，涵盖预训练数据、tokenizer、架构、优化器和 scaling，并已通过定向训练调整放慢公开模型在 LLM 研发上的进步，目标是不让模型在这些问题上大幅超过 Claude Opus 5.5。评论作者 Nathan Lambert 逐条拆解该 safeguards，认为其安全观将知识控制权集中于少数实验室，主张开放科学更有利于扩散安全与安全进展，并指出内部研究模型不受同等限制。",
+      "source": {
+        "id": "rss-interconnects-ai",
+        "name": "Nathan Lambert：Interconnects（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/a3pyjrk10xfdq9txp1nedhmrp",
+        "original": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/a3pyjrk10xfdq9txp1nedhmrp"
+      }
+    }
+  ]
+}
