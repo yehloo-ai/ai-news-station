@@ -5,8 +5,24 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 16:04:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:58:20 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车</title>
+      <link>https://www.qbitai.com/2026/12/518072.html</link>
+      <description>俄罗斯方块专治顶级AI</description>
+      <pubDate>Sun, 20 Dec 2026 12:53:41 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/518072.html</guid>
+      <source url="https://www.qbitai.com/2026/12/518072.html">量子位</source>
+    </item>
+    <item>
+      <title>马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速</title>
+      <link>https://www.qbitai.com/2026/12/518024.html</link>
+      <description>按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员</description>
+      <pubDate>Sun, 20 Dec 2026 12:47:42 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/518024.html</guid>
+      <source url="https://www.qbitai.com/2026/12/518024.html">量子位</source>
+    </item>
     <item>
       <title>OpenAI声称解决了另一个著名的数学千年奖问题</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</link>
@@ -14,6 +30,22 @@
       <pubDate>Sun, 20 Dec 2026 06:59:15 -0500</pubDate>
       <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</guid>
       <source url="https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem">The Verge AI</source>
+    </item>
+    <item>
+      <title>多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027</title>
+      <link>https://www.qbitai.com/2026/12/518027.html</link>
+      <description>科学大模型正在突破人类感知极限</description>
+      <pubDate>Sun, 20 Dec 2026 09:23:58 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/518027.html</guid>
+      <source url="https://www.qbitai.com/2026/12/518027.html">量子位</source>
+    </item>
+    <item>
+      <title>A社对外限速对内放行，下一代Opus不许外人用于大模型预训练</title>
+      <link>https://www.qbitai.com/2026/12/518018.html</link>
+      <description>A社禁止外人用Claude研究预训练，自家模型却不受限</description>
+      <pubDate>Sun, 20 Dec 2026 07:02:36 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/518018.html</guid>
+      <source url="https://www.qbitai.com/2026/12/518018.html">量子位</source>
     </item>
     <item>
       <title>OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想</title>
@@ -96,14 +128,6 @@
       <source url="https://www.ifanr.com/1702691?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
     </item>
     <item>
-      <title>刚刚，谷歌发布新一代Gemini：为并行开发而生</title>
-      <link>https://www.qbitai.com/2026/12/517989.html</link>
-      <description>编程成本暴降30%</description>
-      <pubDate>Sat, 19 Dec 2026 00:38:55 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/517989.html</guid>
-      <source url="https://www.qbitai.com/2026/12/517989.html">量子位</source>
-    </item>
-    <item>
       <title>GPT-6.3 Astra有什么新鲜事?</title>
       <link>https://www.youtube.com/watch?v=2Lx_Bgd7ILo</link>
       <description>GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video. GPT‑6.3 Astra is also better at designing interactive websites and coding advanced visualizations. We e</description>
@@ -142,30 +166,6 @@
       <pubDate>Fri, 18 Dec 2026 19:52:10 +0000</pubDate>
       <guid isPermaLink="true">https://www.youtube.com/shorts/dsZYoxcd_zQ</guid>
       <source url="https://www.youtube.com/shorts/dsZYoxcd_zQ">OpenAI</source>
-    </item>
-    <item>
-      <title>GPT-6.3 Astra (Medium) 上架 Arena，限时开放 Direct Mode 测试</title>
-      <link>https://x.com/arena/status/2134006040937337336</link>
-      <description>Arena 宣布用户现可在 Direct Mode 中限时测试 OpenAI 的 GPT-6.3 Astra (Medium)，开放至 12 月 21 日上午 10 点（PT）。此后该模型仍将继续在 Battle 和 Agent Mode 中提供。</description>
-      <pubDate>Fri, 18 Dec 2026 19:21:02 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/arena/status/2134006040937337336</guid>
-      <source url="https://x.com/arena/status/2134006040937337336">X：Arena (@arena)</source>
-    </item>
-    <item>
-      <title>Anthropic 员工分享 Claude Code 本地规划加云端执行的混合工作流</title>
-      <link>https://x.com/adocomplete/status/2134000754390171915</link>
-      <description>作者分享自己的 Claude Code 使用循环：本地做规划，提交并推送计划，用 --cloud 发送到云端执行，再用 claude --teleport 拉回本地手动收尾。他说明云端会话可以拉下来，但正在运行的本地会话不能推上去；该能力面向 Pro、Max、Ultra、Team 和 Enterprise 席位。</description>
-      <pubDate>Fri, 18 Dec 2026 19:00:02 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/adocomplete/status/2134000754390171915</guid>
-      <source url="https://x.com/adocomplete/status/2134000754390171915">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</source>
-    </item>
-    <item>
-      <title>Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API</title>
-      <link>https://x.com/GoogleAI/status/2133964673212895362</link>
-      <description>Google AI 宣布 Gemini Helium 当日起向全球推送。</description>
-      <pubDate>Fri, 18 Dec 2026 16:36:39 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/GoogleAI/status/2133964673212895362</guid>
-      <source url="https://x.com/GoogleAI/status/2133964673212895362">X：Google AI (@GoogleAI)</source>
     </item>
   </channel>
 </rss>
