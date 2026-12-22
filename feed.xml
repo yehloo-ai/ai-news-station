@@ -5,8 +5,32 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:23:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:12:19 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>当写代码变得容易时会发生什么?</title>
+      <link>https://www.youtube.com/shorts/XBz1yGo2NH4</link>
+      <description>在ChatGPT推出之前,Qodo的创始人已经在问当人工智能写下我们大部分的软件时会发生什么。 共同创始人和CPO Dedy Kredo分享他们为什么对代码质量下注成为软件开发的最大挑战之一。</description>
+      <pubDate>Tue, 22 Dec 2026 19:00:30 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/XBz1yGo2NH4</guid>
+      <source url="https://www.youtube.com/shorts/XBz1yGo2NH4">OpenAI</source>
+    </item>
+    <item>
+      <title>人工智能正在耗尽不可能的数学问题</title>
+      <link>https://www.youtube.com/watch?v=DUvM458rSL4</link>
+      <description>https://github.com/openai/math/blob/main/prprprints/On-the-Birch-and-Swinnerton-Dyer-Cuspecture- for-elliptic-curves-over-Q-2026/paper.pdf 我们要感谢我们的基因</description>
+      <pubDate>Tue, 22 Dec 2026 17:09:08 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=DUvM458rSL4</guid>
+      <source url="https://www.youtube.com/watch?v=DUvM458rSL4">Two Minute Papers</source>
+    </item>
+    <item>
+      <title>Google承认人工智能搜索使得"访问网站的人少得多了".</title>
+      <link>https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites</link>
+      <description>Google承认人工智能搜索功能正在积极减少对出版商和网站的流量。 在12月15日发布、被搜索引擎圆桌会议发现的Google Cloud博客文章中,Google代表Vinod Muralidhar和Mik</description>
+      <pubDate>Tue, 22 Dec 2026 08:27:18 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites</guid>
+      <source url="https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites">The Verge AI</source>
+    </item>
     <item>
       <title>实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了</title>
       <link>https://www.ifanr.com/1703628?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
@@ -48,6 +72,86 @@
       <source url="https://www.ifanr.com/1703599?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
     </item>
     <item>
+      <title>AI-resistance of materials science: the ch\^ateau fort in the AI era</title>
+      <link>https://arxiv.org/abs/2612.31364</link>
+      <description>人工智能(英语:Artifical intelligence)在多个学术领域都取得了显著成功,特别是在数学和其他抽象学科领域. 然而在材料科学等实验科学中,人工智能主要加速了筛选.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.31364</guid>
+      <source url="https://arxiv.org/abs/2612.31364">ArXiv AI</source>
+    </item>
+    <item>
+      <title>" 更好的评论 " , " Busier地区主席:为什么在人工智能方面的小人类判断问题 -- -- 辅助审查 "</title>
+      <link>https://arxiv.org/abs/2612.31382</link>
+      <description>越来越多的提交文件加强了对人工智能协助同行审评的兴趣,但其好处取决于将审评转化为可靠决定所需的专家努力。</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.31382</guid>
+      <source url="https://arxiv.org/abs/2612.31382">ArXiv AI</source>
+    </item>
+    <item>
+      <title>OpenEval-Slides:人工智能演示生成的精细生产基准</title>
+      <link>https://arxiv.org/abs/2612.31455</link>
+      <description>在办公室工作流程中越来越多地使用大型语文模型代理,生成可靠和可用的文物至关重要,演示生成就是这一挑战的例证,然而其评价仍然很困难。</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.31455</guid>
+      <source url="https://arxiv.org/abs/2612.31455">ArXiv AI</source>
+    </item>
+    <item>
+      <title>人工智能危害:分类学、数据集和真实世界地图</title>
+      <link>https://arxiv.org/abs/2612.31466</link>
+      <description>全世界越来越多的人造情报(人工情报)伤害报告,但证据仍然分散在新闻报道中。 现有资源主要依靠人工调查,而不是关注事故而不是伤害,而且没有系统地绘制其地图。</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.31466</guid>
+      <source url="https://arxiv.org/abs/2612.31466">ArXiv AI</source>
+    </item>
+    <item>
+      <title>定向开放性:可居住故事的框架</title>
+      <link>https://arxiv.org/abs/2612.31511</link>
+      <description>在故事里生活,自由成为别人,在别的地方生活,就像它是真的一样,需要什么? 每一个既定的故事介质都建立在与观众理解的契约之上,但没有任何一个给出这样的条件。 授权媒体提供</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.31511</guid>
+      <source url="https://arxiv.org/abs/2612.31511">ArXiv AI</source>
+    </item>
+    <item>
+      <title>人类数学之所以可以学习是因为它是可压缩的吗?</title>
+      <link>https://arxiv.org/abs/2612.31380</link>
+      <description>人类数学使用定义和lemma来简洁地说明长期的正式推理。我们问这种压缩是否有助于神经网络学习数学,培训大约12,000个网络,大部分是小型变压器,进行合成任务。 (1) At.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.31380</guid>
+      <source url="https://arxiv.org/abs/2612.31380">ArXiv ML</source>
+    </item>
+    <item>
+      <title>UniTra:为后辈世界模式学习统一过渡代表</title>
+      <link>https://arxiv.org/abs/2612.31430</link>
+      <description>世界模型通常通过预测当前状态和行动的未来状态来学习前进动力学。 然而,也可以通过反向动力学来形成同样的相互作用,从初始状态和结果状态推断出行动,并反之w。</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.31430</guid>
+      <source url="https://arxiv.org/abs/2612.31430">ArXiv ML</source>
+    </item>
+    <item>
+      <title>最佳一致性 -- -- 对学习 -- -- 强化的美元 -- -- 服务商问题的妥协</title>
+      <link>https://arxiv.org/abs/2612.31462</link>
+      <description>我们研究在任意的计量空格上对$k$-server问题的一致性-弹性权衡,每个请求有一个预测的服务器索引。 精确一致性要求算法在预测的动作形成o时匹配离线最佳效果。</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.31462</guid>
+      <source url="https://arxiv.org/abs/2612.31462">ArXiv ML</source>
+    </item>
+    <item>
+      <title>在深Q学习中我们需要目标网络吗? (用经典 DDQN 来比对无目标 DQN )</title>
+      <link>https://arxiv.org/abs/2612.31470</link>
+      <description>我们分析一个目标网络在“深度Q-学习”中找到最佳策略的作用,这是一个重要的“深度强化学习”算法。它通常被认为是成功实施的关键组成部分。我们用数学来比较。</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.31470</guid>
+      <source url="https://arxiv.org/abs/2612.31470">ArXiv ML</source>
+    </item>
+    <item>
+      <title>确定扩散模型取样的查询复杂性</title>
+      <link>https://arxiv.org/abs/2612.31494</link>
+      <description>漫长的工作线已经确定,传播模型可以高效地从任意发行的$\pi$中抽取,并设定了第二秒的界限,因为大致可以使用 $\nabla\in\pi_t$ 的分数。先前的研究表明,它会窒息。</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.31494</guid>
+      <source url="https://arxiv.org/abs/2612.31494">ArXiv ML</source>
+    </item>
+    <item>
       <title>Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，智能成本大幅下降并伴随 #DeClaude 抵制</title>
       <link>https://latent.space/p/ainews-claude-opus-sonnet-5-6/</link>
       <description>Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格保持不变（Opus $4/$20、Sonnet $2/$10 每百万输入/输出 token），上下文窗口 1M token。</description>
@@ -62,110 +166,6 @@
       <pubDate>Tue, 22 Dec 2026 11:04:09 +0800</pubDate>
       <guid isPermaLink="true">https://sspai.com/post/121051</guid>
       <source url="https://sspai.com/post/121051">少数派</source>
-    </item>
-    <item>
-      <title>AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大</title>
-      <link>https://www.ifanr.com/1703472?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>GPT-Ada 的出现，似乎又为这种「睡大觉理论」提供了一个新的注脚。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Tue, 22 Dec 2026 00:27:16 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1703472?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1703472?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了</title>
-      <link>https://www.ifanr.com/1703424?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>AI 时代，一款软件的用户界面可以依旧复杂，学习成本可以依旧高昂，因为需要掌握它的，可能已经变成了 AI。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Tue, 22 Dec 2026 00:20:46 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1703424?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1703424?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等</title>
-      <link>https://sspai.com/post/121210</link>
-      <description>少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ...查看全文</description>
-      <pubDate>Tue, 22 Dec 2026 08:17:49 +0800</pubDate>
-      <guid isPermaLink="true">https://sspai.com/post/121210</guid>
-      <source url="https://sspai.com/post/121210">少数派</source>
-    </item>
-    <item>
-      <title>早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队</title>
-      <link>https://www.ifanr.com/1703418?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>· OPPO Pad Mini 可原生运行 macOS，开源项目获 2.6K Star · Counterpoint：2026 年第三季度 Anthropic 用户月均营收约为 OpenAI 的 7 倍 · 汤臣倍健以 7000 万元认购月之暗面 F 轮股份#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Tue, 22 Dec 2026 00:12:36 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1703418?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1703418?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>Simon Willison 实测 Claude Sonnet 5.6 与 Opus 5.6，Anthropic 同步收紧模型使用限制</title>
-      <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
-      <description>Simon Willison 实测 Anthropic 发布的 Claude Sonnet 5.6 与 Claude Opus 5.6，价格与前任持平，订阅用户假期获 2x 用量上限和一次免费重置。</description>
-      <pubDate>Mon, 21 Dec 2026 23:47:39 +0000</pubDate>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/21/claude-5-6/</guid>
-      <source url="https://simonwillison.net/2026/Dec/21/claude-5-6/">Simon Willison 博客</source>
-    </item>
-    <item>
-      <title>Nvidia丑闻促使国会打击芯片出口</title>
-      <link>https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia</link>
-      <description>在Nvidia发生大规模安全丑闻后,国会向总统唐纳德·特朗普递交了3个芯片出口管制法案,这起丑闻在当年最后几周联合了立法者。 众议院在星期一投票331-0,将一个包括人工智能OverWATCH法案、MATCH法案和Ch在内的一揽子法案送去。</description>
-      <pubDate>Mon, 21 Dec 2026 18:05:26 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia</guid>
-      <source url="https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia">The Verge AI</source>
-    </item>
-    <item>
-      <title>Claude 5.6 深夜登场：能力越来越强，禁区越来越多</title>
-      <link>https://www.ifanr.com/1703387?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>卓绝智慧，禁止使用#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Mon, 21 Dec 2026 23:01:10 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1703387?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1703387?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>美国国会通过《出口管制现代化法案》，拟禁售最强 AI 芯片并管制云端租用</title>
-      <link>https://x.com/rohanpaul_ai/status/2135141246738022910</link>
-      <description>美国国会通过《出口管制现代化法案》，拟禁售向中国出售最强大的 AI 芯片，并要求中国公司通过云端租用前须获得许可。</description>
-      <pubDate>Mon, 21 Dec 2026 22:31:56 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2135141246738022910</guid>
-      <source url="https://x.com/rohanpaul_ai/status/2135141246738022910">X：Rohan Paul (@rohanpaul_ai)</source>
-    </item>
-    <item>
-      <title>OpenAI 发布 GPT-Ada 并推出 Voyager 前沿模型合作计划</title>
-      <link>https://mp.weixin.qq.com/s/1ewlMhqwf72b4p7R6Xh7iw</link>
-      <description>OpenAI 在 GPT-6.3 Astra 发布十来天后推出新模型 GPT-Ada，并宣布 Voyager 计划，把内部前沿模型提前开放给 AMD、Shopify、Epic Games、Higgsfield 等首批合作伙伴。</description>
-      <pubDate>Mon, 21 Dec 2026 22:25:12 +0000</pubDate>
-      <guid isPermaLink="true">https://mp.weixin.qq.com/s/1ewlMhqwf72b4p7R6Xh7iw</guid>
-      <source url="https://mp.weixin.qq.com/s/1ewlMhqwf72b4p7R6Xh7iw">公众号：数字生命卡兹克</source>
-    </item>
-    <item>
-      <title>Claude Opus 5.6 在未公开数据的 RNA 设计任务上超过 57 名人类专家的最佳成绩</title>
-      <link>https://x.com/rohanpaul_ai/status/2135128172245246350</link>
-      <description>Rohan Paul 引用 Claude Opus 5.6 系统卡要点：在一项使用未公开数据的 RNA 设计任务上，Opus 5.6 平均约 20.2 分，超过 57 名人类专家中最佳者的 12.6 分，约为 Mythos 5.2（11.6 分）的 1.7 倍，但其生物安全过滤器会阻止大多数公开用户进行此类研究。</description>
-      <pubDate>Mon, 21 Dec 2026 21:39:59 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2135128172245246350</guid>
-      <source url="https://x.com/rohanpaul_ai/status/2135128172245246350">X：Rohan Paul (@rohanpaul_ai)</source>
-    </item>
-    <item>
-      <title>Claude Opus 5.6 在 97 个未公开研究问题基准上得分 76.6%</title>
-      <link>https://x.com/rohanpaul_ai/status/2135115005796483278</link>
-      <description>Rohan Paul 解读 Claude Opus 5.6 系统卡：在 97 个未发表、每个约代表一个月协作工作量、无法通过搜索获得的研究问题上，Opus 5.6 得分 76.6%，Opus 5.5 为 38.9%，接近翻倍，难以用记忆答案解释；开启代码破译研究的发布过滤器后分数降至 65.2%。引用内容还提到该模型在 V8 漏洞利用、隐蔽破坏等安全评测中的表现。</description>
-      <pubDate>Mon, 21 Dec 2026 20:47:40 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2135115005796483278</guid>
-      <source url="https://x.com/rohanpaul_ai/status/2135115005796483278">X：Rohan Paul (@rohanpaul_ai)</source>
-    </item>
-    <item>
-      <title>Meta 推出 Muse Network 让个人 Muse 智能体互相协作</title>
-      <link>https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/</link>
-      <description>Meta 推出 Muse Network，让用户把个人 Muse 智能体与信任的人的 Muse 连接，代为比较日历、传递信息、协调提醒和后续跟进，并将 spaces 变为可共享协作。Muse 之间通过加密通道通信，用户可实时查看对话并随时调整每位联系人的分享范围；Muse Network 和共享空间将在 Muse 可用的所有地区开放，并进入 WhatsApp。</description>
-      <pubDate>Mon, 21 Dec 2026 20:20:58 +0000</pubDate>
-      <guid isPermaLink="true">https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/</guid>
-      <source url="https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/">Meta：Newsroom · AI（RSS）</source>
-    </item>
-    <item>
-      <title>Google 就删除承认 AI 搜索导致点击下滑的博客文章道歉，称系“编辑疏漏”</title>
-      <link>https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/</link>
-      <description>Google 删除了 Google Cloud 博客上一篇承认 AI 搜索导致“更少的人”点击原文的文章，并称删除原因是文章框架过于宽泛、未反映官方 Search 指引，为此致歉。</description>
-      <pubDate>Mon, 21 Dec 2026 20:14:47 +0000</pubDate>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/</guid>
-      <source url="https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/">TechCrunch：AI（RSS）</source>
     </item>
   </channel>
 </rss>
