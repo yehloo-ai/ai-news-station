@@ -2294,5 +2294,50 @@
     "summary": "Google DeepMind 宣布新模型上线，配备 minimal thinking level 以更快处理简单请求，代码编辑更干净、分析更锐利。该模型在 Gemini App 中更擅长多步任务，现已成为 Gemini agent 的默认模型，并正在 Gemini API、Google AI Studio、Google Antigravity 及通过 API 提供的 Gemini for bus",
     "sourceUrl": "https://x.com/GoogleDeepMind/status/2133963961175314607",
     "sourceName": "X：Google DeepMind (@GoogleDeepMind)"
+  },
+  {
+    "observedDate": "2026-12-22",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+    "summary": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，主打更强的编码、分析与视觉空间能力，定价与前代持平，Sonnet 5.6 成为 claude.ai 免费计划新默认模型。官方公告给出两代新模型的基准对比、定价与安全防护细节，读者可据此评估升级或换用哪款模型。",
+    "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "sourceName": "Anthropic：Newsroom（网页）"
+  },
+  {
+    "observedDate": "2026-12-22",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型",
+    "summary": "OpenAI 推出 Voyager 合作计划，首个开放模型为 GPT-Ada，可通过 Codex、OpenAI API 和合作平台使用。",
+    "sourceUrl": "https://openai.com/index/voyager",
+    "sourceName": "OpenAI 官网动态"
+  },
+  {
+    "observedDate": "2026-12-22",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "OpenAI 发布 GPT-6.2 Cyber 网络安全模型并扩大 Daybreak 访问",
+    "summary": "OpenAI 发布 GPT-6.2 Cyber，定位为查找漏洞、修补二进制和红队测试的最强网络安全模型，并向 Daybreak Red 客户开放 GPT-6.3 Astra、向 Daybreak Blue 扩大 GPT-6 Astra 和 GPT-6.1 Sol 的低拒绝访问。",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "sourceName": "OpenAI 官网动态"
+  },
+  {
+    "observedDate": "2026-12-22",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Claude Opus 5.6 登顶 Artificial Analysis 智能指数，Cost per Task 不到 Fable 5.2 一半",
+    "summary": "Artificial Analysis 评测 Anthropic 新发布的 Claude Opus 5.6 和 Claude Sonnet 5.6，Opus 5.6 以 65 分登顶 Intelligence Index，较 Fable 5.2 高 3 分、较 Opus 5.5 高 10 分。",
+    "sourceUrl": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+    "sourceName": "Artificial Analysis 完整文章（网页）"
+  },
+  {
+    "observedDate": "2026-12-22",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Anthropic 推出 Claude 3D Builds，用对话设计可 3D 打印的实物模型",
+    "summary": "Anthropic 发布 Claude 3D Builds，一种新的 artifact 类型，用户用自然语言或照片、草图、CAD 文件描述需求，Claude 即可生成 3D 模型并支持在聊天中修改、直接在图上标注、调整尺寸规格。",
+    "sourceUrl": "https://claude.com/blog/claude-3d-builds",
+    "sourceName": "Claude：Blog（网页）"
   }
 ]
