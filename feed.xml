@@ -5,15 +5,63 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:51:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:23:49 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座</title>
-      <link>https://www.qbitai.com/2026/12/518477.html</link>
-      <description>圣诞额度最高翻倍</description>
-      <pubDate>Tue, 22 Dec 2026 00:34:48 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/518477.html</guid>
-      <source url="https://www.qbitai.com/2026/12/518477.html">量子位</source>
+      <title>实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了</title>
+      <link>https://www.ifanr.com/1703628?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>Kimi：我斩杀我自己#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Tue, 22 Dec 2026 10:01:37 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1703628?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1703628?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>使用 Claude 的最好方法就是卸载 Claude</title>
+      <link>https://www.ifanr.com/1703684?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>Anthropic 全公司上下最拟人的竟然是 Claude#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Tue, 22 Dec 2026 08:45:49 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1703684?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1703684?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔</title>
+      <link>https://sspai.com/post/120416</link>
+      <description>在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。查看全文</description>
+      <pubDate>Tue, 22 Dec 2026 14:31:23 +0800</pubDate>
+      <guid isPermaLink="true">https://sspai.com/post/120416</guid>
+      <source url="https://sspai.com/post/120416">少数派</source>
+    </item>
+    <item>
+      <title>MiniMax 与华大九天等四家国产 EDA 企业达成战略合作</title>
+      <link>https://mp.weixin.qq.com/s/L3OVsCe4ocYAH7yqVM5isg</link>
+      <description>MiniMax 宣布与华大九天、概伦电子、鸿芯微纳、芯和半导体四家国产 EDA 企业达成战略合作，共同研发芯片设计智能体。</description>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s/L3OVsCe4ocYAH7yqVM5isg</guid>
+      <source url="https://mp.weixin.qq.com/s/L3OVsCe4ocYAH7yqVM5isg">公众号：MiniMax（稀宇科技）</source>
+    </item>
+    <item>
+      <title>对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI</title>
+      <link>https://www.ifanr.com/1703599?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>去掉减速器，让力变透明。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Tue, 22 Dec 2026 05:08:47 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1703599?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1703599?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，智能成本大幅下降并伴随 #DeClaude 抵制</title>
+      <link>https://latent.space/p/ainews-claude-opus-sonnet-5-6/</link>
+      <description>Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格保持不变（Opus $4/$20、Sonnet $2/$10 每百万输入/输出 token），上下文窗口 1M token。</description>
+      <pubDate>Tue, 22 Dec 2026 03:18:21 +0000</pubDate>
+      <guid isPermaLink="true">https://latent.space/p/ainews-claude-opus-sonnet-5-6/</guid>
+      <source url="https://latent.space/p/ainews-claude-opus-sonnet-5-6/">Latent Space（RSS）</source>
+    </item>
+    <item>
+      <title>回顾 2026 这一年，我的远程工作、开源与商业化</title>
+      <link>https://sspai.com/post/121051</link>
+      <description>我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？查看全文</description>
+      <pubDate>Tue, 22 Dec 2026 11:04:09 +0800</pubDate>
+      <guid isPermaLink="true">https://sspai.com/post/121051</guid>
+      <source url="https://sspai.com/post/121051">少数派</source>
     </item>
     <item>
       <title>AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大</title>
@@ -118,54 +166,6 @@
       <pubDate>Mon, 21 Dec 2026 20:14:47 +0000</pubDate>
       <guid isPermaLink="true">https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/</guid>
       <source url="https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/">TechCrunch：AI（RSS）</source>
-    </item>
-    <item>
-      <title>Claude Opus 5.6 与 Claude Sonnet 5.6 上线 OpenRouter</title>
-      <link>https://x.com/OpenRouter/status/2135106567611822242</link>
-      <description>OpenRouter 宣布 Anthropic 的 Claude Opus 5.6 与 Claude Sonnet 5.6 已上线，每 token 价格与 5.5 持平。转引数据显示，在 FrontierCode 2.0 medium effort 下，Anthropic 报告 Sonnet 得分从 15% 升至 47%，Opus 从 31% 升至 56%。</description>
-      <pubDate>Mon, 21 Dec 2026 20:14:08 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/OpenRouter/status/2135106567611822242</guid>
-      <source url="https://x.com/OpenRouter/status/2135106567611822242">X：OpenRouter (@OpenRouter)</source>
-    </item>
-    <item>
-      <title>AWS 上线 Claude Opus 5.6 与 Claude Sonnet 5.6</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/</link>
-      <description>AWS 宣布 Claude Opus 5.6 和 Claude Sonnet 5.6 在 Amazon Bedrock 及 Claude Platform on AWS 上线。</description>
-      <pubDate>Mon, 21 Dec 2026 19:58:28 +0000</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/</guid>
-      <source url="https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/">AWS Machine Learning Blog</source>
-    </item>
-    <item>
-      <title>Cognition 实测 Claude Opus 5.6 以 57.6% 居 FrontierCode 2.0 编码榜首</title>
-      <link>https://x.com/cognition/status/2135099163721240932</link>
-      <description>Cognition 发布 FrontierCode 2.0 基准结果，Claude Opus 5.6 得分 57.6%，领先此前最高分 7.4 个百分点，称其为所测过的最强编码模型。Claude Sonnet 5.6 以 52.1% 刷新价格性能标准，两者现已在 Devin 中可用。</description>
-      <pubDate>Mon, 21 Dec 2026 19:44:43 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/cognition/status/2135099163721240932</guid>
-      <source url="https://x.com/cognition/status/2135099163721240932">X：Cognition (@cognition)</source>
-    </item>
-    <item>
-      <title>Qodo如何使用GPT-6改进人工智能代码审查</title>
-      <link>https://www.youtube.com/watch?v=Q1ZCj4CJ8-o</link>
-      <description>Qodo 每月审查数百万个拉动请求。 团队衡量成功的方法之一是跟踪标记的bug 开发者的行动份额。 当团队从 TPT-5.6 Sol 移动到 GPT-6 Sol 时, 开发者采取行动的标记bug 的份额上升了大约 20% 。 在此 Startup Spotlight 中, Qodo co- fo</description>
-      <pubDate>Mon, 21 Dec 2026 19:00:34 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=Q1ZCj4CJ8-o</guid>
-      <source url="https://www.youtube.com/watch?v=Q1ZCj4CJ8-o">OpenAI</source>
-    </item>
-    <item>
-      <title>Anthropic 首演新模式,对人工智能研究有争议限制</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions</link>
-      <description>星期一,Anthropic引入了两个新模型——克劳德·奥普斯·5.6和克劳德·索内特·5.6——并将其描述为"更聪明的日常编码和专业工作的模型",但关于模型发行的最大消息可以说是在几天前宣布的:Anthropic正在阻止其模型帮助w.</description>
-      <pubDate>Mon, 21 Dec 2026 14:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions">The Verge AI</source>
-    </item>
-    <item>
-      <title>最后一个出去的 \ \ \ \ \ \ \ \ 滑翔的假日短</title>
-      <link>https://www.youtube.com/watch?v=xEXg5UPsouw</link>
-      <description>每个人准备潜入2027年。几乎每个人都可以。OpenAI的假期快乐。见Skydive:https://openai.com/index/meet-skydive/</description>
-      <pubDate>Mon, 21 Dec 2026 17:25:22 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=xEXg5UPsouw</guid>
-      <source url="https://www.youtube.com/watch?v=xEXg5UPsouw">OpenAI</source>
     </item>
   </channel>
 </rss>
