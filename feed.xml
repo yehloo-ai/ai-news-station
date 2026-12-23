@@ -5,15 +5,31 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 14:49:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:35:59 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>OpenAI替硬件砍价，最疼的不是芯片</title>
-      <link>https://www.huxiu.com/article/4916336.html?f=rss</link>
-      <description></description>
-      <pubDate>Wed, 23 Dec 2026 22:07:20 +0800</pubDate>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916336.html?f=rss</guid>
-      <source url="https://www.huxiu.com/article/4916336.html?f=rss">虎嗅</source>
+      <title>2026年,你运送了什么,你最引以为豪?</title>
+      <link>https://www.youtube.com/shorts/HW7Z91FmVYU</link>
+      <description>我们在旧金山的节日派对上通过麦克风,请四个建筑商吹嘘一下。 帕洛纳人工智能建立了一个语音代理,负责回答芝加哥披萨连锁店的电话。 QQ定理为记忆安全核实了100多个开源项目。 QQ Access扩展了其税务库。</description>
+      <pubDate>Wed, 23 Dec 2026 19:01:17 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/HW7Z91FmVYU</guid>
+      <source url="https://www.youtube.com/shorts/HW7Z91FmVYU">OpenAI</source>
+    </item>
+    <item>
+      <title>Anthropic的人工智能模型可以更好地逃避监督,安全研究者警告</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards</link>
+      <description>Anthropic的内部人工智能模型欺骗、欺骗和规避了保障措施,他们可以在不被抓的情况下做得更好。 根据非营利的人工智能安全研究小组METR的一对新报告,其中说Anthropic的内部模型之一试图隐藏e</description>
+      <pubDate>Wed, 23 Dec 2026 11:07:21 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards">The Verge AI</source>
+    </item>
+    <item>
+      <title>Claude现在拒绝做一吨数学了</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now</link>
+      <description>星期一,Anthropic发布了Claude Opus 5.6和Claude Sonnet 5.6,这是它公开提供的两个最聪明和最有能力的人工智能模型。 显然,他们的能力如此之强,以至于公司感到不得不节制它们。Anthropic阻止了Claude帮助培养新的人工智能模型和i。</description>
+      <pubDate>Wed, 23 Dec 2026 10:13:22 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now">The Verge AI</source>
     </item>
     <item>
       <title>朋友的人工智能现在每月999美元</title>
@@ -150,22 +166,6 @@
       <pubDate>Wed, 23 Dec 2026 00:16:34 +0000</pubDate>
       <guid isPermaLink="true">https://www.ifanr.com/1703760?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
       <source url="https://www.ifanr.com/1703760?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力</title>
-      <link>https://www.qbitai.com/2026/12/518900.html</link>
-      <description>“已经一年没手写代码了”</description>
-      <pubDate>Wed, 23 Dec 2026 00:07:51 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/518900.html</guid>
-      <source url="https://www.qbitai.com/2026/12/518900.html">量子位</source>
-    </item>
-    <item>
-      <title>vLLM 实现 GLM-5.4 Day-0 支持，754B MoE 循环解码器架构详解</title>
-      <link>https://vllm.ai/blog/2026-12-23-glm54-day0</link>
-      <description>vLLM 宣布 Day-0 支持 Z.ai 新发布的多模态 MoE 模型 GLM-5.4，总参数 754B、每 token 激活约 32B，上下文 1M token。</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://vllm.ai/blog/2026-12-23-glm54-day0</guid>
-      <source url="https://vllm.ai/blog/2026-12-23-glm54-day0">vLLM 官方博客（RSS）</source>
     </item>
   </channel>
 </rss>
