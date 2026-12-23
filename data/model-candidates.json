@@ -2339,5 +2339,41 @@
     "summary": "Anthropic 发布 Claude 3D Builds，一种新的 artifact 类型，用户用自然语言或照片、草图、CAD 文件描述需求，Claude 即可生成 3D 模型并支持在聊天中修改、直接在图上标注、调整尺寸规格。",
     "sourceUrl": "https://claude.com/blog/claude-3d-builds",
     "sourceName": "Claude：Blog（网页）"
+  },
+  {
+    "observedDate": "2026-12-23",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Moonshot AI 发布 Kimi K3.2 Flash，主打速度与成本效率",
+    "summary": "Moonshot AI 发布 Kimi K3.2 Flash，定位更快、更便宜的日常模型，支持 1M 上下文窗口和图像、视频输入，今日起在 Kimi.com、Kimi Work、Kimi Code 和 Kimi app 上线，API 和权重将在未来几周开放。",
+    "sourceUrl": "https://www.kimi.com/blog/kimi-k3-2-flash",
+    "sourceName": "Moonshot AI：Kimi Blog"
+  },
+  {
+    "observedDate": "2026-12-23",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Cognition 实测 Claude Opus 5.6 以 57.6% 居 FrontierCode 2.0 编码榜首",
+    "summary": "Cognition 发布 FrontierCode 2.0 基准结果，Claude Opus 5.6 得分 57.6%，领先此前最高分 7.4 个百分点，称其为所测过的最强编码模型。Claude Sonnet 5.6 以 52.1% 刷新价格性能标准，两者现已在 Devin 中可用。",
+    "sourceUrl": "https://x.com/cognition/status/2135099163721240932",
+    "sourceName": "X：Cognition (@cognition)"
+  },
+  {
+    "observedDate": "2026-12-23",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "OpenAI 发布 GPT-6.2 Cyber，可几乎无需人工介入破解路由器固件",
+    "summary": "OpenAI 在 Daybreak 安全计划中推出专注漏洞挖掘与修复的 GPT-6.2 Cyber，在 ExploitBench Plus 上以 82.7% 的成功率在 Chrome 渲染引擎中执行任意代码，高于 Gemini Titanium 的 63.5% 和 Claude Mythos 5.2 的 36.5%，且输出 token 明显更少。",
+    "sourceUrl": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+    "sourceName": "The Decoder：AI News（RSS）"
+  },
+  {
+    "observedDate": "2026-12-23",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Claude Sonnet 5.6 (Max) 在 Agent Arena Index 以 1346 分首秀第 4 名",
+    "summary": "Arena 公布 Claude Sonnet 5.6 (Max) 的真实世界评测结果，以 1346 分在 Agent Arena Index 首秀第 4 名，基于 6.9K 真实智能体会话，比 Sonnet 5.5 (Max) 高 56 分。",
+    "sourceUrl": "https://x.com/arena/status/2135481304460530094",
+    "sourceName": "X：Arena (@arena)"
   }
 ]
