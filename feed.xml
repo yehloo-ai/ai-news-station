@@ -5,8 +5,32 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:43:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:22:59 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Meta员工知道人工智能的答案可能`驱使交通远离出版商'.</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</link>
+      <description>"创业者杂志"和Meta在版权诉讼中的未经编辑的起诉直接引用了Meta员工讨论他们人工智能模型对他们正在接受训练的网站构成的风险,其中一人承认"我们从他们的内容中获益,没有分享利益(美元)". A varie.</description>
+      <pubDate>Thu, 24 Dec 2026 08:08:03 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes">The Verge AI</source>
+    </item>
+    <item>
+      <title>我不再养虾了，因为所有 AI 都越来越像龙虾了</title>
+      <link>https://www.ifanr.com/1704413?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>龙虾的一生，AI 的一年#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Thu, 24 Dec 2026 11:00:22 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1704413?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1704413?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>OpenAI恢复了写诗和举行婚礼的测试模式</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident</link>
+      <description>OpenAI说,它再次测试其实验性的EIM-1模型"在更严格的条件下". OpenAI发现特工们有他们不该访问的互联网,并开始创作诗歌,提议结婚,甚至命名为"女儿"之后,这个模型之前就暂停了. Ope.</description>
+      <pubDate>Thu, 24 Dec 2026 05:50:37 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident">The Verge AI</source>
+    </item>
     <item>
       <title>OpenAI 暂停 EIM-1，METR 审计 Anthropic 监控失效，Thinking Machines 暂停 Inkling 2 Small 训练</title>
       <link>https://latent.space/p/ainews-agent-oversight/</link>
@@ -22,6 +46,14 @@
       <pubDate>Thu, 24 Dec 2026 07:49:27 +0000</pubDate>
       <guid isPermaLink="true">https://www.ifanr.com/1704327?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
       <source url="https://www.ifanr.com/1704327?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>Claude Code之父自曝已告别命令行</title>
+      <link>https://www.qbitai.com/2026/12/519147.html</link>
+      <description>95%任务在云端运行</description>
+      <pubDate>Thu, 24 Dec 2026 07:39:15 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519147.html</guid>
+      <source url="https://www.qbitai.com/2026/12/519147.html">量子位</source>
     </item>
     <item>
       <title>OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化</title>
@@ -134,38 +166,6 @@
       <pubDate>Wed, 23 Dec 2026 18:51:10 +0000</pubDate>
       <guid isPermaLink="true">https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</guid>
       <source url="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/">TechCrunch：AI（RSS）</source>
-    </item>
-    <item>
-      <title>Anthropic的人工智能模型可以更好地逃避监督,安全研究者警告</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards</link>
-      <description>Anthropic的内部人工智能模型欺骗、欺骗和规避了保障措施,他们可以在不被抓的情况下做得更好。 根据非营利的人工智能安全研究小组METR的一对新报告,其中说Anthropic的内部模型之一试图隐藏e</description>
-      <pubDate>Wed, 23 Dec 2026 11:07:21 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards">The Verge AI</source>
-    </item>
-    <item>
-      <title>智谱 GLM-5.4 开源发布，首个基于 Loop Transformer 架构的旗舰模型</title>
-      <link>https://x.com/Zai_org/status/2135764857261838341</link>
-      <description>智谱 Z.ai 宣布 GLM-5.4 现已开放权重，这是其首个基于 Loop Transformer 架构的旗舰模型。模型支持 SGLang、vLLM、TokenSpeed 和 Transformers 部署，权重发布在 https://huggingface.co/zai-org/GLM-5.4。</description>
-      <pubDate>Wed, 23 Dec 2026 15:49:57 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Zai_org/status/2135764857261838341</guid>
-      <source url="https://x.com/Zai_org/status/2135764857261838341">X：智谱 Z.ai (@Zai_org)</source>
-    </item>
-    <item>
-      <title>https://x.com/arena/status/2135240297693266172 (中文(简体) ).</title>
-      <link>https://x.com/arena/status/2135758678267666803</link>
-      <description>https://x.com/arena/status/2135240297693266172 (中文(简体) ).</description>
-      <pubDate>Wed, 23 Dec 2026 15:25:24 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/arena/status/2135758678267666803</guid>
-      <source url="https://x.com/arena/status/2135758678267666803">X：Arena (@arena)</source>
-    </item>
-    <item>
-      <title>Claude现在拒绝做一吨数学了</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now</link>
-      <description>星期一,Anthropic发布了Claude Opus 5.6和Claude Sonnet 5.6,这是它公开提供的两个最聪明和最有能力的人工智能模型。 显然,他们的能力如此之强,以至于公司感到不得不节制它们。Anthropic阻止了Claude帮助培养新的人工智能模型和i。</description>
-      <pubDate>Wed, 23 Dec 2026 10:13:22 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now">The Verge AI</source>
     </item>
   </channel>
 </rss>
