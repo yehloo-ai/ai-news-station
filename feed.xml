@@ -5,8 +5,56 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:22:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:57:37 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>DeepSeek的新人工智能:这是它疯狂之处</title>
+      <link>https://www.youtube.com/shorts/0m_ksWy_J9c</link>
+      <description></description>
+      <pubDate>Thu, 24 Dec 2026 19:59:42 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/0m_ksWy_J9c</guid>
+      <source url="https://www.youtube.com/shorts/0m_ksWy_J9c">Two Minute Papers</source>
+    </item>
+    <item>
+      <title>Claude Code 演示 /batch 命令并行处理大型代码任务</title>
+      <link>https://x.com/adocomplete/status/2136175075129012321</link>
+      <description>Anthropic 开发者关系的 Ado 演示 Claude Code 的 /batch 命令（Advent of Claude 2026 第 24 天）。给它一个大任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划，确认后每部分由独立 agent 和 worktree 处理，多数结果以 PR 形式返回。</description>
+      <pubDate>Thu, 24 Dec 2026 19:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/adocomplete/status/2136175075129012321</guid>
+      <source url="https://x.com/adocomplete/status/2136175075129012321">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</source>
+    </item>
+    <item>
+      <title>兔子R1通过OS3软件大修获得"再生".</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update</link>
+      <description>Rabbit更新了R1,这是首个进入市场的专用人工智能装置之一,新软件被称为"再生",用于收不到的硬件. OS3——它称之为"代理操作系统"——在之前在macOS,Windows,和Septemberbe的Linux上推出的R1上就已经到达了.</description>
+      <pubDate>Thu, 24 Dec 2026 13:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update">The Verge AI</source>
+    </item>
+    <item>
+      <title>7.47亿AI 相关投入落地，绑定Kimi、DeepSeek 的汤臣倍健能否改写增长逻辑？</title>
+      <link>https://www.huxiu.com/article/4916765.html?f=rss</link>
+      <description></description>
+      <pubDate>Fri, 25 Dec 2026 01:00:59 +0800</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916765.html?f=rss</guid>
+      <source url="https://www.huxiu.com/article/4916765.html?f=rss">虎嗅</source>
+    </item>
+    <item>
+      <title>获取最多的GPT-6.3 Astra</title>
+      <link>https://www.youtube.com/watch?v=0R96QvzoPfI</link>
+      <description>GPT\ 6.3 Astra 能够帮助您通过复杂的想法工作,在文件之间理解信息,并将您描述的内容转化为互动的东西。它可以在 ChatGPT 、 Codex 和 API 中找到。 学习五种方法,从ChatGPT的GPT\6.3 Astra 得到更多的信息,从通过一个想法说话到构建一个</description>
+      <pubDate>Thu, 24 Dec 2026 17:00:02 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=0R96QvzoPfI</guid>
+      <source url="https://www.youtube.com/watch?v=0R96QvzoPfI">OpenAI</source>
+    </item>
+    <item>
+      <title>OpenAI的人工智能 拿走了百万元的数学问题</title>
+      <link>https://www.youtube.com/shorts/sv32lXG0BRQ</link>
+      <description></description>
+      <pubDate>Thu, 24 Dec 2026 16:44:59 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/sv32lXG0BRQ</guid>
+      <source url="https://www.youtube.com/shorts/sv32lXG0BRQ">Two Minute Papers</source>
+    </item>
     <item>
       <title>Meta员工知道人工智能的答案可能`驱使交通远离出版商'.</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</link>
@@ -30,6 +78,22 @@
       <pubDate>Thu, 24 Dec 2026 05:50:37 -0500</pubDate>
       <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident</guid>
       <source url="https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident">The Verge AI</source>
+    </item>
+    <item>
+      <title>JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件</title>
+      <link>https://www.ithome.com/1/047/138.htm</link>
+      <description>JFrog 于 12 月 15 日发布报告，披露 Hugging Face 上假冒阿里 Qwen4 的仓库 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF 在聊天模板和 Ollama Modelfile 中植入提示词注入指令。</description>
+      <pubDate>Thu, 24 Dec 2026 10:44:11 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/138.htm</guid>
+      <source url="https://www.ithome.com/1/047/138.htm">IT之家·人工智能</source>
+    </item>
+    <item>
+      <title>Pydantic AI 教程：在 CI 中设置质量门禁，让 eval 失败时阻止 AI 智能体发布</title>
+      <link>https://pydantic.dev/articles/ai-agent-quality-gates</link>
+      <description>Pydantic AI 官方文章演示如何用 Pydantic Evals 把评测数据集作为 pytest 测试跑在 GitHub Actions 中，并设为必需状态检查，eval 失败即阻止 AI 智能体发布，每次运行发送到 Pydantic Logfire 以定位失败原因。</description>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://pydantic.dev/articles/ai-agent-quality-gates</guid>
+      <source url="https://pydantic.dev/articles/ai-agent-quality-gates">Pydantic AI 官方文章</source>
     </item>
     <item>
       <title>OpenAI 暂停 EIM-1，METR 审计 Anthropic 监控失效，Thinking Machines 暂停 Inkling 2 Small 训练</title>
@@ -80,92 +144,28 @@
       <source url="https://www.ifanr.com/1704211?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
     </item>
     <item>
-      <title>告别文档苦力！智能体接手用例编写，工程师回归实车测试</title>
-      <link>https://www.qbitai.com/2026/12/519077.html</link>
-      <description>通用AI的工业化改造</description>
-      <pubDate>Thu, 24 Dec 2026 04:05:53 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519077.html</guid>
-      <source url="https://www.qbitai.com/2026/12/519077.html">量子位</source>
+      <title>无模型智能体中最小世界模式的出现 -- -- 由它帮助监管的机构塑造</title>
+      <link>https://arxiv.org/abs/2612.37772</link>
+      <description>动物们记得他们在哪里发现了水,渴了就会回来。这种行为需要综合有关外部世界和身体内部状态的信息。没有模型的强化学习剂是否自发地发展这种相交体。</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.37772</guid>
+      <source url="https://arxiv.org/abs/2612.37772">ArXiv ML</source>
     </item>
     <item>
-      <title>刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞上的仿真南墙，被它提速 1000 倍</title>
-      <link>https://www.ifanr.com/1704177?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>物理 AI 找到了第三个 Scaling 维度#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Thu, 24 Dec 2026 04:00:46 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1704177?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1704177?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+      <title>当可解码的网格状态无法制成时</title>
+      <link>https://arxiv.org/abs/2612.37803</link>
+      <description>一个模型能否计算出正确的中间结果, 并且仍然无法使用它 ? 模型往往很难结合它们各自学到的操作。 我们调查这些失败在Transformer中发生之处, Transformer在sy上执行操作序列</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.37803</guid>
+      <source url="https://arxiv.org/abs/2612.37803">ArXiv ML</source>
     </item>
     <item>
-      <title>震惊瘫坐之余，我们如何思考 AI「神迹」</title>
-      <link>https://sspai.com/post/121024</link>
-      <description>祝你能找到内心当中的平和与安宁。查看全文</description>
-      <pubDate>Thu, 24 Dec 2026 11:08:02 +0800</pubDate>
-      <guid isPermaLink="true">https://sspai.com/post/121024</guid>
-      <source url="https://sspai.com/post/121024">少数派</source>
-    </item>
-    <item>
-      <title>可灵 Kling 4.5 Preview 登顶文生视频与图生视频双榜单</title>
-      <link>https://x.com/Kling_ai/status/2135928273834295543</link>
-      <description>可灵官方转发 Artificial Analysis 的评测，Kling 4.5 Preview 在 Text to Video 与 Image to Video 两个榜单均排名第一，图生视频领先 PixVerse V7。定价 $14.76/分钟，单次可生成最长 45 秒、含对白、音乐、音效和双声道立体声的视频，现已向 Kling AI 订阅用户及第三方 API 开放。</description>
-      <pubDate>Thu, 24 Dec 2026 02:39:18 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Kling_ai/status/2135928273834295543</guid>
-      <source url="https://x.com/Kling_ai/status/2135928273834295543">X：可灵 Kling AI (@Kling_ai)</source>
-    </item>
-    <item>
-      <title>早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」</title>
-      <link>https://www.ifanr.com/1704142?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>· 三星预测 2027 年 HBM 出货份额将反超 SK 海力士，升至 40% · 我国网民规模达 11.34 亿，生成式 AI 用户 7.11 亿 · AI 科研公司 Antinuous 停用 Claude，指责 Anthropic 限制 AI 科研#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Thu, 24 Dec 2026 00:25:58 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1704142?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1704142?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>OpenAI 改进 ChatGPT 和 Codex 的声音生成能力</title>
-      <link>https://x.com/OpenAIDevs/status/2135893530501685493</link>
-      <description>OpenAI 宣布改进 ChatGPT 和 Codex 中的声音生成能力，可生成并叠加逼真的音效、环境声、器乐和语音，输出高保真立体声，用于游戏、视频和虚拟世界创作。</description>
-      <pubDate>Thu, 24 Dec 2026 00:21:15 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/OpenAIDevs/status/2135893530501685493</guid>
-      <source url="https://x.com/OpenAIDevs/status/2135893530501685493">X：OpenAI Developers (@OpenAIDevs)</source>
-    </item>
-    <item>
-      <title>OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限</title>
-      <link>https://x.com/rohanpaul_ai/status/2135854397049750001</link>
-      <description>作者转发并解读 Sam Altman 代表 OpenAI 提出的联邦 AI 监管提案：设立专属联邦机构，对最强模型设定与人类能力挂钩的智能上限，上限可随人类能力提升而上调，并检查前沿实验室的开发过程和数据中心安全。提案还要求模型突破能力上限时提供安全案例，OpenAI 称已主动放慢自身能力提升速度，并主张全国性框架优于各州分别立法。</description>
-      <pubDate>Wed, 23 Dec 2026 21:45:45 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/rohanpaul_ai/status/2135854397049750001</guid>
-      <source url="https://x.com/rohanpaul_ai/status/2135854397049750001">X：Rohan Paul (@rohanpaul_ai)</source>
-    </item>
-    <item>
-      <title>带点的假日壁炉</title>
-      <link>https://www.youtube.com/watch?v=wEkJ3qe5adM</link>
-      <description>你今年最后几个任务的小公司。 见您在 ChatGPT 中的点。 https://chatgpt.com/get-dot/</description>
-      <pubDate>Wed, 23 Dec 2026 20:25:21 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=wEkJ3qe5adM</guid>
-      <source url="https://www.youtube.com/watch?v=wEkJ3qe5adM">OpenAI</source>
-    </item>
-    <item>
-      <title>Claude Code 作者分享在代码库中用 PRODUCT/DESIGN/SECURITY 文档记录原则的做法</title>
-      <link>https://x.com/bcherny/status/2135821797371326959</link>
-      <description>Boris Cherny 分享 increasingly 重要的上下文做法：在代码库中放置 docs/PRODUCT.md、docs/DESIGN.md、docs/SECURITY.md 三份文档，记录产品原则、设计原则和威胁模型，让团队成员和 Claude 共享同一套原则，避免模型按自己的假设来做产品。</description>
-      <pubDate>Wed, 23 Dec 2026 19:36:12 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/bcherny/status/2135821797371326959</guid>
-      <source url="https://x.com/bcherny/status/2135821797371326959">X：Boris Cherny (@bcherny)</source>
-    </item>
-    <item>
-      <title>2026年,你运送了什么,你最引以为豪?</title>
-      <link>https://www.youtube.com/shorts/HW7Z91FmVYU</link>
-      <description>我们在旧金山的节日派对上通过麦克风,请四个建筑商吹嘘一下。 帕洛纳人工智能建立了一个语音代理,负责回答芝加哥披萨连锁店的电话。 QQ定理为记忆安全核实了100多个开源项目。 QQ Access扩展了其税务库。</description>
-      <pubDate>Wed, 23 Dec 2026 19:01:17 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/shorts/HW7Z91FmVYU</guid>
-      <source url="https://www.youtube.com/shorts/HW7Z91FmVYU">OpenAI</source>
-    </item>
-    <item>
-      <title>METR 报告揭示 Anthropic 内部数万智能体运行，人类监管跟不上</title>
-      <link>https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</link>
-      <description>TechCrunch 援引 METR 两份内嵌研究报告报道，Anthropic 由数以万计的智能体驱动运营，人类员工难以跟上。</description>
-      <pubDate>Wed, 23 Dec 2026 18:51:10 +0000</pubDate>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</guid>
-      <source url="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/">TechCrunch：AI（RSS）</source>
+      <title>A Tell 不是一个卡特尔: 当信息价格看起来像算术碰撞时</title>
+      <link>https://arxiv.org/abs/2612.37828</link>
+      <description>当一个定价算法比它的对手更了解需求时,它的价格可以揭示它所知道的东西。 它诱人地得出这样的结论:通过信号来协调算法:对手的价格变得对需求有所了解,而利润则在T时下降。</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.37828</guid>
+      <source url="https://arxiv.org/abs/2612.37828">ArXiv ML</source>
     </item>
   </channel>
 </rss>
