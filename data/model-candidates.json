@@ -2375,5 +2375,32 @@
     "summary": "Arena 公布 Claude Sonnet 5.6 (Max) 的真实世界评测结果，以 1346 分在 Agent Arena Index 首秀第 4 名，基于 6.9K 真实智能体会话，比 Sonnet 5.5 (Max) 高 56 分。",
     "sourceUrl": "https://x.com/arena/status/2135481304460530094",
     "sourceName": "X：Arena (@arena)"
+  },
+  {
+    "observedDate": "2026-12-24",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "智谱 GLM-5.4 开源发布，首个基于 Loop Transformer 架构的旗舰模型",
+    "summary": "智谱 Z.ai 宣布 GLM-5.4 现已开放权重，这是其首个基于 Loop Transformer 架构的旗舰模型。模型支持 SGLang、vLLM、TokenSpeed 和 Transformers 部署，权重发布在 https://huggingface.co/zai-org/GLM-5.4。",
+    "sourceUrl": "https://x.com/Zai_org/status/2135764857261838341",
+    "sourceName": "X：智谱 Z.ai (@Zai_org)"
+  },
+  {
+    "observedDate": "2026-12-24",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "https://x.com/arena/status/2135240297693266172",
+    "summary": "https://x.com/arena/status/2135240297693266172",
+    "sourceUrl": "https://x.com/arena/status/2135758678267666803",
+    "sourceName": "X：Arena (@arena)"
+  },
+  {
+    "observedDate": "2026-12-24",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "蚂蚁 Venus 团队发布多模态 MoE 智能体模型 Agent-Venus-125BA6B 与 35BA3B",
+    "summary": "蚂蚁 Venus 团队发布 Agent-Venus 系列多模态 MoE 智能体模型，面向工具、文件、浏览器和桌面应用操作，权重已在 Hugging Face 开放，含 125BA6B（基座 Qwen3.8-Flash-Next）和 35BA3B（基座 Qwen4-35B-A3B）两款。",
+    "sourceUrl": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B",
+    "sourceName": "蚂蚁 inclusionAI：HuggingFace 新模型"
   }
 ]
