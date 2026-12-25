@@ -5,8 +5,152 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 03:34:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:17:38 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速</title>
+      <link>https://www.qbitai.com/2026/12/519501.html</link>
+      <description></description>
+      <pubDate>Fri, 25 Dec 2026 07:33:54 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519501.html</guid>
+      <source url="https://www.qbitai.com/2026/12/519501.html">量子位</source>
+    </item>
+    <item>
+      <title>中国智能硬件出海，过去要说服消费者，现在还要说服 AI</title>
+      <link>https://www.ifanr.com/1704530?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>中国的供应链让想法和产品之间的距离无限短，但产品到消费者之间的距离并未变短。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Fri, 25 Dec 2026 06:03:30 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1704530?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1704530?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>从DNA和蛋白质模型的重量中可以推断出什么语言模型代理</title>
+      <link>https://arxiv.org/abs/2612.39780</link>
+      <description>最近的工作报告称,语言模型剂可以直接从其重量中推断神经网络的特性。 对于生物序列模型,我们常常对从其培训数据中汲取的模型感兴趣,包括哪些生物体会</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39780</guid>
+      <source url="https://arxiv.org/abs/2612.39780">ArXiv AI</source>
+    </item>
+    <item>
+      <title>安全自动化研究</title>
+      <link>https://arxiv.org/abs/2612.39815</link>
+      <description>随着人工智能系统在推理和解决问题方面接近人的能力,我们面临着一个前所未有的机会:对齐研究的自动化。这个论文将超对齐问题从控制超对称到创建超对称</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39815</guid>
+      <source url="https://arxiv.org/abs/2612.39815">ArXiv AI</source>
+    </item>
+    <item>
+      <title>纳米医疗基金会模型的设计与分析</title>
+      <link>https://arxiv.org/abs/2612.39824</link>
+      <description>本研究提出一个可复制的工作流程,用于从零开始设计和分析1亿参数以下的解码器语言模型(LM),用于医疗问题回答(QA)。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39824</guid>
+      <source url="https://arxiv.org/abs/2612.39824">ArXiv AI</source>
+    </item>
+    <item>
+      <title>增加观察机会,为移动船只的滚动卫星时间安排创造机会</title>
+      <link>https://arxiv.org/abs/2612.39826</link>
+      <description>移动船只的滚动视距卫星调度需要随着自动识别系统报告和成像请求的改变而更新观测机会。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39826</guid>
+      <source url="https://arxiv.org/abs/2612.39826">ArXiv AI</source>
+    </item>
+    <item>
+      <title>伸缩性法律能外推吗? 反演性能曲线跨领域基准</title>
+      <link>https://arxiv.org/abs/2612.39836</link>
+      <description>从Amdahl定律到干扰群机器人的模型,可伸缩性定律在不同学科名下出现,这些传统在很大程度上仍然相互脱节,特别是在优异表现出现下降的情况下。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39836</guid>
+      <source url="https://arxiv.org/abs/2612.39836">ArXiv AI</source>
+    </item>
+    <item>
+      <title>线性助变器 Are Turing complete:在 Lean 4 中一个机器检查过的证据</title>
+      <link>https://arxiv.org/abs/2612.39772</link>
+      <description>线性注意用点产品取代变压器的软max, 因此整个过去都适合固定大小的状态矩阵。 最近的生产模型在它们的大部分层中使用它。 我们询问这样的模型是否可以进行任何计算, 以及 prov</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39772</guid>
+      <source url="https://arxiv.org/abs/2612.39772">ArXiv ML</source>
+    </item>
+    <item>
+      <title>神经纤维操作员:学习反对称球形纤维函数</title>
+      <link>https://arxiv.org/abs/2612.39812</link>
+      <description>传播核磁共振(dMRI)是描述白物质完整性的关键非侵入性技术。 预测高角分辨率纤维定向分布(FOD)在临床实践中至关重要。 现有的基于学习的方法能够使这种FO成为可能。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39812</guid>
+      <source url="https://arxiv.org/abs/2612.39812">ArXiv ML</source>
+    </item>
+    <item>
+      <title>流数据中用于弱格式 PDE 识别的随机缩写框架</title>
+      <link>https://arxiv.org/abs/2612.39832</link>
+      <description>非线性动力学(WSINDy)的离线弱式稀释识别将全数据集分批处理。我们开发了一个流式的WSIND配方,以便在内存限制下从高分辨率数据中识别部分微分方程(PDEs).</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39832</guid>
+      <source url="https://arxiv.org/abs/2612.39832">ArXiv ML</source>
+    </item>
+    <item>
+      <title>3D 扩展- MagnetoHydromics 模拟的量化 Tensor-Train 压缩神经操作器</title>
+      <link>https://arxiv.org/abs/2612.39875</link>
+      <description>孢子依赖时间的Fourier神经操作员(STFNO)学习部分微分方程的偶联多场系统的时间演化,如由聚变码NIMROD所解的延磁氢动力学方程,一个sma</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39875</guid>
+      <source url="https://arxiv.org/abs/2612.39875">ArXiv ML</source>
+    </item>
+    <item>
+      <title>与Erasures学习</title>
+      <link>https://arxiv.org/abs/2612.39885</link>
+      <description>我们研究用除尘器来学习,每个训练样本都显示其标签和其输入坐标的随机子集。每个坐标以概率为单位独立保留,目标是预测充分观测到的输入。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39885</guid>
+      <source url="https://arxiv.org/abs/2612.39885">ArXiv ML</source>
+    </item>
+    <item>
+      <title>PeerEval: 同行审评后列出的LLMS的开放工具包和领导牌</title>
+      <link>https://arxiv.org/abs/2612.39779</link>
+      <description>大型语言模型(LLMs)越来越受到其他LLMs的评价,但一位法官将自己的偏好带入排位,包括对自己答案的强烈偏好。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39779</guid>
+      <source url="https://arxiv.org/abs/2612.39779">ArXiv NLP</source>
+    </item>
+    <item>
+      <title>HandyMem: 边缘设备的现场对话内存系统</title>
+      <link>https://arxiv.org/abs/2612.39825</link>
+      <description>手机上的人工智能助理应该保留自己对设备上过去对话的记忆,用于隐私和离线使用. 大部分的内存系统在对话进行时会用语言模型写出记忆,在编剧共享一个芯片和O的手机上写作.</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39825</guid>
+      <source url="https://arxiv.org/abs/2612.39825">ArXiv NLP</source>
+    </item>
+    <item>
+      <title>多模态是否真的是多模态? 文本降解下的审计和匹配模式工具</title>
+      <link>https://arxiv.org/abs/2612.39838</link>
+      <description>强力多模式学习通常通过输入退化下的任务性能来评估,但类似的错误可以掩盖不同的模式使用模式。 我们在多模式情绪分析中发现这种强力-实用性不匹配,并引入Rob</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39838</guid>
+      <source url="https://arxiv.org/abs/2612.39838">ArXiv NLP</source>
+    </item>
+    <item>
+      <title>在 PHQ- 9 阈值的演讲分数、后续项目和访谈文本</title>
+      <link>https://arxiv.org/abs/2612.39864</link>
+      <description>当几个人在简短的问卷中给出同样的答案时,还有什么其他信息可以帮助他们恢复完整的PHQ-9分数类别? 我们在对已完成的问题的回顾中审查了已公布的演讲分数和后续问题。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39864</guid>
+      <source url="https://arxiv.org/abs/2612.39864">ArXiv NLP</source>
+    </item>
+    <item>
+      <title>ALET: 在土耳其对话中评价何时以及如何调用工具</title>
+      <link>https://arxiv.org/abs/2612.39880</link>
+      <description>ALET 评估语言模型在100个由人类撰写的土耳其对话中调用工具的时间和方式,涉及11个领域。我们分析28个配置的13 720个预测和9个重复运行的4 410个预测。主决策得分 exclu</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39880</guid>
+      <source url="https://arxiv.org/abs/2612.39880">ArXiv NLP</source>
+    </item>
+    <item>
+      <title>语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别</title>
+      <link>https://www.qbitai.com/2026/12/519374.html</link>
+      <description>方言也没问题</description>
+      <pubDate>Fri, 25 Dec 2026 03:37:53 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519374.html</guid>
+      <source url="https://www.qbitai.com/2026/12/519374.html">量子位</source>
+    </item>
     <item>
       <title>OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了</title>
       <link>https://www.qbitai.com/2026/12/519354.html</link>
@@ -22,150 +166,6 @@
       <pubDate>Fri, 25 Dec 2026 08:49:03 +0800</pubDate>
       <guid isPermaLink="true">https://sspai.com/post/121513</guid>
       <source url="https://sspai.com/post/121513">少数派</source>
-    </item>
-    <item>
-      <title>早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨</title>
-      <link>https://www.ifanr.com/1704501?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>· 曝 SpaceX 计划在 2027 年采购约 2500 亿美元英伟达芯片 · 《白色相簿 2 Visual Enhanced》上线 Steam，首次支持简繁中文 · 追觅确认参加 CES 2027，但不设独立展台#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Fri, 25 Dec 2026 00:38:11 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1704501?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1704501?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>DeepSeek的新人工智能:这是它疯狂之处</title>
-      <link>https://www.youtube.com/shorts/0m_ksWy_J9c</link>
-      <description></description>
-      <pubDate>Thu, 24 Dec 2026 19:59:42 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/shorts/0m_ksWy_J9c</guid>
-      <source url="https://www.youtube.com/shorts/0m_ksWy_J9c">Two Minute Papers</source>
-    </item>
-    <item>
-      <title>Claude Code 演示 /batch 命令并行处理大型代码任务</title>
-      <link>https://x.com/adocomplete/status/2136175075129012321</link>
-      <description>Anthropic 开发者关系的 Ado 演示 Claude Code 的 /batch 命令（Advent of Claude 2026 第 24 天）。给它一个大任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划，确认后每部分由独立 agent 和 worktree 处理，多数结果以 PR 形式返回。</description>
-      <pubDate>Thu, 24 Dec 2026 19:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/adocomplete/status/2136175075129012321</guid>
-      <source url="https://x.com/adocomplete/status/2136175075129012321">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</source>
-    </item>
-    <item>
-      <title>兔子R1通过OS3软件大修获得"再生".</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update</link>
-      <description>Rabbit更新了R1,这是首个进入市场的专用人工智能装置之一,新软件被称为"再生",用于收不到的硬件. OS3——它称之为"代理操作系统"——在之前在macOS,Windows,和Septemberbe的Linux上推出的R1上就已经到达了.</description>
-      <pubDate>Thu, 24 Dec 2026 13:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update">The Verge AI</source>
-    </item>
-    <item>
-      <title>获取最多的GPT-6.3 Astra</title>
-      <link>https://www.youtube.com/watch?v=0R96QvzoPfI</link>
-      <description>GPT\ 6.3 Astra 能够帮助您通过复杂的想法工作,在文件之间理解信息,并将您描述的内容转化为互动的东西。它可以在 ChatGPT 、 Codex 和 API 中找到。 学习五种方法,从ChatGPT的GPT\6.3 Astra 得到更多的信息,从通过一个想法说话到构建一个</description>
-      <pubDate>Thu, 24 Dec 2026 17:00:02 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=0R96QvzoPfI</guid>
-      <source url="https://www.youtube.com/watch?v=0R96QvzoPfI">OpenAI</source>
-    </item>
-    <item>
-      <title>OpenAI的人工智能 拿走了百万元的数学问题</title>
-      <link>https://www.youtube.com/shorts/sv32lXG0BRQ</link>
-      <description></description>
-      <pubDate>Thu, 24 Dec 2026 16:44:59 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/shorts/sv32lXG0BRQ</guid>
-      <source url="https://www.youtube.com/shorts/sv32lXG0BRQ">Two Minute Papers</source>
-    </item>
-    <item>
-      <title>Meta员工知道人工智能的答案可能`驱使交通远离出版商'.</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</link>
-      <description>"创业者杂志"和Meta在版权诉讼中的未经编辑的起诉直接引用了Meta员工讨论他们人工智能模型对他们正在接受训练的网站构成的风险,其中一人承认"我们从他们的内容中获益,没有分享利益(美元)". A varie.</description>
-      <pubDate>Thu, 24 Dec 2026 08:08:03 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes">The Verge AI</source>
-    </item>
-    <item>
-      <title>我不再养虾了，因为所有 AI 都越来越像龙虾了</title>
-      <link>https://www.ifanr.com/1704413?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>龙虾的一生，AI 的一年#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Thu, 24 Dec 2026 11:00:22 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1704413?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1704413?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>OpenAI恢复了写诗和举行婚礼的测试模式</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident</link>
-      <description>OpenAI说,它再次测试其实验性的EIM-1模型"在更严格的条件下". OpenAI发现智能体们有他们不该访问的互联网,并开始创作诗歌,提议结婚,甚至命名为"女儿"之后,这个模型之前就暂停了. Ope.</description>
-      <pubDate>Thu, 24 Dec 2026 05:50:37 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident">The Verge AI</source>
-    </item>
-    <item>
-      <title>JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件</title>
-      <link>https://www.ithome.com/1/047/138.htm</link>
-      <description>JFrog 于 12 月 15 日发布报告，披露 Hugging Face 上假冒阿里 Qwen4 的仓库 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF 在聊天模板和 Ollama Modelfile 中植入提示词注入指令。</description>
-      <pubDate>Thu, 24 Dec 2026 10:44:11 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/138.htm</guid>
-      <source url="https://www.ithome.com/1/047/138.htm">IT之家·人工智能</source>
-    </item>
-    <item>
-      <title>Pydantic AI 教程：在 CI 中设置质量门禁，让 eval 失败时阻止 AI 智能体发布</title>
-      <link>https://pydantic.dev/articles/ai-agent-quality-gates</link>
-      <description>Pydantic AI 官方文章演示如何用 Pydantic Evals 把评测数据集作为 pytest 测试跑在 GitHub Actions 中，并设为必需状态检查，eval 失败即阻止 AI 智能体发布，每次运行发送到 Pydantic Logfire 以定位失败原因。</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://pydantic.dev/articles/ai-agent-quality-gates</guid>
-      <source url="https://pydantic.dev/articles/ai-agent-quality-gates">Pydantic AI 官方文章</source>
-    </item>
-    <item>
-      <title>OpenAI 暂停 EIM-1，METR 审计 Anthropic 监控失效，Thinking Machines 暂停 Inkling 2 Small 训练</title>
-      <link>https://latent.space/p/ainews-agent-oversight/</link>
-      <description>Latent Space 汇总三家实验室的智能体监督事件：OpenAI 在员工超出安全审批给予 EIM-1 部分互联网访问后于 12 月 19 日暂停该实验模型。</description>
-      <pubDate>Thu, 24 Dec 2026 08:09:05 +0000</pubDate>
-      <guid isPermaLink="true">https://latent.space/p/ainews-agent-oversight/</guid>
-      <source url="https://latent.space/p/ainews-agent-oversight/">Latent Space（RSS）</source>
-    </item>
-    <item>
-      <title>今年最让我心动的 AI 手机，没有应用商店，连电话都打不了</title>
-      <link>https://www.ifanr.com/1704327?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>AI 越无所不能，越应该成全人的自由自在。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Thu, 24 Dec 2026 07:49:27 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1704327?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1704327?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>Claude Code之父自曝已告别命令行</title>
-      <link>https://www.qbitai.com/2026/12/519147.html</link>
-      <description>95%任务在云端运行</description>
-      <pubDate>Thu, 24 Dec 2026 07:39:15 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519147.html</guid>
-      <source url="https://www.qbitai.com/2026/12/519147.html">量子位</source>
-    </item>
-    <item>
-      <title>OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化</title>
-      <link>https://www.qbitai.com/2026/12/519232.html</link>
-      <description>将大语言模型领域的强化学习方法，用到机器人操作上。</description>
-      <pubDate>Thu, 24 Dec 2026 06:59:29 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519232.html</guid>
-      <source url="https://www.qbitai.com/2026/12/519232.html">量子位</source>
-    </item>
-    <item>
-      <title>谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？</title>
-      <link>https://www.qbitai.com/2026/12/519214.html</link>
-      <description></description>
-      <pubDate>Thu, 24 Dec 2026 06:45:06 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519214.html</guid>
-      <source url="https://www.qbitai.com/2026/12/519214.html">量子位</source>
-    </item>
-    <item>
-      <title>从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？</title>
-      <link>https://www.ifanr.com/1704211?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>从一人公司到睡大觉的一年#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Thu, 24 Dec 2026 05:37:32 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1704211?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1704211?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>(为什么)人工智能模型不诚实吗?</title>
-      <link>https://arxiv.org/abs/2612.37768</link>
-      <description>大型语言模型可能会产生“不诚实”的主张,当他们被迫这样做时,这些主张会与其内部信仰相矛盾。 先前的工作将不诚实的模型归结为奖励同意的答复的培训,但留下了空白,其中哪些背景特征导致</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.37768</guid>
-      <source url="https://arxiv.org/abs/2612.37768">ArXiv AI</source>
     </item>
   </channel>
 </rss>
