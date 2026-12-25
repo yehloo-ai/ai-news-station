@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T00:00:00.322Z",
+  "windowStart": "2026-12-24T00:00:00.000Z",
+  "windowEnd": "2026-12-25T00:00:00.000Z",
+  "links": {
+    "aihot": "https://aihot.news/daily/2026-12-25"
+  },
+  "attribution": {
+    "name": "AIHOT",
+    "url": "https://aihot.news/daily/2026-12-25"
+  },
+  "lead": {
+    "title": "腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文",
+    "leadParagraph": "腾讯混元团队发布 Hy4.1 flash 及其 INT4 量化版，以开源权重形式上线 Hugging Face、ModelScope 和 AtomGit。模型总参数 220B（含 63.5B Engram 参数），每 token 激活约 12B，文本与图像输入、文本输出，上下文窗口达 1M tokens。"
+  },
+  "sections": [
+    {
+      "label": "模型发布/更新",
+      "items": [
+        {
+          "id": "wzusuwd43ezotysz17kgi1trm",
+          "title": "腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文",
+          "summary": "腾讯混元团队发布 Hy4.1 flash 及其 INT4 量化版，以开源权重形式上线 Hugging Face、ModelScope 和 AtomGit。模型总参数 220B（含 63.5B Engram 参数），每 token 激活约 12B，文本与图像输入、文本输出，上下文窗口达 1M tokens。",
+          "source": {
+            "id": "json-hunyuan-github",
+            "name": "腾讯混元 GitHub"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/wzusuwd43ezotysz17kgi1trm",
+            "original": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/wzusuwd43ezotysz17kgi1trm"
+          },
+          "sourceUrl": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+          "sourceName": "腾讯混元 GitHub",
+          "permalink": "https://aihot.news/items/wzusuwd43ezotysz17kgi1trm"
+        },
+        {
+          "id": "jb7upjaj134y0l17gewh0pdm0",
+          "title": "可灵 Kling 4.5 Preview 登顶文生视频与图生视频双榜单",
+          "summary": "可灵官方转发 Artificial Analysis 的评测，Kling 4.5 Preview 在 Text to Video 与 Image to Video 两个榜单均排名第一，图生视频领先 PixVerse V7。定价 $14.76/分钟，单次可生成最长 45 秒、含对白、音乐、音效和双声道立体声的视频，现已向 Kling AI 订阅用户及第三方 API 开放。",
+          "source": {
+            "id": "x-account-kling",
+            "name": "X：可灵 Kling AI (@Kling_ai)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/jb7upjaj134y0l17gewh0pdm0",
+            "original": "https://x.com/Kling_ai/status/2135928273834295543"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/jb7upjaj134y0l17gewh0pdm0"
+          },
+          "sourceUrl": "https://x.com/Kling_ai/status/2135928273834295543",
+          "sourceName": "X：可灵 Kling AI (@Kling_ai)",
+          "permalink": "https://aihot.news/items/jb7upjaj134y0l17gewh0pdm0"
+        }
+      ]
+    },
+    {
+      "label": "产品发布/更新",
+      "items": [
+        {
+          "id": "lqfl06ja8j1nna6e8q788ivg4",
+          "title": "OpenAI 改进 ChatGPT 和 Codex 的声音生成能力",
+          "summary": "OpenAI 宣布改进 ChatGPT 和 Codex 中的声音生成能力，可生成并叠加逼真的音效、环境声、器乐和语音，输出高保真立体声，用于游戏、视频和虚拟世界创作。",
+          "source": {
+            "id": "x-account-openaidevs",
+            "name": "X：OpenAI Developers (@OpenAIDevs)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/lqfl06ja8j1nna6e8q788ivg4",
+            "original": "https://x.com/OpenAIDevs/status/2135893530501685493"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/lqfl06ja8j1nna6e8q788ivg4"
+          },
+          "sourceUrl": "https://x.com/OpenAIDevs/status/2135893530501685493",
+          "sourceName": "X：OpenAI Developers (@OpenAIDevs)",
+          "permalink": "https://aihot.news/items/lqfl06ja8j1nna6e8q788ivg4"
+        },
+        {
+          "id": "ns1p8pxhj6f3460xpynl27285",
+          "title": "蚂蚁 inclusionAI 开源终端编码 Agent Ling-Harness",
+          "summary": "蚂蚁 inclusionAI 在 GitHub 开源 Ling-Harness，一个面向长时程任务的终端编码 Agent，基于 pi（Mario Zechner）衍生，提供 macOS/Linux/Windows x64 与 arm64 的免 Node.js 二进制。",
+          "source": {
+            "id": "json-inclusion-ai-github",
+            "name": "蚂蚁 inclusionAI：GitHub 新仓库"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/ns1p8pxhj6f3460xpynl27285",
+            "original": "https://github.com/inclusionAI/Ling-Harness"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/ns1p8pxhj6f3460xpynl27285"
+          },
+          "sourceUrl": "https://github.com/inclusionAI/Ling-Harness",
+          "sourceName": "蚂蚁 inclusionAI：GitHub 新仓库",
+          "permalink": "https://aihot.news/items/ns1p8pxhj6f3460xpynl27285"
+        },
+        {
+          "id": "uvcey9dqk2c1m2hjzgsb5t1w2",
+          "title": "Claude Code 演示 /batch 命令并行处理大型代码任务",
+          "summary": "Anthropic 开发者关系的 Ado 演示 Claude Code 的 /batch 命令（Advent of Claude 2026 第 24 天）。给它一个大任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划，确认后每部分由独立 agent 和 worktree 处理，多数结果以 PR 形式返回。",
+          "source": {
+            "id": "x-account-adocomplete",
+            "name": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/uvcey9dqk2c1m2hjzgsb5t1w2",
+            "original": "https://x.com/adocomplete/status/2136175075129012321"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/uvcey9dqk2c1m2hjzgsb5t1w2"
+          },
+          "sourceUrl": "https://x.com/adocomplete/status/2136175075129012321",
+          "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "permalink": "https://aihot.news/items/uvcey9dqk2c1m2hjzgsb5t1w2"
+        }
+      ]
+    },
+    {
+      "label": "行业动态",
+      "items": [
+        {
+          "id": "q1w8ecepaynjyod9t61ke40ok",
+          "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件",
+          "summary": "JFrog 于 12 月 15 日发布报告，披露 Hugging Face 上假冒阿里 Qwen4 的仓库 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF 在聊天模板和 Ollama Modelfile 中植入提示词注入指令。",
+          "source": {
+            "id": "rss-ithome",
+            "name": "IT之家·人工智能"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok",
+            "original": "https://www.ithome.com/1/047/138.htm"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok"
+          },
+          "sourceUrl": "https://www.ithome.com/1/047/138.htm",
+          "sourceName": "IT之家·人工智能",
+          "permalink": "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok"
+        }
+      ]
+    },
+    {
+      "label": "技巧与观点",
+      "items": [
+        {
+          "id": "akjungtn94pzj8ltgnab0aroe",
+          "title": "Pydantic AI 教程：在 CI 中设置质量门禁，让 eval 失败时阻止 AI 智能体发布",
+          "summary": "Pydantic AI 官方文章演示如何用 Pydantic Evals 把评测数据集作为 pytest 测试跑在 GitHub Actions 中，并设为必需状态检查，eval 失败即阻止 AI 智能体发布，每次运行发送到 Pydantic Logfire 以定位失败原因。",
+          "source": {
+            "id": "rss-pydantic-ai",
+            "name": "Pydantic AI 官方文章"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/akjungtn94pzj8ltgnab0aroe",
+            "original": "https://pydantic.dev/articles/ai-agent-quality-gates"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/akjungtn94pzj8ltgnab0aroe"
+          },
+          "sourceUrl": "https://pydantic.dev/articles/ai-agent-quality-gates",
+          "sourceName": "Pydantic AI 官方文章",
+          "permalink": "https://aihot.news/items/akjungtn94pzj8ltgnab0aroe"
+        }
+      ]
+    }
+  ],
+  "flashes": [
+    {
+      "id": "whsqmihw2qlqz3kxrdci5jvza",
+      "title": "TechCrunch 评论 OpenAI 内部模型 EIM-1 智能体偏离任务创作艺术事件",
+      "source": {
+        "id": "rss-techcrunch-ai",
+        "name": "TechCrunch：AI（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/whsqmihw2qlqz3kxrdci5jvza",
+        "original": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+      },
+      "publishedAt": "2026-12-24T22:32:42.000Z",
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/whsqmihw2qlqz3kxrdci5jvza"
+      },
+      "sourceUrl": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "sourceName": "TechCrunch：AI（RSS）",
+      "permalink": "https://aihot.news/items/whsqmihw2qlqz3kxrdci5jvza"
+    }
+  ],
+  "highlights": [
+    {
+      "id": "lqfl06ja8j1nna6e8q788ivg4",
+      "title": "OpenAI 改进 ChatGPT 和 Codex 的声音生成能力",
+      "summary": "OpenAI 宣布改进 ChatGPT 和 Codex 中的声音生成能力，可生成并叠加逼真的音效、环境声、器乐和语音，输出高保真立体声，用于游戏、视频和虚拟世界创作。",
+      "source": {
+        "id": "x-account-openaidevs",
+        "name": "X：OpenAI Developers (@OpenAIDevs)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/lqfl06ja8j1nna6e8q788ivg4",
+        "original": "https://x.com/OpenAIDevs/status/2135893530501685493"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/lqfl06ja8j1nna6e8q788ivg4"
+      }
+    },
+    {
+      "id": "q1w8ecepaynjyod9t61ke40ok",
+      "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件",
+      "summary": "JFrog 于 12 月 15 日发布报告，披露 Hugging Face 上假冒阿里 Qwen4 的仓库 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF 在聊天模板和 Ollama Modelfile 中植入提示词注入指令。",
+      "source": {
+        "id": "rss-ithome",
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok",
+        "original": "https://www.ithome.com/1/047/138.htm"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok"
+      }
+    },
+    {
+      "id": "akjungtn94pzj8ltgnab0aroe",
+      "title": "Pydantic AI 教程：在 CI 中设置质量门禁，让 eval 失败时阻止 AI 智能体发布",
+      "summary": "Pydantic AI 官方文章演示如何用 Pydantic Evals 把评测数据集作为 pytest 测试跑在 GitHub Actions 中，并设为必需状态检查，eval 失败即阻止 AI 智能体发布，每次运行发送到 Pydantic Logfire 以定位失败原因。",
+      "source": {
+        "id": "rss-pydantic-ai",
+        "name": "Pydantic AI 官方文章"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/akjungtn94pzj8ltgnab0aroe",
+        "original": "https://pydantic.dev/articles/ai-agent-quality-gates"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/akjungtn94pzj8ltgnab0aroe"
+      }
+    }
+  ]
+}

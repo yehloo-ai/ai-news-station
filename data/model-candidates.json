@@ -2402,5 +2402,23 @@
     "summary": "蚂蚁 Venus 团队发布 Agent-Venus 系列多模态 MoE 智能体模型，面向工具、文件、浏览器和桌面应用操作，权重已在 Hugging Face 开放，含 125BA6B（基座 Qwen3.8-Flash-Next）和 35BA3B（基座 Qwen4-35B-A3B）两款。",
     "sourceUrl": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B",
     "sourceName": "蚂蚁 inclusionAI：HuggingFace 新模型"
+  },
+  {
+    "observedDate": "2026-12-25",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文",
+    "summary": "腾讯混元团队发布 Hy4.1 flash 及其 INT4 量化版，以开源权重形式上线 Hugging Face、ModelScope 和 AtomGit。模型总参数 220B（含 63.5B Engram 参数），每 token 激活约 12B，文本与图像输入、文本输出，上下文窗口达 1M tokens。",
+    "sourceUrl": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+    "sourceName": "腾讯混元 GitHub"
+  },
+  {
+    "observedDate": "2026-12-25",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "可灵 Kling 4.5 Preview 登顶文生视频与图生视频双榜单",
+    "summary": "可灵官方转发 Artificial Analysis 的评测，Kling 4.5 Preview 在 Text to Video 与 Image to Video 两个榜单均排名第一，图生视频领先 PixVerse V7。定价 $14.76/分钟，单次可生成最长 45 秒、含对白、音乐、音效和双声道立体声的视频，现已向 Kling AI 订阅用户及第三方 API 开放。",
+    "sourceUrl": "https://x.com/Kling_ai/status/2135928273834295543",
+    "sourceName": "X：可灵 Kling AI (@Kling_ai)"
   }
 ]
