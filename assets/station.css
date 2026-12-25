@@ -45,3 +45,35 @@
 .content-col { position:relative; z-index:0; }
 .back-to-top { z-index:210; transform:translateZ(0); }
 .translation-label { display:inline-block; margin-left:6px; color:var(--muted); font-size:10px; font-weight:500; line-height:1.5; vertical-align:middle; white-space:nowrap; }
+
+/* Keep source lists and unbroken project names within the reading column. */
+.feed-source-text, .source-popover-item, .card-title, .card-desc, .card-source {
+  overflow-wrap: anywhere;
+}
+.card-source { flex-wrap: wrap; }
+.source-popover { white-space: normal; overscroll-behavior: contain; }
+.source-popover-dot { flex-shrink: 0; }
+.source-popover-item { line-height: 1.5; }
+.feed-source-line .source-popover-list { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 768px) {
+  .feed-source-line .source-info summary { width: 44px; height: 44px; }
+  .feed-source-line .source-popover { top: 44px; max-height: min(45vh, 360px); }
+  .source-popover-item { font-size: 13px; }
+  .cat-filter-bar { flex-wrap: wrap; }
+  .card-body, .dnp-row .card { min-width: 0; }
+}
+.feat-tl-card .card-body { width: 100%; min-width: 0; }
+.feat-tl-title, .feat-tl-desc, .rec-tip-text { overflow-wrap: anywhere; }
+@media (max-width: 768px) {
+  .cat-filter-bar .seg-opt, .back-to-top { min-height: 44px; min-width: 44px; }
+}
+.source-and-language { display: flex; gap: 8px; align-items: center; }
+.source-and-language .feed-source-line { flex: 1; min-width: 0; margin: 0; }
+#originalText {
+  flex-shrink: 0; min-height: 44px; padding: 0 6px; border: 0;
+  background: transparent; color: var(--accent); font: inherit; font-size: 13px; cursor: pointer;
+}
+@media (max-width: 768px) {
+  .source-and-language { position: relative; }
+  .source-and-language .feed-source-line, .source-and-language .source-info { position: static; }
+}

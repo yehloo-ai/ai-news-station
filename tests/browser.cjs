@@ -52,6 +52,13 @@ async function run(browserType,name,options,base) {
           assert(visible.some(text=>text.includes(item.title)&&text.includes('机译')),name+': missing Chinese title');
           assert(await page.locator('#main a.card [title]').evaluateAll((els,title)=>els.some(e=>e.title===title),item.titleOriginal),name+': missing original title');
         }
+        if(id==='all'){
+          const toggle=page.locator('#originalText');
+          await toggle.click();
+          assert((await page.locator('#allListWrap').innerText()).includes(translated[0].titleOriginal));
+          await toggle.click();
+          assert((await page.locator('#allListWrap').innerText()).includes(translated[0].title));
+        }
         if(id==='featured'){
           await page.locator('.feat-tl-card').filter({has:page.locator('.translation-label')}).first().scrollIntoViewIfNeeded();
           await page.screenshot({path:path.join(output,name+'-featured-translated.png')});
@@ -87,8 +94,10 @@ async function run(browserType,name,options,base) {
     if (options.isMobile) {
       await page.evaluate(()=>switchTab('all'));
       await page.locator('#allListWrap').waitFor();
-      await page.waitForTimeout(150);
-      await page.evaluate(()=>window.scrollTo(0,document.body.scrollHeight));
+      // Let the tab's scheduled scroll restoration finish before the simulated scroll.
+      await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve()))));
+      await page.locator('#allListWrap a.card').last().scrollIntoViewIfNeeded();
+      await page.waitForFunction(()=>window.scrollY>400);
       await page.waitForFunction(()=>document.getElementById('backToTop').classList.contains('visible'),null,{timeout:5000});
       const scrollInfo=await page.evaluate(()=>({y:scrollY,body:document.body.scrollHeight,doc:document.documentElement.scrollHeight,main:document.querySelector('#main').scrollTop,daily:document.querySelector('#dailyContentCol')?.scrollTop}));
       assert(await page.locator('#backToTop').evaluate(e=>e.classList.contains('visible')),JSON.stringify(scrollInfo));
