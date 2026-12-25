@@ -15,11 +15,19 @@ document.getElementById('clear').addEventListener('click', () => {
   } catch { document.getElementById('privacyStatus').textContent='浏览器禁止访问本地记录。'; }
 });
 renderPrivacy();
+function sourceIssue(source) {
+  if (source.status === 'ok') return '';
+  const reason = source.error || '';
+  if (/403|Forbidden/i.test(reason)) return ' · 访问受限';
+  if (/timeout|timed out/i.test(reason)) return ' · 请求超时';
+  if (/No matching|No usable/i.test(reason)) return ' · 未找到有效内容';
+  return ' · 暂时无法获取';
+}
 Station.createDataClient().get('../data/source-health.json', {validate:data => Array.isArray(data.sources)}).then(({data, stale}) => {
   document.getElementById('checked').textContent=(stale ? '已保存的检查结果：' : '最近检查：') + Station.formatUpdated(data.checkedAt);
   document.getElementById('sourceList').innerHTML=data.sources.map(source =>
-    '<li><strong><a target="_blank" rel="noopener noreferrer" href="' + Station.escapeHTML(Station.safeURL(source.url)) + '">' + Station.escapeHTML(source.name) +
-    '</a> · ' + ({ok:'正常',stale:'使用缓存',unavailable:'暂不可用'}[source.status] || '未检查') + '</strong><span class="muted">' +
+    '<li><strong><a target="_blank" rel="noopener noreferrer" href="' + Station.escapeHTML(Station.safeURL(source.alternate || source.url)) + '">' + Station.escapeHTML(source.name) +
+    '</a> · ' + (source.alternate ? '备用入口正常' : {ok:'正常',stale:'使用缓存',unavailable:'暂不可用'}[source.status] || '未检查') + '</strong><span class="muted">' +
     (source.status === 'ok' ? source.count + ' 条有效内容' : (source.cachedCount || 0) + ' 条缓存内容') +
-    (source.lastSuccessAt ? ' · 最近成功 ' + Station.formatUpdated(source.lastSuccessAt) : '') + '</span></li>').join('');
+    (source.lastSuccessAt ? ' · 最近成功 ' + Station.formatUpdated(source.lastSuccessAt) : '') + sourceIssue(source) + '</span></li>').join('');
 }).catch(() => { document.getElementById('checked').textContent='暂无可用的采集检查记录，不能据此判断各来源正常。'; });

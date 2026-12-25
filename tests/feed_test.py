@@ -141,5 +141,113 @@ class FeedTests(unittest.TestCase):
         self.assertEqual(feeds.translation_terms('大赦国际', 'Amnesty International'), '大赦国际')
         self.assertFalse(feeds.valid_translation('模型\u2047', 'Models'))
 
+    def test_36kr_empty_feed_uses_article_links_only(self):
+        page = Mock(url='https://36kr.com/', content=b'<a href="/p/123">OpenAI news</a><a href="/about">Contact</a>')
+        with patch.object(feeds.requests, 'get', return_value=page):
+            rows = feeds.read_entries('36Kr', 'https://36kr.com/feed', Mock(content=b'<html></html>'))
+        self.assertEqual([x['link'] for x in rows], ['https://36kr.com/p/123'])
+
+    def test_repeated_headline_with_different_urls(self):
+        rows = [dict(title=t, source='A', link='https://a.test/'+str(i))
+                for i,t in enumerate(['AI  news', 'ai NEWS', 'AI news 2'])]
+        self.assertEqual(len(feeds.dedupe(rows)), 2)
+
+    def test_item_provenance_separates_video_and_web_cache(self):
+        article = dict(source='Anthropic', link='https://example.test/news', pubDate='2026-12-18T00:00:00+00:00')
+        video = dict(source='Anthropic', link='https://example.test/video')
+        feeds.RUN_CACHE = {'news':[article], 'video':[video]}
+        feeds.SOURCE_HEALTH = {'news':{'status':'ok'}, 'video':{'status':'stale'}}
+        feeds.annotate_sources([article, video])
+        self.assertEqual(article['sourceFeed'], 'news')
+        self.assertFalse(article['fromCache'])
+        self.assertTrue(video['fromCache'])
+        self.assertEqual(article['datePrecision'], 'day')
+        self.assertEqual(video['datePrecision'], 'unknown')
+
+    def test_names_stay_intact_and_reviewed_title_wins(self):
+        name = dict(title='Claude', source='Futurepedia')
+        post = dict(title='Migrating our Messages API to Rust')
+        with patch.object(feeds, 'translate_offline') as model:
+            feeds.translate_items_en([name, post])
+            model.assert_not_called()
+        self.assertEqual(name['title'], 'Claude')
+        self.assertEqual(post['titleOriginal'], 'Migrating our Messages API to Rust')
+        self.assertIn('迁移', post['title'])
+
+    def test_google_syndication_is_one_headline(self):
+        rows = [dict(source=name, title='How Gemini 4 is helping scientists accelerate their research',
+                     link='https://example.test/' + str(i))
+                for i, name in enumerate(['DeepMind', 'Google AI', 'Independent'])]
+        self.assertEqual([r['source'] for r in feeds.dedupe(rows)], ['DeepMind', 'Independent'])
+
+    def test_new_sources_are_unique(self):
+        catalog = {**feeds.MODEL, **feeds.DESIGN, **feeds.PRODUCT, **feeds.DISCOVERY}
+        self.assertEqual(len(catalog), 30)
+        self.assertEqual(len(set(catalog.values())), 30)
+
+    def test_tracking_dedup_keeps_article_anchors(self):
+        links = ['https://site.test/news/?utm_source=rss', 'https://site.test/news',
+                 'https://site.test/news#v1', 'https://site.test/news#v2']
+        self.assertEqual(len(feeds.dedupe([dict(link=x) for x in links])), 3)
+
+    def test_invalid_titles_fall_back_without_overwriting(self):
+        url = 'https://example.test/rss'
+        saved = [{'title':'Saved', 'link':'https://site.test/post'}]
+        feeds.SOURCE_CACHE[url] = {'items': saved}
+        entries = [dict(title=t, link='https://site.test/error') for t in
+                   ['...', 'Untitled', '无标题', 'https://site.test/', 'Access denied', 'Loading…']]
+        with patch.object(feeds.requests, 'get'), patch.object(feeds, 'read_entries', return_value=entries):
+            self.assertEqual(feeds.fetch_rss('Example', url, '#000'), saved)
+        self.assertEqual(feeds.SOURCE_HEALTH[url]['status'], 'stale')
+        self.assertEqual(feeds.SOURCE_HEALTH[url]['count'], 0)
+
+    def test_news_and_video_sharing_the_same_name(self):
+        url = 'https://www.anthropic.com/news'
+        response = Mock(url=url, content=b'<main><a href="/news/post"><h3>New model</h3></a></main>')
+        self.assertEqual(feeds.read_entries('Anthropic', url, response)[0]['link'], url+'/post')
+        with patch.object(feeds.feedparser, 'parse') as parse:
+            feeds.read_entries('Anthropic', 'https://www.youtube.com/feeds/videos.xml', response)
+            parse.assert_called_once()
+
+    def test_diversity_preserves_undated_sources(self):
+        rows = [dict(source='A',link='https://a.test/'+str(i),pubDate='2026-01-01') for i in range(10)]
+        rows.append(dict(source='B',link='https://b.test/post'))
+        self.assertEqual([x['source'] for x in feeds.diverse(rows, 2)], ['A','B'])
+
+    def test_hf_fallback_identifies_alternate_and_handles_failure(self):
+        url = 'https://huggingface.co/blog/feed.xml'
+        post = feeds.entry('A new blog post', 'https://github.com/huggingface/blog/blob/main/post.md')
+        with patch.object(feeds.requests, 'get', side_effect=feeds.requests.Timeout), patch.object(feeds, 'hf_posts', return_value=[post]):
+            self.assertEqual(feeds.fetch_rss('HuggingFace', url, '#123')[0]['title'], post['title'])
+        self.assertEqual(feeds.SOURCE_HEALTH[url]['alternate'], feeds.HF_INDEX)
+        feeds.RUN_CACHE.clear()
+        with patch.object(feeds.requests, 'get', side_effect=feeds.requests.Timeout):
+            self.assertEqual(len(feeds.fetch_rss('HuggingFace', url, '#123')), 1)
+        self.assertEqual(feeds.SOURCE_HEALTH[url]['status'], 'stale')
+        self.assertNotIn('alternate', feeds.SOURCE_HEALTH[url])
+
+    def test_cloud_timeout_retries_but_denial_does_not(self):
+        url = 'https://www.microsoft.com/en-us/microsoft-cloud/blog/feed/'
+        response = Mock(content=b'<rss version="2.0"><channel><item><title>Cloud update</title><link>https://example.org/news</link></item></channel></rss>')
+        with patch.object(feeds.requests, 'get', side_effect=[feeds.requests.Timeout, response]) as get:
+            self.assertEqual(len(feeds.fetch_rss('Microsoft Cloud', url, '#123')), 1)
+            self.assertEqual(get.call_args.args[0], url+'?format=rss')
+        feeds.RUN_CACHE.clear()
+        with patch.object(feeds.requests, 'get', side_effect=feeds.requests.HTTPError('403')) as get:
+            self.assertEqual(len(feeds.fetch_rss('Microsoft Cloud', url, '#123')), 1)
+            self.assertEqual(get.call_count, 1)
+        self.assertEqual(feeds.SOURCE_HEALTH[url]['status'], 'stale')
+
+    def test_replit_changelog_and_geekpark_column(self):
+        page = Mock(url='https://docs.replit.com/updates/2026/12/18/changelog',
+                    content=b'<div id="content"><h3 id="studio">Studio</h3><p>New release</p></div>')
+        item = feeds.read_entries('Replit', '', page)[0]
+        self.assertEqual(item['link'], page.url + '#studio')
+        self.assertEqual(item['published'], '2026/12/18')
+        page.content = b'<article><a href="/news/1"><h3>AI news</h3></a><p>Summary</p></article>'
+        item = feeds.read_entries('极客公园', 'https://www.geekpark.net/column/304', page)[0]
+        self.assertEqual(item['link'], 'https://www.geekpark.net/news/1')
+        self.assertEqual(item['summary'], 'Summary')
+
 if __name__ == '__main__':
     unittest.main()

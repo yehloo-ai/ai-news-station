@@ -52,6 +52,13 @@ async function run(browserType,name,options,base) {
           assert(visible.some(text=>text.includes(item.title)&&text.includes('机译')),name+': missing Chinese title');
           assert(await page.locator('#main a.card [title]').evaluateAll((els,title)=>els.some(e=>e.title===title),item.titleOriginal),name+': missing original title');
         }
+        if(id==='all'){
+          const toggle=page.locator('#originalText');
+          await toggle.click();
+          assert((await page.locator('#allListWrap').innerText()).includes(translated[0].titleOriginal));
+          await toggle.click();
+          assert((await page.locator('#allListWrap').innerText()).includes(translated[0].title));
+        }
         if(id==='featured'){
           await page.locator('.feat-tl-card').filter({has:page.locator('.translation-label')}).first().scrollIntoViewIfNeeded();
           await page.screenshot({path:path.join(output,name+'-featured-translated.png')});

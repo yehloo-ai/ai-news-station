@@ -17,6 +17,12 @@ const tabScroll = {};
 function showDataStatus(message = '') {
   const el = document.getElementById('dataStatus');
   el.textContent = message;
+  if (message.includes('来源采集异常')) {
+    const link = document.createElement('a');
+    link.href = 'about/#sources';
+    link.textContent = '查看来源状态';
+    el.append(' ', link);
+  }
   el.hidden = !message;
 }
 function updateRoute(values, replace = false) {
@@ -270,9 +276,9 @@ function genRecReason(item) {
 
 // 日报 / 精选 共享同一份数据源（并集）；顶部「来源」展示因此一致
 const SHARED_FEEDS = [
-  { url: 'https://export.arxiv.org/rss/cs.AI',     name: 'ArXiv AI',  color: '#e67e22' },
-  { url: 'https://export.arxiv.org/rss/cs.LG',     name: 'ArXiv ML',  color: '#e74c3c' },
-  { url: 'https://export.arxiv.org/rss/cs.CL',     name: 'ArXiv NLP', color: '#1abc9c' },
+  { url: 'https://rss.arxiv.org/rss/cs.AI',     name: 'ArXiv AI',  color: '#e67e22' },
+  { url: 'https://rss.arxiv.org/rss/cs.LG',     name: 'ArXiv ML',  color: '#e74c3c' },
+  { url: 'https://rss.arxiv.org/rss/cs.CL',     name: 'ArXiv NLP', color: '#1abc9c' },
   { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A', name: 'OpenAI YT',    color: '#10a37f' },
   { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A', name: 'DeepMind YT',  color: '#4285f4' },
   { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA', name: 'Anthropic YT', color: '#c75b39' },
@@ -291,10 +297,10 @@ const SHARED_FEEDS = [
 // 官方厂商博客（「全部动态」里的「官方动态」筛选用；带 official 标记）
 const OFFICIAL_FEEDS = [
   { url: 'https://openai.com/blog/rss.xml',        name: 'OpenAI',      color: '#10a37f', official: true },
-  { url: 'https://www.anthropic.com/rss',          name: 'Anthropic',   color: '#d97706', official: true },
+  { url: 'https://www.anthropic.com/news',          name: 'Anthropic',   color: '#d97706', official: true },
   { url: 'https://deepmind.google/blog/rss/',      name: 'DeepMind',    color: '#4285f4', official: true },
   { url: 'https://huggingface.co/blog/feed.xml',   name: 'HuggingFace', color: '#ff9d00', official: true },
-  { url: 'https://ai.meta.com/blog/rss/',          name: 'Meta AI',     color: '#1877f2', official: true },
+  { url: 'https://about.fb.com/news/feed/',          name: 'Meta AI',     color: '#1877f2', official: true },
   { url: 'https://blogs.microsoft.com/ai/feed/',   name: 'Microsoft AI',color: '#00a1f1', official: true },
   { url: 'https://blog.google/technology/ai/rss/', name: 'Google AI',   color: '#ea4335', official: true },
 ];
@@ -373,6 +379,7 @@ const DEFAULT_TAB = 'daily'; // 默认落地页 = 日报（回访锚点）
 let activeTab = DEFAULT_TAB;
 let mobGroupActiveId = null; // 「更多」组当前选中的 sub-tab
 let jobsRegion = 'global';   // 'global' | 'domestic'
+let showOriginalText = false;
 let allCatFilter = 'all';    // 右排（类）：'all' | 'ai-products' | 'design' | 'video'
 let allSrcFilter = 'all';    // 左排（源）：'all' | 'official'
 const cache = {};          // { tabId: { items, feedErrors, ts } }
@@ -1242,7 +1249,7 @@ async function switchTab(id, options = {}) {
       renderNav();
       renderTab(tab, data.items, []);
       if (data.stale) showDataStatus('暂时无法连接，正在显示上次保存的资讯。');
-      else if (data.degradedSources?.length) showDataStatus('部分来源本次采集异常，已保留可用内容；详情见“来源与纠错”。');
+      else if (data.degradedSources?.length) showDataStatus('部分来源采集异常，已保留可用内容。');
       else if (Date.now() - Date.parse(data.updated) > 6 * 3600000) showDataStatus('资讯更新延迟，当前显示最近一次有效数据。');
     } else if (['tools','timeline','funding'].includes(id)) {
       const file = id === 'timeline' ? 'models' : id;
@@ -1578,7 +1585,7 @@ function renderTab(tab, items, feedErrors = [], aiHotData = null) {
       <div class="section-meta">${totalLabel} · 数据更新 ${Station.formatUpdated(cache[tab.id]?.updated)}</div>
     </div>
     ${errorBanner}
-    ${sourceLine}
+    ${tab.id === 'all' ? `<div class="source-and-language">${sourceLine}<button type="button" id="originalText" aria-pressed="${showOriginalText}" onclick="toggleOriginalText()">${showOriginalText ? '显示中文' : '查看原文'}</button></div>` : sourceLine}
     ${kwInline}
     ${catPillsHtml}
     ${tab.id === 'all' ? `<div id="allListWrap">${content}</div>` : content}`;
@@ -1619,7 +1626,7 @@ function renderFeaturedTimeline(items) {
   return `<div class="tl-wrap">` + Object.entries(byDate).map(([dateKey, dayItems]) => {
     const rows = dayItems.map(item => {
       const t = new Date(item.pubDate || NaN);
-      const timeLabel = isNaN(t) ? '' : new Intl.DateTimeFormat('zh-CN', {timeZone:'Asia/Shanghai', hour:'2-digit', minute:'2-digit',hour12:false}).format(t);
+      const timeLabel = isNaN(t) || item.datePrecision === 'day' ? '' : new Intl.DateTimeFormat('zh-CN', {timeZone:'Asia/Shanghai', hour:'2-digit', minute:'2-digit',hour12:false}).format(t);
       const desc = strip(item.description || '').slice(0, 200);
       const videoInfo = getVideoInfo(item);
       const img = !videoInfo ? getImg(item) : null;
@@ -1649,7 +1656,7 @@ function renderFeaturedTimeline(items) {
                 <span class="src-dot" style="background:${item._feed?.color||'#8b949e'}"></span>
                 ${esc(item._feed?.name || '')}
                 <span>·</span>
-                ${timeAgo(item.pubDate)}
+                ${item.datePrecision === 'day' ? esc(item.pubDate.slice(0, 10)) : timeAgo(item.pubDate)}${item.fromCache ? ' · 缓存' : ''}
                 <span class="badge badge-featured">精选</span>
               </div>
               <div class="feat-tl-title">${renderTitle(item)}</div>
@@ -1675,7 +1682,20 @@ function renderFeaturedTimeline(items) {
 }
 
 // ── Render: timeline (所有非日报频道) ─────────────────
+function toggleOriginalText() {
+  showOriginalText = !showOriginalText;
+  const button = document.getElementById('originalText');
+  button.textContent = showOriginalText ? '显示中文' : '查看原文';
+  button.setAttribute('aria-pressed', String(showOriginalText));
+  refilterAll();
+}
+
 function renderTimeline(items) {
+  if (showOriginalText && activeTab === 'all') {
+    items = items.map(item => ({...item, title:item.titleOriginal || item.title,
+      description:item.descriptionOriginal || item.description,
+      _translated:false, _descTranslated:false, translationPending:[]}));
+  }
   if (!items.length) return '<div class="empty-state"><div class="empty-icon">📭</div><p>暂无内容，请稍后刷新</p></div>';
 
   // 按日期分组
@@ -1690,7 +1710,7 @@ function renderTimeline(items) {
   return `<div class="tl-wrap">` + Object.entries(byDate).map(([dateKey, dayItems]) => {
     const rows = dayItems.map(item => {
       const t = new Date(item.pubDate || NaN);
-      const timeLabel = isNaN(t) ? '' : new Intl.DateTimeFormat('zh-CN', {timeZone:'Asia/Shanghai', hour:'2-digit', minute:'2-digit',hour12:false}).format(t);
+      const timeLabel = isNaN(t) || item.datePrecision === 'day' ? '' : new Intl.DateTimeFormat('zh-CN', {timeZone:'Asia/Shanghai', hour:'2-digit', minute:'2-digit',hour12:false}).format(t);
       return `
         <div class="dnp-row">
           <div class="dnp-time">
@@ -1821,7 +1841,7 @@ function renderDailyNewspaper(items) {
     num++;
     const rows = list.map((item, idx, arr) => {
       const t = new Date(item.pubDate || NaN);
-      const timeLabel = isNaN(t) ? '' : new Intl.DateTimeFormat('zh-CN', {timeZone:'Asia/Shanghai', hour:'2-digit', minute:'2-digit',hour12:false}).format(t);
+      const timeLabel = isNaN(t) || item.datePrecision === 'day' ? '' : new Intl.DateTimeFormat('zh-CN', {timeZone:'Asia/Shanghai', hour:'2-digit', minute:'2-digit',hour12:false}).format(t);
       return `
         <div class="dnp-row">
           <div class="dnp-time">
@@ -1888,7 +1908,7 @@ function renderJobsContent(items, feedErrors) {
                 <span class="src-dot" style="background:${item._feed?.color||'#8b949e'};width:5px;height:5px;border-radius:50%;display:inline-block"></span>
                 ${esc(item._feed?.name || '')}
               </span>
-              <span>${timeAgo(item.pubDate)}</span>
+              <span>${item.datePrecision === 'day' ? esc(item.pubDate.slice(0, 10)) : timeAgo(item.pubDate)}${item.fromCache ? ' · 缓存' : ''}</span>
               <span class="badge badge-job">招聘中</span>
             </div>
             ${desc ? `<div class="job-desc">${esc(desc)}</div>` : ''}
@@ -2037,7 +2057,7 @@ function renderJobs(items) {
           <span class="src-dot" style="background:${item._feed?.color||'#8b949e'};width:5px;height:5px;border-radius:50%;display:inline-block"></span>
           ${esc(item._feed?.name || '')}
         </span>
-        <span>${timeAgo(item.pubDate)}</span>
+        <span>${item.datePrecision === 'day' ? esc(item.pubDate.slice(0, 10)) : timeAgo(item.pubDate)}${item.fromCache ? ' · 缓存' : ''}</span>
         <span class="badge badge-job">岗位</span>
       </div>
       <div class="job-desc">${strip(item.description || item.content || '').slice(0,300)}</div>
@@ -2068,7 +2088,7 @@ function featCardHtml(item) {
           <span class="src-dot" style="background:${item._feed?.color||'#8b949e'}"></span>
           ${esc(item._feed?.name || '')}
           <span>·</span>
-          ${timeAgo(item.pubDate)}
+          ${item.datePrecision === 'day' ? esc(item.pubDate.slice(0, 10)) : timeAgo(item.pubDate)}${item.fromCache ? ' · 缓存' : ''}
           <span class="badge badge-featured">精选</span>
         </div>
         <div class="card-title">${renderTitle(item)}</div>
@@ -2107,7 +2127,7 @@ function cardHtml(item, badgeClass = '') {
           <span class="src-dot" style="background:${item._feed?.color||'#8b949e'}"></span>
           ${esc(item._feed?.name || '')}
           <span>·</span>
-          ${timeAgo(item.pubDate)}
+          ${item.datePrecision === 'day' ? esc(item.pubDate.slice(0, 10)) : timeAgo(item.pubDate)}${item.fromCache ? ' · 缓存' : ''}
           ${badgeClass ? `<span class="badge ${badgeClass}">${badgeLabel(badgeClass)}</span>` : ''}
         </div>
         <div class="card-title">${renderTitle(item)}</div>
