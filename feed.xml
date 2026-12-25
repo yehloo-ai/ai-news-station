@@ -5,8 +5,32 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 21:57:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:26:26 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>豆包手机动了谁的蛋糕？</title>
+      <link>https://www.huxiu.com/article/4916510.html?f=rss</link>
+      <description>AI手机进入死局？</description>
+      <pubDate>Fri, 25 Dec 2026 10:23:58 +0800</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4916510.html?f=rss</guid>
+      <source url="https://www.huxiu.com/article/4916510.html?f=rss">虎嗅</source>
+    </item>
+    <item>
+      <title>派早报：腾讯混元发布 Hy4.1 flash 模型等</title>
+      <link>https://sspai.com/post/121513</link>
+      <description>智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等查看全文</description>
+      <pubDate>Fri, 25 Dec 2026 08:49:03 +0800</pubDate>
+      <guid isPermaLink="true">https://sspai.com/post/121513</guid>
+      <source url="https://sspai.com/post/121513">少数派</source>
+    </item>
+    <item>
+      <title>早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨</title>
+      <link>https://www.ifanr.com/1704501?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>· 曝 SpaceX 计划在 2027 年采购约 2500 亿美元英伟达芯片 · 《白色相簿 2 Visual Enhanced》上线 Steam，首次支持简繁中文 · 追觅确认参加 CES 2027，但不设独立展台#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Fri, 25 Dec 2026 00:38:11 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1704501?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1704501?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
     <item>
       <title>DeepSeek的新人工智能:这是它疯狂之处</title>
       <link>https://www.youtube.com/shorts/0m_ksWy_J9c</link>
@@ -30,14 +54,6 @@
       <pubDate>Thu, 24 Dec 2026 13:00:00 -0500</pubDate>
       <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update</guid>
       <source url="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update">The Verge AI</source>
-    </item>
-    <item>
-      <title>7.47亿AI 相关投入落地，绑定Kimi、DeepSeek 的汤臣倍健能否改写增长逻辑？</title>
-      <link>https://www.huxiu.com/article/4916765.html?f=rss</link>
-      <description></description>
-      <pubDate>Fri, 25 Dec 2026 01:00:59 +0800</pubDate>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4916765.html?f=rss</guid>
-      <source url="https://www.huxiu.com/article/4916765.html?f=rss">虎嗅</source>
     </item>
     <item>
       <title>获取最多的GPT-6.3 Astra</title>
@@ -150,22 +166,6 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 -0500</pubDate>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.37772</guid>
       <source url="https://arxiv.org/abs/2612.37772">ArXiv ML</source>
-    </item>
-    <item>
-      <title>当可解码的网格状态无法制成时</title>
-      <link>https://arxiv.org/abs/2612.37803</link>
-      <description>一个模型能否计算出正确的中间结果, 并且仍然无法使用它 ? 模型往往很难结合它们各自学到的操作。 我们调查这些失败在Transformer中发生之处, Transformer在sy上执行操作序列</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.37803</guid>
-      <source url="https://arxiv.org/abs/2612.37803">ArXiv ML</source>
-    </item>
-    <item>
-      <title>A Tell 不是一个卡特尔: 当信息价格看起来像算术碰撞时</title>
-      <link>https://arxiv.org/abs/2612.37828</link>
-      <description>当一个定价算法比它的对手更了解需求时,它的价格可以揭示它所知道的东西。 它诱人地得出这样的结论:通过信号来协调算法:对手的价格变得对需求有所了解,而利润则在T时下降。</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.37828</guid>
-      <source url="https://arxiv.org/abs/2612.37828">ArXiv ML</source>
     </item>
   </channel>
 </rss>
