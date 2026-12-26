@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AI资讯站</title>
+  <title>飞翔的AI资讯站</title>
   <meta name="description" content="飞翔的AI资讯站：AI 日报、资讯动态、模型与资本大事记、AI 工具库。按日期存档，保留原始来源与更新状态。">
   <meta name="google-site-verification" content="o1ypFKflQRbCQp6Al499inns-RPMuzUGwjx49idKP2k">
   <link rel="canonical" href="https://yehloo-ai.github.io/ai-news-station/">
@@ -48,16 +48,20 @@
 
 <!-- 移动端顶栏（手机显示，PC隐藏） -->
 <div class="mobile-header">
-  <span class="mobile-header-title">飞翔的AI资讯站</span>
+  <span class="mobile-header-title" role="heading" aria-level="1">日报</span>
   <button class="mobile-refresh-btn" onclick="manualRefresh()" title="刷新" aria-label="刷新资讯">
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
       <path d="M1 4v6h6M23 20v-6h-6M20.49 9A9 9 0 0 0 5.64 5.64L1 10m22 4l-4.64 4.36A9 9 0 0 1 3.51 15"/>
     </svg>
   </button>
-  <a class="mobile-subscribe-btn" href="subscribe/" title="订阅资讯">
+  <a class="mobile-subscribe-btn" aria-label="订阅资讯" href="subscribe/" title="订阅资讯">
     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-    订阅
+    <span>订阅</span>
   </a>
+  <div class="chronicle-tabs" role="group" aria-label="大事件分类" hidden>
+    <button class="chronicle-tab" type="button" data-channel="timeline" aria-label="模型发布" onclick="switchTab('timeline')">模型<span>发布</span></button>
+    <button class="chronicle-tab" type="button" data-channel="funding" aria-label="资本动态" onclick="switchTab('funding')">资本<span>动态</span></button>
+  </div>
 </div>
 
 <aside class="sidebar">

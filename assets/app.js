@@ -340,7 +340,7 @@ const TABS = [
   {
     id: 'timeline',
     name: '模型发布',
-    mob: '大事记',
+    mob: '大事件',
     icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>',
     layout: 'timeline',
     desc: 'AI 模型发布时间线：哪家、什么模型、哪天发布、关键规格',
@@ -366,7 +366,7 @@ const TABS = [
 
 // 移动端产品组：这三个 tab 在移动端合并为第5个 tab
 const MOB_GROUP_IDS = ['tools']; // 移动端「更多」浮层收纳：AI 工具库
-// 移动端固定5个 tab 的顺序（日报 | 大事记 | 精选 | 全部 | 更多）
+// 移动端固定5个 tab 的顺序（日报 | 精选 | 动态 | 大事件 | 工具库）
 const MOB_NAV_ORDER = ['daily', 'featured', 'all', 'timeline']; // 日报 | 精选 | 动态 | 模型发布 | 更多
 // PC 侧边栏分组（数组顺序 = 展示顺序；后续大事记子栏目加到 '大事记' 组的 ids 里）
 const NAV_GROUPS = [
@@ -709,6 +709,15 @@ function renderNav() {
   if (mobileNav) {
     const isGroupActive = MOB_GROUP_IDS.includes(activeTab);
     const isChronicleActive = activeTab === 'timeline' || activeTab === 'funding';
+    const channel = TABS.find(t => t.id === (isChronicleActive ? 'timeline' : activeTab));
+    document.querySelector('.mobile-header-title').textContent = isGroupActive ? '工具库' : channel.mob || channel.name;
+    const categories = document.querySelector('.mobile-header .chronicle-tabs');
+    categories.hidden = !isChronicleActive;
+    for (const button of categories.children) {
+      const selected = button.dataset.channel === activeTab;
+      button.classList.toggle('active', selected);
+      button.setAttribute('aria-pressed', String(selected));
+    }
     if (isGroupActive) mobGroupActiveId = activeTab;
     const toolsTab = TABS.find(t => t.id === 'tools');
 
@@ -931,12 +940,10 @@ function renderModelTimeline(data) {
     <div class="chronicle-top">
       <div class="section-header chronicle-header">
         <div>
-          <div class="section-title"><span class="desktop-only">AI 大事记 · 模型发布时间线</span><span class="mobile-only chronicle-mobile-title"><span class="chronicle-title-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>大事记</span></div>
-          <div class="section-tagline mobile-only">模型与资本动态</div>
+          <div class="section-title"><span class="desktop-only">AI 大事记 · 模型发布时间线</span></div>
         </div>
         <div class="section-sub">${entries.length} 条 · 最近事件 ${esc(entries[0]?.date || '暂无')}</div>
       </div>
-      ${chronicleTabs('timeline')}
     </div>
     <div class="source-pills chronicle-subtitle">档案更新 ${esc(data.updatedAt)} · 日期按原始公告；历史自动条目仍待复核 · <a href="timeline/" target="_blank" rel="noopener" style="color:var(--accent);">网页版</a></div>
     <div class="tl-wrap chronicle-timeline">${yearsHtml}</div>`;
@@ -1005,23 +1012,15 @@ function renderFundingTimeline(data) {
     <div class="chronicle-top">
       <div class="section-header chronicle-header">
         <div>
-          <div class="section-title"><span class="desktop-only">AI 大事记 · 资本动态时间线</span><span class="mobile-only chronicle-mobile-title"><span class="chronicle-title-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>大事记</span></div>
-          <div class="section-tagline mobile-only">模型与资本动态</div>
+          <div class="section-title"><span class="desktop-only">AI 大事记 · 资本动态时间线</span></div>
         </div>
         <div class="section-sub">${entries.length} 条 · 最近事件 ${esc(entries[0]?.date || '暂无')}</div>
       </div>
-      ${chronicleTabs('funding')}
     </div>
     <div class="source-pills chronicle-subtitle">档案更新 ${esc(data.updatedAt)} · 融资、并购与上市进展 · 日期按原始公告</div>
     <div class="tl-wrap chronicle-timeline">${yearsHtml}</div>`;
 }
 
-function chronicleTabs(current) {
-  return `<div class="chronicle-tabs" role="group" aria-label="大事记分类">
-    <button class="chronicle-tab ${current === 'timeline' ? 'active' : ''}" type="button" aria-pressed="${current === 'timeline'}" onclick="switchTab('timeline')">模型发布</button>
-    <button class="chronicle-tab ${current === 'funding' ? 'active' : ''}" type="button" aria-pressed="${current === 'funding'}" onclick="switchTab('funding')">资本动态</button>
-  </div>`;
-}
 
 // ── Render: AI 工具库（按场景分类的工具导航）──
 let TOOLS_NEW_MONTH = null; // 本月新增标记（有更早月份的工具作基线时才启用，避免首月全标 NEW）

@@ -48,12 +48,16 @@ async function run(browserType,name,options,base) {
     const page=await context.newPage(),errors=[],requests=[];
     page.on('pageerror',error=>errors.push(error.message));page.on('request',r=>requests.push(r.url()));
     await page.goto(base);await page.locator('.dnp-row').first().waitFor();
+    assert.equal(await page.title(),'飞翔的AI资讯站');
     await checkLayout(page,name+'-daily');
     const edition=JSON.parse(fs.readFileSync(path.join(root,'data/daily-latest.json'),'utf8'));
     if (options.isMobile) {
       assert((await page.locator('#calendarBtn').innerText()).includes(edition.date.replaceAll('-', '/')));
       const bar = await page.locator('#mobileNav').boundingBox();
-      assert(bar.height >= 60 && bar.x >= 12 && bar.y + bar.height <= page.viewportSize().height - 12);
+      assert.equal(await page.locator('.mobile-header-title').innerText(),'日报');
+      assert(Math.abs(bar.x * 2 + bar.width - page.viewportSize().width) <= 1);
+      assert(bar.width / 5 >= 44 && bar.width <= 330);
+      assert(bar.height >= 60 && bar.x >= 20 && bar.y + bar.height <= page.viewportSize().height - 12);
       assert.equal(await page.locator('#dailyBody .dnp-actions:visible, .edition-latest:visible').count(), 0);
       assert(await page.locator('.edition-arrow').last().isDisabled());
       await page.locator('.edition-arrow').first().tap();
@@ -61,6 +65,7 @@ async function run(browserType,name,options,base) {
       assert((await page.locator('#calendarBtn').innerText()).includes(new URL(page.url()).searchParams.get('date').replaceAll('-', '/')));
       await page.locator('.edition-latest').tap();
       await page.locator('.edition-latest').waitFor({state:'hidden'});
+      await page.locator('#main:not([aria-busy=true]) #calendarBtn').waitFor();
       // Tap the top edge, where mobile hit adjustment can otherwise open a story.
       const second = await page.locator('.mob-tab-btn').nth(1).boundingBox();
       await page.touchscreen.tap(second.x + second.width - 2,bar.y + 3);
@@ -74,6 +79,14 @@ async function run(browserType,name,options,base) {
     for (const id of ['featured','all','timeline','funding','tools']) {
       await switchAndWait(page, id);
       await page.waitForFunction(id=>activeTab===id&&!document.querySelector('#main .loading'),id);
+      assert.equal(await page.title(),'飞翔的AI资讯站');
+      if (options.isMobile) {
+        const title = {featured:'精选',all:'动态',timeline:'大事件',funding:'大事件',tools:'工具库'}[id];
+        assert.equal(await page.locator('.mobile-header-title').innerText(),title);
+        assert.equal(await page.locator('.mob-tab-btn.active .mob-tab-label').innerText(),title);
+        assert.equal(await page.locator('.mobile-header .chronicle-tabs').isVisible(),title==='大事件');
+        if (title==='大事件') assert.equal(await page.locator('.chronicle-tab.active').getAttribute('data-channel'),id);
+      }
       await checkLayout(page,name+'-'+id);
       if (['featured','all'].includes(id)) {
         const expected=JSON.parse(fs.readFileSync(path.join(root,'data/'+id+'.json'))).items;
