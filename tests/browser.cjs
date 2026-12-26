@@ -24,6 +24,21 @@ async function checkLayout(page,label) {
   await page.screenshot({path:path.join(output,label+'.png')});
   results.push({label,...result});
 }
+// Wait on browser state, not a transient Promise handle that Chromium can
+// collect while a large channel is rendering. Preserve any navigation error.
+async function switchAndWait(page, id) {
+  await page.evaluate(tab => {
+    window.__tabResult = null;
+    switchTab(tab).then(
+      () => { window.__tabResult = {ok: true}; },
+      error => { window.__tabResult = {ok: false, message: String(error)}; }
+    );
+  }, id);
+  await page.waitForFunction(() => window.__tabResult !== null);
+  const result = await page.evaluate(() => window.__tabResult);
+  assert(result.ok, id + ': ' + result.message);
+}
+
 async function run(browserType,name,options,base) {
   const browser=await browserType.launch({headless:true});
   try {
@@ -38,7 +53,7 @@ async function run(browserType,name,options,base) {
     assert((await page.locator('.dnp-dateline').innerText()).includes(String(Number(edition.date.slice(5,7)))));
     assert.equal(await page.locator('.dnp-row').count(),edition.sections.reduce((n,s)=>n+s.items.length,0));
     for (const id of ['featured','all','timeline','funding','tools']) {
-      await page.evaluate(id=>switchTab(id),id);
+      await switchAndWait(page, id);
       await page.waitForFunction(id=>activeTab===id&&!document.querySelector('#main .loading'),id);
       await checkLayout(page,name+'-'+id);
       if (['featured','all'].includes(id)) {
@@ -74,13 +89,13 @@ async function run(browserType,name,options,base) {
     await page.locator('#toolFreeChip').click();
     const freeBad=await page.locator('.tool-card:visible').evaluateAll(els=>els.filter(e=>e.dataset.free!=='1').length);
     assert.equal(freeBad,0);
-    await page.evaluate(()=>switchTab('all'));await page.locator('#allListWrap').waitFor();
+    await switchAndWait(page, 'all');await page.locator('#allListWrap').waitFor();
     const allText=await page.locator('#allListWrap').innerText();
     await context.route('**/data/all.json*',route=>route.abort());
     await page.evaluate(()=>manualRefresh());
     assert.equal(await page.locator('#allListWrap').innerText(),allText,name+': offline refresh lost content');
     await context.unroute('**/data/all.json*');
-    await page.evaluate(()=>switchTab('daily'));await page.locator('.dnp-row').first().waitFor();
+    await switchAndWait(page, 'daily');await page.locator('.dnp-row').first().waitFor();
     const archive=JSON.parse(fs.readFileSync(path.join(root,'data/daily-index.json')));
     const slow=archive[1].date,fast=archive[2].date;
     await context.route('**/data/daily/'+slow+'.json',async route=>{await new Promise(r=>setTimeout(r,700));await route.continue();});
@@ -88,11 +103,11 @@ async function run(browserType,name,options,base) {
     await page.waitForTimeout(1000);
     assert.equal(await page.evaluate(()=>archiveActiveDate),fast,name+': stale date response won');
     assert.equal(new URL(page.url()).searchParams.get('date'),fast);
-    await page.evaluate(()=>switchTab('featured'));await page.locator('#main .card').first().waitFor();
+    await switchAndWait(page, 'featured');await page.locator('#main .card').first().waitFor();
     await page.goBack();await page.locator('.dnp-row').first().waitFor();
     assert.equal(await page.evaluate(()=>archiveActiveDate),fast);
     if (options.isMobile) {
-      await page.evaluate(()=>switchTab('all'));
+      await switchAndWait(page, 'all');
       await page.locator('#allListWrap').waitFor();
       // Let the tab's scheduled scroll restoration finish before the simulated scroll.
       await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve()))));
