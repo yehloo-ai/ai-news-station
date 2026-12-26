@@ -618,6 +618,8 @@ function kwHtml() {
     <button type="button" class="kw-btn${i === kwActive ? ' active' : ''}" aria-pressed="${i === kwActive}" onclick="kwSelect(${i})">${esc(d.kw)}</button>`).join('');
   const rightItems = (kwData[kwActive]?.items || []).map(kwItemHtml).join('');
   return `
+    <button type="button" class="reading-only keywords-toggle" aria-expanded="false"
+      onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') !== 'true')">热门关键词</button>
     <div class="kw-row">
       <div class="kw-wrap">
         <div class="kw-left">${btns}</div>
@@ -1281,8 +1283,29 @@ async function switchTab(id, options = {}) {
     showDataStatus('请检查网络，或稍后重试。');
   }
 }
+function bareLink(text) {
+  const value = String(text || '').trim();
+  return /^https?:\/\/\S+$/i.test(value) ? Station.safeURL(value) : '';
+}
+
+// Keep the desktop excerpt and expose the remainder only in mobile reading mode.
+function readingSummary(text, limit, cls) {
+  const url = bareLink(text);
+  const extra = text.length > limit ? `<span class="reading-only">${esc(text.slice(limit))}</span>` : '';
+  return `<div class="${cls}${url ? ' desktop-url' : ''}">${esc(text.slice(0, limit))}${extra}</div>`;
+}
+
+function relatedLink(item) {
+  const urls = new Set([bareLink(item.title), bareLink(item.summary || strip(item.description || ''))]);
+  return [...urls].filter(url => url && url !== Station.safeURL(item.sourceUrl || item.link))
+    .map(url => `<a class="reading-only related-link" href="${esc(url)}" target="_blank" rel="noopener">查看引用 · ${esc(new URL(url).hostname)} ↗</a>`).join('');
+}
+
 function renderTitle(item, cls = '') {
-  const title = esc(item.title || '');
+  const url = bareLink(item.title);
+  const title = url
+    ? `<span class="desktop-url">${esc(item.title)}</span><span class="reading-only">查看 ${esc(item.sourceName || item._feed?.name || new URL(url).hostname)} 原文 ↗</span>`
+    : esc(item.title || '');
   const orig = item.titleOriginal ? ` title="${esc(item.titleOriginal)}"` : '';
   const badge = item._translated || item._descTranslated ? `<span class="translation-label" title="机器翻译，内容以来源原文为准">机译</span>` : '';
   const pending = item.translationPending?.length ? `<span class="translation-label" title="翻译暂不可用，保留原文">待翻译</span>` : '';
@@ -1627,7 +1650,7 @@ function renderFeaturedTimeline(items) {
     const rows = dayItems.map(item => {
       const t = new Date(item.pubDate || NaN);
       const timeLabel = isNaN(t) || item.datePrecision === 'day' ? '' : new Intl.DateTimeFormat('zh-CN', {timeZone:'Asia/Shanghai', hour:'2-digit', minute:'2-digit',hour12:false}).format(t);
-      const desc = strip(item.description || '').slice(0, 200);
+      const desc = strip(item.description || '');
       const videoInfo = getVideoInfo(item);
       const img = !videoInfo ? getImg(item) : null;
       const imgEl = img ? `<img class="feat-tl-img" src="${esc(img)}" onerror="this.remove()" alt="" loading="lazy">` : '';
@@ -1660,13 +1683,14 @@ function renderFeaturedTimeline(items) {
                 <span class="badge badge-featured">精选</span>
               </div>
               <div class="feat-tl-title">${renderTitle(item)}</div>
-              ${desc ? `<div class="feat-tl-desc">${esc(desc)}</div>` : ''}
+              ${desc ? readingSummary(desc, 200, 'feat-tl-desc') : ''}
               ${videoEl}
               ${imgEl}
               ${_tagsHtml}
               ${item.selectionReason ? `<div class="rec-tip"><span class="rec-tip-label">入选依据</span><span class="rec-tip-text">${esc(item.selectionReason)}</span></div>` : ''}
             </div>
           </a>
+          ${relatedLink(item)}
         </div>`;
     }).join('');
     return `
@@ -1718,6 +1742,7 @@ function renderTimeline(items) {
             <span class="dnp-time-dot"></span>
           </div>
           ${cardHtml(item)}
+          ${relatedLink(item)}
         </div>`;
     }).join('');
     return `
@@ -1763,10 +1788,11 @@ function renderAiHotDaily(data) {
               ${esc(item.sourceName||'来源未标注')}
             </div>
             <div class="card-title">${renderTitle(item)}</div>
-            <div class="card-desc">${esc((item.summary||'').slice(0,180))}</div>
+            ${readingSummary(item.summary || '', 180, 'card-desc')}
             ${_tagsHtml}
           </div>
         </a>
+        ${relatedLink(item)}
       </div>`;
     }).join('');
     return `
@@ -1849,6 +1875,7 @@ function renderDailyNewspaper(items) {
             <span class="dnp-time-dot"></span>
           </div>
           ${cardHtml(item)}
+          ${relatedLink(item)}
         </div>`;
     }).join('');
     return `
@@ -1984,7 +2011,7 @@ const CAT_PILLS = [{ label: '全部', val: 'all' }, { label: '产品', val: 'ai-
 // 分段滑块 HTML：等宽选项 + 一个可滑动的 thumb（初始 transform 内联，切换时原地移动即产生滑动动画）
 function segHtml(id, pills, active, fn) {
   const idx = Math.max(0, pills.findIndex(p => p.val === active));
-  return `<div class="seg" id="${id}">
+  return `<div class="seg" id="${id}" role="group" aria-label="${id === 'segSrc' ? '来源' : '分类'}">
     <span class="seg-thumb" style="width:calc((100% - 6px) / ${pills.length});transform:translateX(${idx * 100}%)"></span>
     ${pills.map(p => `<button class="seg-opt${p.val === active ? ' on' : ''}" aria-pressed="${p.val === active}" data-val="${p.val}" onclick="${fn}('${p.val}')">${p.label}</button>`).join('')}
   </div>`;
@@ -2117,7 +2144,7 @@ function cardHtml(item, badgeClass = '') {
   } else if (img) {
     thumbEl = `<img class="card-thumb" src="${esc(img)}" onerror="this.remove()" alt="" loading="lazy">`;
   }
-  const desc = strip(item.description || '').slice(0, 180);
+  const desc = strip(item.description || '');
   const tags = extractTags(item);
   const tagsHtml = tags.length ? `<div class="card-tags">${tags.map(t => `<span class="card-tag">${esc(t)}</span>`).join('')}</div>` : '';
   return `
@@ -2132,7 +2159,7 @@ function cardHtml(item, badgeClass = '') {
         </div>
         <div class="card-title">${renderTitle(item)}</div>
         ${desc
-          ? `<div class="card-desc">${esc(desc)}</div>`
+          ? readingSummary(desc, 180, 'card-desc')
           : `<div class="card-desc card-desc-empty">阅读原文 →</div>`}
         ${tagsHtml}
       </div>
@@ -2380,7 +2407,58 @@ window.addEventListener('scroll', updateBackToTop, { passive: true });
 window.addEventListener('resize', updateBackToTop, { passive: true });
 window.addEventListener('pageshow', updateBackToTop);
 
-new MutationObserver(() => {
+// Controls are siblings of the external link so expanding never marks a story read.
+const readingMedia = matchMedia('(max-width: 768px)');
+function syncSummaryControls(entries) {
+  const changes = [];
+  for (const {target} of entries) {
+    const row = target.closest('.dnp-row');
+    if (!row || !target.isConnected) continue;
+    const button = row.querySelector('.summary-toggle');
+    const hidden = !row.classList.contains('summary-open') && target.scrollHeight <= target.clientHeight + 1;
+    if (button.hidden !== hidden) changes.push([button, hidden]);
+  }
+  for (const [button, hidden] of changes) button.hidden = hidden;
+}
+const summarySizes = new ResizeObserver(syncSummaryControls);
+function prepareReadingRows() {
+  summarySizes.disconnect();
+  if (!readingMedia.matches) return;
+  const initial = [];
+  for (const row of document.querySelectorAll('#main .dnp-row')) {
+    const time = row.querySelector('.dnp-time-label')?.textContent;
+    const source = row.querySelector('.card-source');
+    if (time && source && !source.querySelector('.reading-time')) {
+      const label = document.createElement('span');
+      label.className = 'reading-only reading-time';
+      label.textContent = '· ' + time;
+      source.append(label);
+    }
+    const desc = row.querySelector('.card-desc:not(.card-desc-empty),.feat-tl-desc');
+    if (!desc || desc.classList.contains('desktop-url')) continue;
+    if (!row.querySelector('.summary-toggle')) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.hidden = true;
+      button.className = 'reading-only summary-toggle';
+      button.textContent = '展开摘要';
+      button.setAttribute('aria-expanded', 'false');
+      button.onclick = () => {
+        const open = row.classList.toggle('summary-open');
+        button.setAttribute('aria-expanded', String(open));
+        button.textContent = open ? '收起摘要' : '展开摘要';
+      };
+      row.append(button);
+    }
+    summarySizes.observe(desc);
+    initial.push({target: desc});
+  }
+  syncSummaryControls(initial);
+}
+readingMedia.addEventListener('change', prepareReadingRows);
+new MutationObserver(records => {
+  if (records.some(r => [...r.addedNodes, ...r.removedNodes].some(n =>
+    n.nodeType === 1 && (n.matches('.dnp-row') || n.querySelector('.dnp-row'))))) prepareReadingRows();
   const main = document.getElementById('main');
   main.querySelectorAll('div.section-title,div.tool-cat-title').forEach(node => {
     const heading = document.createElement(node.classList.contains('section-title') ? 'h1' : 'h2');
