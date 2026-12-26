@@ -47,11 +47,18 @@ window.MobilePanels = (() => {
   function archive(panel, date) {
     const index = archiveList.findIndex(entry => entry.date === date);
     const latest = archiveList[0].date;
-    const adjacent = (label, entry) => `<button ${entry ? `data-date="${entry.date}" aria-label="${label} ${entry.date}"` : 'disabled'}>${label}</button>`;
-    panel.innerHTML = `${adjacent('上期', archiveList.find(entry=>entry.date<date))}
+    const source = get('.daily-source-mobile');
+    const adjacent = (label, entry, path) => `<button class="edition-arrow" type="button"
+      aria-label="${label}${entry ? ' ' + entry.date : '（无可用期次）'}" ${entry ? `data-date="${entry.date}"` : 'disabled'}>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${path}"/></svg></button>`;
+    const next = index >= 0 ? archiveList[index - 1] : archiveList.filter(entry=>entry.date>date).pop();
+    panel.innerHTML = `<div class="edition-stepper">
+      ${adjacent('上期', archiveList.find(entry=>entry.date<date), 'M15 5l-7 7 7 7')}
       <button id="calendarBtn" aria-label="选择日报日期 ${date}" aria-haspopup="dialog">${date.replaceAll('-', '/')} ▾</button>
-      ${adjacent('下期', index >= 0 ? archiveList[index - 1] : archiveList.filter(entry=>entry.date>date).pop())}
-      <button data-date="${latest}" ${latest === date ? 'disabled' : ''}>${latest === Station.beijingDate() ? '今天' : '最新'}</button>`;
+      ${adjacent('下期', next, 'M9 5l7 7-7 7')}
+      </div><div class="edition-options">${date < latest ? `<button class="edition-latest" data-date="${latest}">回到最新</button>` : ''}</div>`;
+    if (source) panel.querySelector('.edition-options').append(source);
     panel.onclick = event => {
       const button = event.target.closest('button');
       if (!button) return;
@@ -289,6 +296,17 @@ window.MobilePanels = (() => {
     if (enabled()) get('.mobile-refresh-btn').before(button);
     else if (button.closest('.mobile-header')) get('#mobileNav').before(button);
   }
+  // Some mobile browsers resize only the visual viewport for the software keyboard.
+  function syncKeyboard() {
+    const field = document.activeElement;
+    const open = enabled() && field?.matches('input[type=search]') &&
+      (innerHeight - (window.visualViewport?.height || innerHeight) > 100 || innerHeight < 500);
+    get('#mobileNav').classList.toggle('keyboard-open', !!open);
+  }
+  window.visualViewport?.addEventListener('resize', syncKeyboard);
+  window.addEventListener('resize', syncKeyboard);
+  document.addEventListener('focusin', syncKeyboard);
+  document.addEventListener('focusout', () => requestAnimationFrame(syncKeyboard));
   placeReturn();
   media.addEventListener('change', () => {
     placeReturn();
