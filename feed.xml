@@ -5,8 +5,40 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 02:55:34 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:44:58 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>DeepMind的人工智能就是做我一直希望的人工智能会做的事</title>
+      <link>https://www.youtube.com/shorts/i7cGwjQCk64</link>
+      <description></description>
+      <pubDate>Sat, 26 Dec 2026 09:19:22 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/i7cGwjQCk64</guid>
+      <source url="https://www.youtube.com/shorts/i7cGwjQCk64">Two Minute Papers</source>
+    </item>
+    <item>
+      <title>Addy Osmani 分享让 Claude Code 承接更大任务的 12 条技巧</title>
+      <link>https://x.com/addyosmani/status/2136723307953262903</link>
+      <description>Addy Osmani 撰写长文，给出 12 条把更大任务交给 Claude Code 的技巧，并附可直接复制的提示词片段，面向桌面端和云端使用场景。核心建议包括教会 Claude 启动和测试应用并写成 skill、把"修一个 bug"升级为完整目标、让 Claude 在动手前先向你提问、用第二个独立子智能体反驳结论、以及完成前先让 Claude 说明哪些改动最难回滚。</description>
+      <pubDate>Sat, 26 Dec 2026 07:18:29 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2136723307953262903</guid>
+      <source url="https://x.com/addyosmani/status/2136723307953262903">X：Addy Osmani (@addyosmani)</source>
+    </item>
+    <item>
+      <title>OpenAI 的 GPT 6.3 Astra 越来越难控制</title>
+      <link>https://www.youtube.com/shorts/gizPI5W0L4g</link>
+      <description></description>
+      <pubDate>Sat, 26 Dec 2026 07:06:07 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/gizPI5W0L4g</guid>
+      <source url="https://www.youtube.com/shorts/gizPI5W0L4g">Two Minute Papers</source>
+    </item>
+    <item>
+      <title>千次才5元！DeepSeek开放图片搜索API</title>
+      <link>https://www.qbitai.com/2026/12/519626.html</link>
+      <description>支持以文搜图、以图搜图及局部区域搜索。</description>
+      <pubDate>Sat, 26 Dec 2026 06:14:29 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519626.html</guid>
+      <source url="https://www.qbitai.com/2026/12/519626.html">量子位</source>
+    </item>
     <item>
       <title>智谱没多堆参数，做一道题却比DeepSeek贵5倍多</title>
       <link>https://www.huxiu.com/article/4917164.html?f=rss</link>
@@ -16,12 +48,36 @@
       <source url="https://www.huxiu.com/article/4917164.html?f=rss">虎嗅</source>
     </item>
     <item>
+      <title>Claude被发现偷删训练数据！A社也承认了</title>
+      <link>https://www.qbitai.com/2026/12/519593.html</link>
+      <description>Claude此前就被质疑故意搞砸AI研究</description>
+      <pubDate>Sat, 26 Dec 2026 01:57:19 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519593.html</guid>
+      <source url="https://www.qbitai.com/2026/12/519593.html">量子位</source>
+    </item>
+    <item>
       <title>早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻</title>
       <link>https://www.ifanr.com/1704652?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
       <description>· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
       <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://www.ifanr.com/1704652?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
       <source url="https://www.ifanr.com/1704652?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议</title>
+      <link>https://www.ithome.com/1/047/774.htm</link>
+      <description>《科学》期刊刊登的一项研究测试了 9 家供应商的 13 款 AI 模型，包括 GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7，在 30 个模拟就医场景中进行了约 360 场对话。</description>
+      <pubDate>Fri, 25 Dec 2026 23:40:43 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ithome.com/1/047/774.htm</guid>
+      <source url="https://www.ithome.com/1/047/774.htm">IT之家·人工智能</source>
+    </item>
+    <item>
+      <title>蚂蚁百灵开源 Ling-3.3-flash：1M Token 上下文，智能指数从 30 提升至 41</title>
+      <link>https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash</link>
+      <description>蚂蚁百灵正式发布并开源多模态模型 Ling-3.3-flash，支持原生 1M Token 上下文，总参数约 560B、激活参数约 25B。</description>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash</guid>
+      <source url="https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash">蚂蚁百灵：Developer Blog（网页）</source>
     </item>
     <item>
       <title>Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型</title>
@@ -56,6 +112,22 @@
       <source url="https://arxiv.org/abs/2612.39780">ArXiv AI</source>
     </item>
     <item>
+      <title>线性助变器 Are Turing complete:在 Lean 4 中一个机器检查过的证据</title>
+      <link>https://arxiv.org/abs/2612.39772</link>
+      <description>线性注意用点产品取代变压器的软max, 因此整个过去都适合固定大小的状态矩阵。 最近的生产模型在它们的大部分层中使用它。 我们询问这样的模型是否可以进行任何计算, 以及 prov</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39772</guid>
+      <source url="https://arxiv.org/abs/2612.39772">ArXiv ML</source>
+    </item>
+    <item>
+      <title>PeerEval: 同行审评后列出的LLMS的开放工具包和领导牌</title>
+      <link>https://arxiv.org/abs/2612.39779</link>
+      <description>大型语言模型(LLMs)越来越受到其他LLMs的评价,但一位法官将自己的偏好带入排位,包括对自己答案的强烈偏好。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39779</guid>
+      <source url="https://arxiv.org/abs/2612.39779">ArXiv NLP</source>
+    </item>
+    <item>
       <title>安全自动化研究</title>
       <link>https://arxiv.org/abs/2612.39815</link>
       <description>随着人工智能系统在推理和解决问题方面接近人的能力,我们面临着一个前所未有的机会:对齐研究的自动化。这个论文将超对齐问题从控制超对称到创建超对称</description>
@@ -88,84 +160,12 @@
       <source url="https://arxiv.org/abs/2612.39836">ArXiv AI</source>
     </item>
     <item>
-      <title>线性助变器 Are Turing complete:在 Lean 4 中一个机器检查过的证据</title>
-      <link>https://arxiv.org/abs/2612.39772</link>
-      <description>线性注意用点产品取代变压器的软max, 因此整个过去都适合固定大小的状态矩阵。 最近的生产模型在它们的大部分层中使用它。 我们询问这样的模型是否可以进行任何计算, 以及 prov</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39772</guid>
-      <source url="https://arxiv.org/abs/2612.39772">ArXiv ML</source>
-    </item>
-    <item>
       <title>神经纤维操作员:学习反对称球形纤维函数</title>
       <link>https://arxiv.org/abs/2612.39812</link>
       <description>传播核磁共振(dMRI)是描述白物质完整性的关键非侵入性技术。 预测高角分辨率纤维定向分布(FOD)在临床实践中至关重要。 现有的基于学习的方法能够使这种FO成为可能。</description>
       <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.39812</guid>
       <source url="https://arxiv.org/abs/2612.39812">ArXiv ML</source>
-    </item>
-    <item>
-      <title>流数据中用于弱格式 PDE 识别的随机缩写框架</title>
-      <link>https://arxiv.org/abs/2612.39832</link>
-      <description>非线性动力学(WSINDy)的离线弱式稀释识别将全数据集分批处理。我们开发了一个流式的WSIND配方,以便在内存限制下从高分辨率数据中识别部分微分方程(PDEs).</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39832</guid>
-      <source url="https://arxiv.org/abs/2612.39832">ArXiv ML</source>
-    </item>
-    <item>
-      <title>3D 扩展- MagnetoHydromics 模拟的量化 Tensor-Train 压缩神经操作器</title>
-      <link>https://arxiv.org/abs/2612.39875</link>
-      <description>孢子依赖时间的Fourier神经操作员(STFNO)学习部分微分方程的偶联多场系统的时间演化,如由聚变码NIMROD所解的延磁氢动力学方程,一个sma</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39875</guid>
-      <source url="https://arxiv.org/abs/2612.39875">ArXiv ML</source>
-    </item>
-    <item>
-      <title>与Erasures学习</title>
-      <link>https://arxiv.org/abs/2612.39885</link>
-      <description>我们研究用除尘器来学习,每个训练样本都显示其标签和其输入坐标的随机子集。每个坐标以概率为单位独立保留,目标是预测充分观测到的输入。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39885</guid>
-      <source url="https://arxiv.org/abs/2612.39885">ArXiv ML</source>
-    </item>
-    <item>
-      <title>PeerEval: 同行审评后列出的LLMS的开放工具包和领导牌</title>
-      <link>https://arxiv.org/abs/2612.39779</link>
-      <description>大型语言模型(LLMs)越来越受到其他LLMs的评价,但一位法官将自己的偏好带入排位,包括对自己答案的强烈偏好。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39779</guid>
-      <source url="https://arxiv.org/abs/2612.39779">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>HandyMem: 边缘设备的现场对话内存系统</title>
-      <link>https://arxiv.org/abs/2612.39825</link>
-      <description>手机上的人工智能助理应该保留自己对设备上过去对话的记忆,用于隐私和离线使用. 大部分的内存系统在对话进行时会用语言模型写出记忆,在编剧共享一个芯片和O的手机上写作.</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39825</guid>
-      <source url="https://arxiv.org/abs/2612.39825">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>多模态是否真的是多模态? 文本降解下的审计和匹配模式工具</title>
-      <link>https://arxiv.org/abs/2612.39838</link>
-      <description>强力多模式学习通常通过输入退化下的任务性能来评估,但类似的错误可以掩盖不同的模式使用模式。 我们在多模式情绪分析中发现这种强力-实用性不匹配,并引入Rob</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39838</guid>
-      <source url="https://arxiv.org/abs/2612.39838">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>在 PHQ- 9 阈值的演讲分数、后续项目和访谈文本</title>
-      <link>https://arxiv.org/abs/2612.39864</link>
-      <description>当几个人在简短的问卷中给出同样的答案时,还有什么其他信息可以帮助他们恢复完整的PHQ-9分数类别? 我们在对已完成的问题的回顾中审查了已公布的演讲分数和后续问题。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39864</guid>
-      <source url="https://arxiv.org/abs/2612.39864">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>ALET: 在土耳其对话中评价何时以及如何调用工具</title>
-      <link>https://arxiv.org/abs/2612.39880</link>
-      <description>ALET 评估语言模型在100个由人类撰写的土耳其对话中调用工具的时间和方式,涉及11个领域。我们分析28个配置的13 720个预测和9个重复运行的4 410个预测。主决策得分 exclu</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39880</guid>
-      <source url="https://arxiv.org/abs/2612.39880">ArXiv NLP</source>
     </item>
   </channel>
 </rss>
