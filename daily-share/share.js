@@ -84,6 +84,43 @@ function renderPNG() {
   }
   return new Promise((resolve,reject) => canvas.toBlob(blob => blob ? resolve(blob) : reject(new Error('图片生成失败')), 'image/png'));
 }
+// Move the original actions only on phones, retaining download and share gestures.
+const compact = matchMedia('(max-width: 768px)');
+const dock = document.createElement('div');
+dock.className = 'share-dock';
+const dockSize = new ResizeObserver(() => {
+  if (dock.isConnected) document.documentElement.style.setProperty('--dock', dock.offsetHeight + 'px');
+});
+function arrangeShare() {
+  const actions = document.querySelector('.actions');
+  const save = byId('downloadBtn'), share = byId('shareBtn'), copy = byId('copyBtn'), status = byId('hint');
+  if (compact.matches) {
+    actions.prepend(dock);
+    dock.append(status, save, share);
+    copy.hidden = false;
+    save.textContent = '保存长图';
+    share.textContent = navigator.share ? '系统分享' : '复制链接';
+    dockSize.observe(dock);
+  } else if (dock.isConnected) {
+    dockSize.disconnect();
+    actions.prepend(save, share);
+    actions.append(copy);
+    actions.after(status);
+    copy.hidden = false;
+    save.textContent = '下载长图 PNG';
+    share.textContent = '系统分享';
+    dock.remove();
+    document.documentElement.style.removeProperty('--dock');
+  }
+}
+compact.addEventListener('change', arrangeShare);
+arrangeShare();
+
+async function copyLink() {
+  try { await navigator.clipboard.writeText(shareURL); hint('链接已复制，可粘贴分享。'); }
+  catch { hint('请长按复制链接：' + shareURL); }
+}
+
 byId('copyBtn').addEventListener('click', async () => {
   try { await navigator.clipboard.writeText(shareText); hint('分享文案已复制'); }
   catch { hint(shareText); }
@@ -94,16 +131,24 @@ byId('downloadBtn').addEventListener('click', async () => {
     const url = URL.createObjectURL(imageBlob), link = document.createElement('a');
     link.href=url; link.download='AI日报-' + snapshot.date + '.png'; link.click();
     setTimeout(() => URL.revokeObjectURL(url), 60000);
-    hint('长图已生成；手机浏览器也可使用系统分享保存图片。');
+    hint(compact.matches && !navigator.share ? '已生成 PNG，请在下载记录中查看。' : '长图已生成；手机浏览器也可使用系统分享保存图片。');
   } catch { hint('图片生成失败，请重试或复制分享链接。'); }
 });
 byId('shareBtn').addEventListener('click', async () => {
+  if (compact.matches && !navigator.share) return copyLink();
   if (!navigator.share) { hint('当前浏览器不支持系统分享，请下载图片或复制文案。'); return; }
   try {
     const file = imageBlob && new File([imageBlob], 'AI日报-' + snapshot.date + '.png', {type:'image/png'});
     if (file && navigator.canShare?.({files:[file]})) await navigator.share({files:[file],title:document.title});
     else await navigator.share({title:document.title,text:shareText,url:shareURL});
-  } catch (error) { if (error.name !== 'AbortError') hint('系统分享未完成，请下载图片或复制文案。'); }
+  } catch (error) {
+    if (error.name === 'AbortError') return;
+    if (compact.matches) {
+      dock.append(byId('copyBtn'));
+      byId('copyBtn').hidden = false;
+    }
+    hint('系统分享未完成，请下载图片或复制文案。');
+  }
 });
 initShare().catch(() => {
   byId('datePill').textContent='本期暂不可用';

@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>今日分享长图 · 飞翔的AI资讯站</title>
   <meta name="description" content="飞翔的AI资讯站每日 AI 日报分享长图预览。">
   <meta name="robots" content="noindex">
@@ -328,6 +328,24 @@
     .section-title { margin:0; }
     .story a { overflow-wrap:anywhere; }
     .red-line { background:#d01922; height:2px; }
+    @media (max-width: 768px) {
+      .shell { grid-template-columns:minmax(0,1fr); padding-bottom:calc(var(--dock, 96px) + 18px); }
+      .poster, .panel, .timeline, .story, .story > span { min-width:0; overflow-wrap:anywhere; }
+      .meta-row { flex-wrap:wrap; }
+      .actions { display:block; }
+      .actions .btn { width:100%; min-width:0; padding:6px; white-space:normal; }
+      .share-dock {
+        position:fixed; bottom:0; left:0; right:0; z-index:10; display:grid;
+        grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; background:#fff;
+        padding:10px max(12px, env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+        border-top:1px solid var(--line); box-shadow:0 -6px 20px #121c300a;
+      }
+      .share-dock .hint { grid-column:1/-1; overflow-wrap:anywhere; margin:0; }
+      .share-dock .hint:empty { display:none; }
+      .share-dock #copyBtn { grid-column:1/-1; }
+      .share-dock { max-height:48dvh; overflow-y:auto; }
+      html { scroll-padding-bottom:calc(var(--dock,96px) + 16px); }
+    }
   </style>
 </head>
 <body>
