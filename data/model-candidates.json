@@ -2420,5 +2420,23 @@
     "summary": "可灵官方转发 Artificial Analysis 的评测，Kling 4.5 Preview 在 Text to Video 与 Image to Video 两个榜单均排名第一，图生视频领先 PixVerse V7。定价 $14.76/分钟，单次可生成最长 45 秒、含对白、音乐、音效和双声道立体声的视频，现已向 Kling AI 订阅用户及第三方 API 开放。",
     "sourceUrl": "https://x.com/Kling_ai/status/2135928273834295543",
     "sourceName": "X：可灵 Kling AI (@Kling_ai)"
+  },
+  {
+    "observedDate": "2026-12-26",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "阿里快乐虾米2.0发布：AI音乐从抽卡走向精编",
+    "summary": "阿里巴巴旗下音乐生成大模型HappyShrimp（快乐虾米）正式发布2.0版本，带来人声精准模仿、全能参考、精细化编辑和10分钟长曲生成四大核心能力。用户可用自然语言指定音色、旋律与歌词，对指定片段做局部精修，或上传最多三段参考音频融合旋律、人声、曲风等元素。即日起在国内同步上线PC网页端与安卓端APP，并开放API调用服务。",
+    "sourceUrl": "https://mp.weixin.qq.com/s/Qq1QK74lbaFEDSqNx0ekNg",
+    "sourceName": "公众号：通义实验室（千问）"
+  },
+  {
+    "observedDate": "2026-12-26",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型",
+    "summary": "月之暗面的 Kimi K3.2 Flash 上线 OpenRouter，是 Moonshot 首个 Flash 模型，主打快速与低成本，面向编码、推理和智能体任务。模型支持 1M 上下文和原生图像与视频输入，价格为 $0.30/M input、$1.20/M output，可在 https://openrouter.ai/moonshotai/kimi-k3.2-flash 试用。",
+    "sourceUrl": "https://x.com/OpenRouter/status/2136474367517507698",
+    "sourceName": "X：OpenRouter (@OpenRouter)"
   }
 ]

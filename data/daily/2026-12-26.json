@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T00:00:00.245Z",
+  "windowStart": "2026-12-25T00:00:00.000Z",
+  "windowEnd": "2026-12-26T00:00:00.000Z",
+  "links": {
+    "aihot": "https://aihot.news/daily/2026-12-26"
+  },
+  "attribution": {
+    "name": "AIHOT",
+    "url": "https://aihot.news/daily/2026-12-26"
+  },
+  "lead": {
+    "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
+    "leadParagraph": "《科学》期刊刊登的一项研究测试了 9 家供应商的 13 款 AI 模型，包括 GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7，在 30 个模拟就医场景中进行了约 360 场对话。"
+  },
+  "sections": [
+    {
+      "label": "模型发布/更新",
+      "items": [
+        {
+          "id": "avdc2v906o51vhvtgdhd6al8i",
+          "title": "阿里快乐虾米2.0发布：AI音乐从抽卡走向精编",
+          "summary": "阿里巴巴旗下音乐生成大模型HappyShrimp（快乐虾米）正式发布2.0版本，带来人声精准模仿、全能参考、精细化编辑和10分钟长曲生成四大核心能力。用户可用自然语言指定音色、旋律与歌词，对指定片段做局部精修，或上传最多三段参考音频融合旋律、人声、曲风等元素。即日起在国内同步上线PC网页端与安卓端APP，并开放API调用服务。",
+          "source": {
+            "id": "mp-account-tongyi-lab",
+            "name": "公众号：通义实验室（千问）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/avdc2v906o51vhvtgdhd6al8i",
+            "original": "https://mp.weixin.qq.com/s/Qq1QK74lbaFEDSqNx0ekNg"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/avdc2v906o51vhvtgdhd6al8i"
+          },
+          "sourceUrl": "https://mp.weixin.qq.com/s/Qq1QK74lbaFEDSqNx0ekNg",
+          "sourceName": "公众号：通义实验室（千问）",
+          "permalink": "https://aihot.news/items/avdc2v906o51vhvtgdhd6al8i"
+        },
+        {
+          "id": "hq0io3psqpz19xvz2ogfelrlr",
+          "title": "Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型",
+          "summary": "月之暗面的 Kimi K3.2 Flash 上线 OpenRouter，是 Moonshot 首个 Flash 模型，主打快速与低成本，面向编码、推理和智能体任务。模型支持 1M 上下文和原生图像与视频输入，价格为 $0.30/M input、$1.20/M output，可在 https://openrouter.ai/moonshotai/kimi-k3.2-flash 试用。",
+          "source": {
+            "id": "x-account-openrouter",
+            "name": "X：OpenRouter (@OpenRouter)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/hq0io3psqpz19xvz2ogfelrlr",
+            "original": "https://x.com/OpenRouter/status/2136474367517507698"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/hq0io3psqpz19xvz2ogfelrlr"
+          },
+          "sourceUrl": "https://x.com/OpenRouter/status/2136474367517507698",
+          "sourceName": "X：OpenRouter (@OpenRouter)",
+          "permalink": "https://aihot.news/items/hq0io3psqpz19xvz2ogfelrlr"
+        }
+      ]
+    },
+    {
+      "label": "论文研究",
+      "items": [
+        {
+          "id": "n2ykfidncdixvhfih9hubqv8u",
+          "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
+          "summary": "《科学》期刊刊登的一项研究测试了 9 家供应商的 13 款 AI 模型，包括 GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7，在 30 个模拟就医场景中进行了约 360 场对话。",
+          "source": {
+            "id": "rss-ithome",
+            "name": "IT之家·人工智能"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u",
+            "original": "https://www.ithome.com/1/047/774.htm"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u"
+          },
+          "sourceUrl": "https://www.ithome.com/1/047/774.htm",
+          "sourceName": "IT之家·人工智能",
+          "permalink": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u"
+        }
+      ]
+    }
+  ],
+  "flashes": [],
+  "highlights": [
+    {
+      "id": "avdc2v906o51vhvtgdhd6al8i",
+      "title": "阿里快乐虾米2.0发布：AI音乐从抽卡走向精编",
+      "summary": "阿里巴巴旗下音乐生成大模型HappyShrimp（快乐虾米）正式发布2.0版本，带来人声精准模仿、全能参考、精细化编辑和10分钟长曲生成四大核心能力。用户可用自然语言指定音色、旋律与歌词，对指定片段做局部精修，或上传最多三段参考音频融合旋律、人声、曲风等元素。即日起在国内同步上线PC网页端与安卓端APP，并开放API调用服务。",
+      "source": {
+        "id": "mp-account-tongyi-lab",
+        "name": "公众号：通义实验室（千问）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/avdc2v906o51vhvtgdhd6al8i",
+        "original": "https://mp.weixin.qq.com/s/Qq1QK74lbaFEDSqNx0ekNg"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/avdc2v906o51vhvtgdhd6al8i"
+      }
+    },
+    {
+      "id": "hq0io3psqpz19xvz2ogfelrlr",
+      "title": "Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型",
+      "summary": "月之暗面的 Kimi K3.2 Flash 上线 OpenRouter，是 Moonshot 首个 Flash 模型，主打快速与低成本，面向编码、推理和智能体任务。模型支持 1M 上下文和原生图像与视频输入，价格为 $0.30/M input、$1.20/M output，可在 https://openrouter.ai/moonshotai/kimi-k3.2-flash 试用。",
+      "source": {
+        "id": "x-account-openrouter",
+        "name": "X：OpenRouter (@OpenRouter)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/hq0io3psqpz19xvz2ogfelrlr",
+        "original": "https://x.com/OpenRouter/status/2136474367517507698"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/hq0io3psqpz19xvz2ogfelrlr"
+      }
+    },
+    {
+      "id": "zyyf49a3tfx3klf8ogr2pmctl",
+      "title": "Meta 版权诉讼披露员工对 AI 训练方式的担忧",
+      "summary": "《Entrepreneur》起诉 Meta 侵犯版权一案披露的内部材料显示，多名 Meta 员工承认公司从其他网站内容中获益却未与内容提供方分享收益，并担心 AI 服务会引走出版商流量。该杂志指控 Meta 训练 Llama 4 时使用了其网站 71.5 万个页面，内部测试显示 Meta AI 仅 0.24% 的回答包含外部引用。",
+      "source": {
+        "id": "rss-ithome",
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/zyyf49a3tfx3klf8ogr2pmctl",
+        "original": "https://www.ithome.com/1/047/376.htm"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/zyyf49a3tfx3klf8ogr2pmctl"
+      }
+    }
+  ]
+}
