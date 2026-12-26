@@ -5,7 +5,7 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:44:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 16:16:13 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>DeepMind的人工智能就是做我一直希望的人工智能会做的事</title>
@@ -38,14 +38,6 @@
       <pubDate>Sat, 26 Dec 2026 06:14:29 +0000</pubDate>
       <guid isPermaLink="true">https://www.qbitai.com/2026/12/519626.html</guid>
       <source url="https://www.qbitai.com/2026/12/519626.html">量子位</source>
-    </item>
-    <item>
-      <title>智谱没多堆参数，做一道题却比DeepSeek贵5倍多</title>
-      <link>https://www.huxiu.com/article/4917164.html?f=rss</link>
-      <description></description>
-      <pubDate>Sat, 26 Dec 2026 10:46:14 +0800</pubDate>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4917164.html?f=rss</guid>
-      <source url="https://www.huxiu.com/article/4917164.html?f=rss">虎嗅</source>
     </item>
     <item>
       <title>Claude被发现偷删训练数据！A社也承认了</title>
@@ -166,6 +158,14 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.39812</guid>
       <source url="https://arxiv.org/abs/2612.39812">ArXiv ML</source>
+    </item>
+    <item>
+      <title>流数据中用于弱格式 PDE 识别的随机缩写框架</title>
+      <link>https://arxiv.org/abs/2612.39832</link>
+      <description>非线性动力学(WSINDy)的离线弱式稀释识别将全数据集分批处理。我们开发了一个流式的WSIND配方,以便在内存限制下从高分辨率数据中识别部分微分方程(PDEs).</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39832</guid>
+      <source url="https://arxiv.org/abs/2612.39832">ArXiv ML</source>
     </item>
   </channel>
 </rss>
