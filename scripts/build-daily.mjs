@@ -119,7 +119,7 @@ function pageShell({ title, description, canonical, body, jsonLd }) {
 <meta property="og:image" content="${SITE}/assets/share-cover.png">
 <link rel="icon" href="${SITE}/assets/favicon.svg" type="image/svg+xml">
 ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>` : ''}
-<style>${PAGE_CSS}</style>${body.includes('<article>') ? '\n<link rel="stylesheet" media="(max-width: 768px)" href="../assets/daily-reading.css">' : ''}
+<style>${PAGE_CSS}</style>${body.includes('<article>') ? '\n<link rel="stylesheet" media="(max-width: 768px)" href="../assets/daily-reading.css">' : body.includes('class="archive"') ? '\n<link rel="stylesheet" media="(max-width: 768px)" href="../assets/daily-reading.css">\n<script defer src="../assets/archive-mobile.js"></script>' : ''}
 </head>
 <body>
 <div class="wrap">

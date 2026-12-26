@@ -531,7 +531,7 @@ async function loadDailyDate(date, options = {}) {
     if (request !== dailyRequest || activeTab !== 'daily') return;
     const data = result.data;
     renderSnapshot(data);
-    showDataStatus(result.stale ? `暂时无法连接，正在显示已保存的 ${data.date} 日报。可点击顶部刷新重试。` : data.date !== Station.beijingDate() && !date ? `最近一期：${data.date}；今日日报尚未发布。` : '');
+    showDataStatus(result.stale ? `暂时无法连接，正在显示已保存的 ${data.date} 日报。可点击顶部刷新重试。` : data.date !== Station.beijingDate() && !date ? (window.MobilePanels?.enabled() ? '今日暂未发布，显示最近一期。' : `最近一期：${data.date}；今日日报尚未发布。`) : '');
   } catch {
     if (request !== dailyRequest || activeTab !== 'daily') return;
     main.innerHTML = `<div class="empty-state"><h1>本期日报暂不可用</h1><p>${esc(date || '')}</p><button type="button" onclick="manualRefresh()">重新加载</button><p><a href="?tab=daily">查看最近一期</a> · <a href="daily/">日报存档</a></p></div>`;
@@ -1286,7 +1286,9 @@ async function switchTab(id, options = {}) {
       else if (id === 'timeline') renderModelTimeline(data);
       else renderFundingTimeline(data);
       if (result.stale) showDataStatus('暂时无法连接，正在显示上次保存的数据。');
+      else if (id === 'tools' && window.MobilePanels?.enabled()) showDataStatus(`收录 ${data.updatedAt || '未记录'} · 价格与可用性请核对官网`);
       else if (id === 'tools') showDataStatus(`工具资料收录于 ${data.updatedAt || '未记录'}，价格与可用性以官网为准。`);
+      else if (window.MobilePanels?.enabled()) showDataStatus(`档案维护 ${data.updatedAt || '未记录'} · 列表按事件日期排列`);
       else if (id === 'funding') showDataStatus(`档案更新于 ${data.updatedAt || '未记录'}，新增候选经核验后发布。`);
     }
     requestAnimationFrame(() => {
@@ -1638,7 +1640,9 @@ function renderTab(tab, items, feedErrors = [], aiHotData = null) {
 
 function feedSourceLine(feeds, extraClass = '') {
   const list = feeds || [];
-  const sourceText = '来源：' + list.map(feed => feed.name).join(' | ');
+  const sourceText = window.MobilePanels?.enabled()
+    ? '本页署名 ' + list.length + ' 个'
+    : '来源：' + list.map(feed => feed.name).join(' | ');
   const sourceItems = list.map(feed => `
     <div class="source-popover-item">
       <span class="source-popover-dot" style="background:${esc(feed.color || '#8b949e')}"></span>
@@ -1647,7 +1651,7 @@ function feedSourceLine(feeds, extraClass = '') {
   return `<div class="source-pills feed-source-line${extraClass ? ` ${extraClass}` : ''}">
     <span class="feed-source-text">${esc(sourceText)}</span>
     <details class="source-info">
-      <summary aria-label="查看全部数据源" title="查看全部数据源"><span aria-hidden="true">i</span></summary>
+      <summary aria-label="${window.MobilePanels?.enabled()?'查看署名来源和全站采集状态':'查看全部数据源'}" title="查看全部数据源"><span aria-hidden="true">i</span></summary>
       <div class="source-popover">
         <div class="source-popover-title">全部数据源 · ${list.length} 个</div>
         <div class="source-popover-list">${sourceItems}</div>
@@ -1701,7 +1705,7 @@ function renderFeaturedTimeline(items) {
                 <span class="src-dot" style="background:${item._feed?.color||'#8b949e'}"></span>
                 ${esc(item._feed?.name || '')}
                 <span>·</span>
-                ${item.datePrecision === 'day' ? esc(item.pubDate.slice(0, 10)) : timeAgo(item.pubDate)}${item.fromCache ? ' · 缓存' : ''}
+                ${feedTimestamp(item)}
                 <span class="badge badge-featured">精选</span>
               </div>
               <div class="feat-tl-title">${renderTitle(item)}</div>
@@ -1957,7 +1961,7 @@ function renderJobsContent(items, feedErrors) {
                 <span class="src-dot" style="background:${item._feed?.color||'#8b949e'};width:5px;height:5px;border-radius:50%;display:inline-block"></span>
                 ${esc(item._feed?.name || '')}
               </span>
-              <span>${item.datePrecision === 'day' ? esc(item.pubDate.slice(0, 10)) : timeAgo(item.pubDate)}${item.fromCache ? ' · 缓存' : ''}</span>
+              <span>${feedTimestamp(item)}</span>
               <span class="badge badge-job">招聘中</span>
             </div>
             ${desc ? `<div class="job-desc">${esc(desc)}</div>` : ''}
@@ -2109,7 +2113,7 @@ function renderJobs(items) {
           <span class="src-dot" style="background:${item._feed?.color||'#8b949e'};width:5px;height:5px;border-radius:50%;display:inline-block"></span>
           ${esc(item._feed?.name || '')}
         </span>
-        <span>${item.datePrecision === 'day' ? esc(item.pubDate.slice(0, 10)) : timeAgo(item.pubDate)}${item.fromCache ? ' · 缓存' : ''}</span>
+        <span>${feedTimestamp(item)}</span>
         <span class="badge badge-job">岗位</span>
       </div>
       <div class="job-desc">${strip(item.description || item.content || '').slice(0,300)}</div>
@@ -2140,7 +2144,7 @@ function featCardHtml(item) {
           <span class="src-dot" style="background:${item._feed?.color||'#8b949e'}"></span>
           ${esc(item._feed?.name || '')}
           <span>·</span>
-          ${item.datePrecision === 'day' ? esc(item.pubDate.slice(0, 10)) : timeAgo(item.pubDate)}${item.fromCache ? ' · 缓存' : ''}
+          ${feedTimestamp(item)}
           <span class="badge badge-featured">精选</span>
         </div>
         <div class="card-title">${renderTitle(item)}</div>
@@ -2179,7 +2183,7 @@ function cardHtml(item, badgeClass = '') {
           <span class="src-dot" style="background:${item._feed?.color||'#8b949e'}"></span>
           ${esc(item._feed?.name || '')}
           <span>·</span>
-          ${item.datePrecision === 'day' ? esc(item.pubDate.slice(0, 10)) : timeAgo(item.pubDate)}${item.fromCache ? ' · 缓存' : ''}
+          ${feedTimestamp(item)}
           ${badgeClass ? `<span class="badge ${badgeClass}">${badgeLabel(badgeClass)}</span>` : ''}
         </div>
         <div class="card-title">${renderTitle(item)}</div>
@@ -2316,6 +2320,17 @@ function strip(html) {
 
 function pad(n) { return String(n).padStart(2,'0'); }
 
+function feedTimestamp(item) {
+  let value;
+  if (item.datePrecision === 'day') value = esc(item.pubDate.slice(0,10));
+  else if (window.MobilePanels?.enabled() && Number.isFinite(Date.parse(item.pubDate))) {
+    const date = Station.beijingDate(item.pubDate);
+    const clock = new Intl.DateTimeFormat('zh-CN', {timeZone:'Asia/Shanghai',hour:'2-digit',minute:'2-digit',hour12:false});
+    value = (date === Station.beijingDate() ? '' : date.slice(5) + ' ') + clock.format(new Date(item.pubDate));
+  } else value = timeAgo(item.pubDate);
+  return value + (item.fromCache ? ' · 缓存' : '');
+}
+
 function timeAgo(dateStr) {
   if (!dateStr || !Number.isFinite(Date.parse(dateStr))) return '日期未标注';
   const diff = Date.now() - new Date(dateStr).getTime();
@@ -2451,14 +2466,6 @@ function prepareReadingRows() {
   if (!readingMedia.matches) return;
   const initial = [];
   for (const row of document.querySelectorAll('#main .dnp-row')) {
-    const time = row.querySelector('.dnp-time-label')?.textContent;
-    const source = row.querySelector('.card-source');
-    if (time && source && !source.querySelector('.reading-time')) {
-      const label = document.createElement('span');
-      label.className = 'reading-only reading-time';
-      label.textContent = '· ' + time;
-      source.append(label);
-    }
     const desc = row.querySelector('.card-desc:not(.card-desc-empty),.feat-tl-desc');
     if (!desc || desc.classList.contains('desktop-url')) continue;
     if (!row.querySelector('.summary-toggle')) {

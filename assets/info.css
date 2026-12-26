@@ -13,3 +13,8 @@ button { border:1px solid #d01922; background:white; color:#b81720; min-height:4
 .sources strong { display:block; }
 .actions { display:flex; flex-wrap:wrap; gap:16px; align-items:center; }
 code { overflow-wrap:anywhere; }
+@media (max-width:768px) {
+  main a { display:inline-flex; align-items:center; min-height:44px; min-width:44px; max-width:100%; overflow-wrap:anywhere; }
+  .sources li { padding-block:8px; }
+  .actions { gap:8px; }
+}

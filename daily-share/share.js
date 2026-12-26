@@ -4,6 +4,12 @@ const byId = id => document.getElementById(id);
 let snapshot, sections, imageBlob, shareText, shareURL;
 const hint = message => { byId('hint').textContent = message; };
 
+function storyTitle(item) {
+  if (!compact.matches || !/^https?:\/\/\S+$/i.test(item.title)) return item.title;
+  const url = Station.safeURL(item.title);
+  return '查看 ' + (item.sourceName || (url ? new URL(url).hostname : '来源')) + ' 原文 ↗';
+}
+
 async function initShare() {
   const requested = new URLSearchParams(location.search).get('date');
   if (requested && !Station.validDate(requested)) throw new Error('日期格式无效');
@@ -25,7 +31,7 @@ async function initShare() {
     String(index + 1).padStart(2, '0') + '</span><h2 class="section-title">' +
     Station.escapeHTML(section.title) + '</h2></div><ul class="story-list">' +
     section.items.map(item => '<li class="story"><span><a target="_blank" rel="noopener noreferrer" href="' +
-      Station.escapeHTML(Station.safeURL(item.sourceUrl)) + '">' + Station.escapeHTML(item.title) +
+      Station.escapeHTML(Station.safeURL(item.sourceUrl)) + '">' + Station.escapeHTML(storyTitle(item)) +
       '</a><span class="story-source">' + Station.escapeHTML(item.sourceName || '来源未标注') +
       '</span></span></li>').join('') + '</ul></section>').join('');
   if (result.stale) hint('网络暂不可用，展示已保存的本期日报。');
@@ -63,7 +69,7 @@ function renderPNG() {
     line(String(index + 1).padStart(2, '0') + '  ' + section.title, pad + 28, 18, '#d01922', 700, width - pad * 2 - 28);
     y += 8;
     for (const item of section.items) {
-      line(item.title, pad + 28, 18, '#111827', 600, width - pad * 2 - 28);
+      line(storyTitle(item), pad + 28, 18, '#111827', 600, width - pad * 2 - 28);
       line(item.sourceName || '来源未标注', pad + 28, 13, '#6b7280', 400, width - pad * 2 - 28);
       y += 12;
     }
@@ -99,6 +105,7 @@ function arrangeShare() {
     dock.append(status, save, share);
     copy.hidden = false;
     save.textContent = '保存长图';
+    copy.textContent = '复制日报文案';
     share.textContent = navigator.share ? '系统分享' : '复制链接';
     dockSize.observe(dock);
   } else if (dock.isConnected) {
@@ -108,12 +115,20 @@ function arrangeShare() {
     actions.after(status);
     copy.hidden = false;
     save.textContent = '下载长图 PNG';
+    copy.textContent = '复制分享文案';
     share.textContent = '系统分享';
     dock.remove();
     document.documentElement.style.removeProperty('--dock');
   }
 }
-compact.addEventListener('change', arrangeShare);
+compact.addEventListener('change', () => {
+  arrangeShare();
+  if (!sections) return;
+  const items = sections.flatMap(section => section.items);
+  document.querySelectorAll('.story a').forEach((link,i) => { link.textContent = storyTitle(items[i]); });
+  imageBlob = null;
+  renderPNG().then(blob => { imageBlob = blob; });
+});
 arrangeShare();
 
 async function copyLink() {

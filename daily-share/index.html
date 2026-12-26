@@ -332,12 +332,16 @@
       .shell { grid-template-columns:minmax(0,1fr); padding-bottom:calc(var(--dock, 96px) + 18px); }
       .poster, .panel, .timeline, .story, .story > span { min-width:0; overflow-wrap:anywhere; }
       .meta-row { flex-wrap:wrap; }
-      .actions { display:block; }
+      .actions { display:grid; gap:8px; }
+      .actions .btn { min-height:44px; font-size:14px; }
+      .actions .share-dock .btn { min-height:48px; }
+      .story a { display:inline-flex; align-items:center; min-height:44px; max-width:100%; }
+      .story-source,.hint,.meta-row,.panel p { color:#485568; }
       .actions .btn { width:100%; min-width:0; padding:6px; white-space:normal; }
       .share-dock {
         position:fixed; bottom:0; left:0; right:0; z-index:10; display:grid;
         grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; background:#fff;
-        padding:10px max(12px, env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+        padding:12px max(12px, env(safe-area-inset-right)) calc(12px + env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
         border-top:1px solid var(--line); box-shadow:0 -6px 20px #121c300a;
       }
       .share-dock .hint { grid-column:1/-1; overflow-wrap:anywhere; margin:0; }
