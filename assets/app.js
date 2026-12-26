@@ -404,7 +404,7 @@ function initArchive(force = false) {
     archiveList = data.slice().sort((a, b) => b.date.localeCompare(a.date));
     data.forEach(e => STATIC_DAILY_DATES.add(e.date));
     renderArchivePanel();
-  }).catch(() => { archiveList = null; });
+  }).catch(() => { archiveList = null; if (window.MobilePanels?.enabled()) renderArchivePanel(); });
 }
 
 function renderArchiveInCol() {
@@ -416,9 +416,14 @@ function renderArchiveInCol() {
 
 function renderArchivePanel() {
   const panel = document.getElementById('archiveCol') || document.getElementById('archivePanel');
-  if (!archiveList?.length || !panel) return;
+  if (!panel) return;
+  if (!archiveList?.length) {
+    if (window.MobilePanels?.enabled()) panel.innerHTML = archiveList ? '正在读取期号…' : '<a href="daily/">查看日报存档</a><button onclick="initArchive(true)">重试</button>';
+    return;
+  }
 
   const activeDate = archiveActiveDate || archiveList[0]?.date;
+  if (window.MobilePanels?.enabled()) return MobilePanels.archive(panel, activeDate);
   const thisYear = String(new Date().getFullYear());
 
   // 扁平单行结构：月份小徽标 + 日期块，全部日期在一条横向滚动条里，PC/移动统一
@@ -501,7 +506,10 @@ async function loadDailyDate(date, options = {}) {
   if (options.force) initArchive(true);
   const request = ++dailyRequest;
   if (date && !Station.validDate(date)) date = 'invalid';
-  if (options.history !== false) updateRoute({tab:'daily', date});
+  if (options.history !== false) {
+    if (window.MobilePanels?.enabled()) MobilePanels.rememberDate();
+    updateRoute({tab:'daily', date});
+  }
   const main = document.getElementById('main');
   main.setAttribute('aria-busy', 'true');
   showDataStatus('正在检查日报…');
@@ -527,9 +535,17 @@ async function loadDailyDate(date, options = {}) {
   } catch {
     if (request !== dailyRequest || activeTab !== 'daily') return;
     main.innerHTML = `<div class="empty-state"><h1>本期日报暂不可用</h1><p>${esc(date || '')}</p><button type="button" onclick="manualRefresh()">重新加载</button><p><a href="?tab=daily">查看最近一期</a> · <a href="daily/">日报存档</a></p></div>`;
-    showDataStatus('未找到日期一致的有效日报，请稍后重试。');
+    if (window.MobilePanels?.enabled()) {
+      const missing = date && archiveList?.length && !archiveList.some(item => item.date === date);
+      if (missing) main.querySelector('h1').textContent = '该日期暂无已收录日报';
+      main.querySelector('.empty-state button').onclick = () => loadDailyDate(date, {force:true,history:false});
+      showDataStatus(missing ? '请选择已收录的日期或查看最新一期。' : '未找到日期一致的有效日报，请稍后重试。');
+    } else showDataStatus('未找到日期一致的有效日报，请稍后重试。');
   } finally {
-    if (request === dailyRequest && activeTab === 'daily') main.removeAttribute('aria-busy');
+    if (request === dailyRequest && activeTab === 'daily') {
+      main.removeAttribute('aria-busy');
+      if (window.MobilePanels?.enabled() && options.history !== false) MobilePanels.dateChanged();
+    }
   }
 }
 
@@ -658,7 +674,8 @@ function restoreRoute() {
   allCatFilter = ['all','ai-products','design','video'].includes(params.get('category')) ? params.get('category') : 'all';
   allSrcFilter = params.get('source') === 'official' ? 'official' : 'all';
   toolFil = {cat:params.get('toolCategory') || 'all', region:['国产','海外'].includes(params.get('region')) ? params.get('region') : 'all', free:params.get('free') === '1'};
-  switchTab(TABS.some(t => t.id === tab && !t.hidden) ? tab : DEFAULT_TAB, {history:false});
+  const restored = switchTab(TABS.some(t => t.id === tab && !t.hidden) ? tab : DEFAULT_TAB, {history:false});
+  if (window.MobilePanels?.enabled() && tab === 'daily') MobilePanels.restoreDate(restored);
 }
 
 // ── Navigation ────────────────────────────────────────
@@ -1120,6 +1137,7 @@ function filterToolsRun() {
     if (shown) anyShown = true;
   });
   const empty = document.getElementById('toolEmpty');
+  if (window.MobilePanels?.enabled()) MobilePanels.toolControls(q, anyShown);
   if (empty) empty.style.display = anyShown ? 'none' : '';
 }
 
@@ -1219,7 +1237,10 @@ async function switchTab(id, options = {}) {
   const request = ++viewRequest;
   ++dailyRequest;
   closeMobMore();
-  if (options.history !== false) updateRoute({tab:id, date:id === 'daily' ? archiveActiveDate : null});
+  if (options.history !== false) {
+    const keepRequested = window.MobilePanels?.enabled() && previousTab === 'daily' && options.force;
+    updateRoute({tab:id, date:id === 'daily' ? (keepRequested ? new URL(location.href).searchParams.get('date') : archiveActiveDate) : null});
+  }
   showDataStatus();
   renderNav();
   if (previousTab !== id || !main.querySelector('.card,.tl-card,.tool-card')) {
@@ -1612,6 +1633,7 @@ function renderTab(tab, items, feedErrors = [], aiHotData = null) {
     ${kwInline}
     ${catPillsHtml}
     ${tab.id === 'all' ? `<div id="allListWrap">${content}</div>` : content}`;
+  if (tab.id === 'all' && window.MobilePanels?.enabled()) MobilePanels.newsControls(displayItems.length);
 }
 
 function feedSourceLine(feeds, extraClass = '') {
@@ -2021,7 +2043,9 @@ function filterAllItems(items) {
   const isOfficial = i => i.official === true || i._feed?.official === true;
   const isVideo = i => i.category === 'video' || i._aiCat === 'video'
     || /youtube\.com/.test(i._feed?.url || '') || /youtube\.com/.test(i.link || '');
+  const term = window.MobilePanels?.enabled() ? MobilePanels.searchTerm() : '';
   return items.filter(i => {
+    if (term && ![i.title, i.titleOriginal, i.description, i._feed?.name].join(' ').toLowerCase().includes(term)) return false;
     const srcOk = allSrcFilter === 'all' || (allSrcFilter === 'official' && isOfficial(i));
     let catOk = true;
     if (allCatFilter === 'video') catOk = isVideo(i);
@@ -2055,6 +2079,7 @@ function refilterAll() {
     const label = (allCatFilter !== 'all' || allSrcFilter !== 'all') ? `${displayItems.length} / ${cached.items.length} 条` : `${cached.items.length} 条`;
     meta.textContent = `${label} · 数据更新 ${Station.formatUpdated(cached.updated)}`;
   }
+  if (window.MobilePanels?.enabled()) MobilePanels.newsControls(displayItems.length);
   applyReadState();
 }
 

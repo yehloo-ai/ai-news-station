@@ -1,0 +1,103 @@
+/* Loaded at phone widths only. Keep the panel body as the sole scroll area. */
+html:has(.phone-panel[open]), body:has(.phone-panel[open]) { overflow:hidden; }
+.phone-panel {
+  width:min(100%,560px); max-width:100%; max-height:88vh; max-height:88dvh;
+  border:0; border-radius:20px 20px 0 0; margin:auto auto 0; padding:0;
+  color:var(--text); background:var(--card-bg); overflow:hidden; overflow-wrap:anywhere;
+  box-shadow:0 -6px 30px #0f172a14;
+}
+.phone-panel::backdrop { background:#11182766; }
+.phone-panel[open], .phone-panel form { display:flex; flex-direction:column; min-height:0; }
+.phone-panel header, .phone-panel footer, .month-nav, .recent-days, .health-summary div {
+  display:flex; align-items:center; justify-content:space-between; gap:6px; flex-wrap:wrap;
+}
+.phone-panel header, .phone-panel footer { padding:8px 16px; flex:none; border-bottom:1px solid var(--border); }
+.phone-panel h2 { font-size:18px; line-height:1.4; }
+.panel-body { min-height:0; overflow-y:auto; overscroll-behavior:contain; padding:12px 16px; font-size:14px; }
+.phone-panel footer { border-top:1px solid var(--border); }
+.phone-panel > .panel-body, .phone-panel footer { padding-bottom:calc(16px + env(safe-area-inset-bottom)); }
+:where(.phone-panel,.daily-archive-col,.applied,#toolEmpty,#allListWrap .empty-state) button,
+.more-filter, .phone-panel select, .phone-panel a, .daily-archive-col a {
+  min-height:44px; border:none; border-radius:10px; padding:6px 10px; color:var(--text);
+  background:var(--bg); font:inherit; font-size:14px; font-weight:600; cursor:pointer;
+  white-space:normal; overflow-wrap:anywhere; max-width:100%; min-width:0;
+}
+.phone-panel a, .daily-archive-col a { display:flex; align-items:center; color:var(--accent); background:none; padding-inline:0; }
+.phone-panel header button, .phone-panel button.confirm, .more-filter { color:var(--accent); background:var(--accent-muted); }
+.phone-panel footer button { flex:1; }
+.phone-panel button.confirm, .days button[aria-pressed=true] { background:var(--accent); color:white; }
+.phone-panel fieldset { min-width:0; border:none; display:flex; gap:6px; flex-wrap:wrap; margin:0 0 14px; padding:0; }
+.phone-panel legend { font-weight:700; padding-bottom:8px; }
+.phone-panel label { position:relative; min-width:0; cursor:pointer; }
+.phone-panel input[type=radio] { position:absolute; width:1px; height:1px; opacity:0; }
+.phone-panel label span, .free-option { display:flex; align-items:center; gap:8px; min-height:44px; background:var(--bg); border-radius:10px; padding:6px 12px; }
+.phone-panel input:checked + span { background:var(--accent-muted); color:var(--accent); font-weight:700; box-shadow:inset 0 0 0 1px currentColor; }
+.phone-panel input:focus-visible + span { outline:2px solid #185fa5; }
+.phone-panel input { accent-color:var(--accent); }
+.phone-panel summary { padding:12px 0; min-height:48px; font-weight:700; cursor:pointer; }
+.phone-panel details { border-bottom:1px solid var(--border); }
+.phone-panel ul { list-style:none; }
+.phone-panel li { padding:6px 0; }
+.phone-panel small, .phone-panel p { display:block; font-size:13px; color:var(--muted); line-height:1.6; margin:4px 0 10px; }
+.health-summary strong { padding:8px; border-radius:8px; background:var(--bg); flex:auto; text-align:center; }
+.health-summary strong:first-child { color:var(--accent); background:var(--accent-muted); }
+.health-summary strong:last-child { color:#137350; }
+.source-info summary span { font-size:0; border:none; background:transparent; width:auto; }
+.source-info summary span::before { content:"来源"; font-size:12px; color:var(--accent); white-space:nowrap; }
+.daily-archive-col { display:flex; flex-wrap:wrap; justify-content:space-between; gap:3px; height:auto; padding:0 10px; overflow:visible; }
+.daily-archive-col button { padding:4px 7px; background:none; font-size:13px; min-width:44px; }
+.daily-archive-col #calendarBtn { flex:1; background:var(--bg); }
+.daily-archive-col button:disabled, .phone-panel button:disabled { color:#858c98; background:none; cursor:default; }
+.month-nav { margin:16px 0 8px; }
+.month-nav button { min-width:44px; font-size:21px; }
+.month-nav select { font-size:16px; text-align:center; }
+.days { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:4px 2px; text-align:center; }
+.days span { color:var(--muted); }
+.days button { font-size:14px; padding:0; }
+.recent-days button { color:var(--accent); flex:auto; }
+.main:has(#newsSearch) .source-and-language { float:right; margin-left:4px; gap:0; }
+.main:has(#newsSearch) .source-and-language .feed-source-text { display:none; }
+#newsSearch,.tool-search input { width:100%; min-width:0; font-size:16px; height:44px; border-radius:12px; border:1px solid var(--border); background:white; }
+#newsSearch { display:block; width:calc(100% - 120px); padding:0 10px; margin:4px 0; }
+#newsSearch:focus { outline:2px solid var(--accent); outline-offset:-2px; }
+.main:has(#newsSearch) .cat-filter-bar { clear:both; float:none; margin:0; justify-content:space-between; gap:4px; }
+.cat-filter-bar:has(.more-filter) .seg-field:first-child, .tool-controls:has(.more-filter) :is(.tool-filter,.tool-sub-label,.tool-sub-sep,[data-region]) { display:none; }
+.cat-filter-bar:has(.more-filter) .seg-field { flex:1 1 auto; }
+.cat-filter-bar:has(.more-filter) .seg { width:100%; border-radius:14px; }
+.cat-filter-bar:has(.more-filter) .seg-opt { border-radius:12px; }
+#newsSearch ~ #allListWrap .tl-group:first-child .tl-date-divider { min-height:0; margin:5px 0; }
+.applied { display:flex; flex-wrap:wrap; gap:5px; }
+.applied button { font-size:13px; padding:5px 8px; background:#fff; }
+.applied button:last-child { color:var(--accent); background:none; }
+.tool-controls:has(.more-filter) { display:flex; flex-direction:row; flex-wrap:wrap; gap:6px; margin-bottom:10px; }
+.tool-controls .tool-search { order:0; width:100%; margin:0; }
+.tool-controls .tool-subfilter { display:block; order:1; margin:0; }
+.tool-controls .more-filter { order:2; }
+.tool-controls .applied { order:3; flex-basis:100%; }
+.tool-controls #toolFreeChip { min-height:44px; font-size:14px; }
+.tool-controls #toolSearch { height:44px; }
+.tool-controls .applied:empty { display:none; }
+#toolEmpty button, #allListWrap .empty-state button { color:var(--accent); background:white; margin-top:10px; }
+#toolSections, .tool-cat-title, .tool-card { min-width:0; overflow-wrap:anywhere; }
+
+
+/* Keep the first group label alongside short filters; wrap when text grows. */
+.main:has(#newsSearch) .cat-filter-bar { float:left; width:calc(100% - 86px); min-width:min(100%, 17rem); margin:0 6px 6px 0; }
+#newsSearch ~ #allListWrap .tl-group:first-child .tl-date-divider { min-height:48px; margin:0 0 6px; }
+.main:has(#newsSearch) .applied { clear:both; }
+.main:has(#newsSearch) .applied:empty { display:none; }
+.main:has(#newsSearch) .applied:not(:empty) ~ #allListWrap .tl-group:first-child .tl-date-divider { min-height:0; margin-top:6px; }
+.main:has(#newsSearch) .cat-filter-bar .seg-field { flex:1 1 0; }
+.main:has(#newsSearch) .seg .seg-opt { padding-inline:4px; }
+.daily-archive-col button:disabled { opacity:.65; }
+.daily-archive-col #calendarBtn { color:var(--accent); background:var(--accent-muted); }
+.daily-source-mobile .source-info summary { height:38px; }
+@media (max-width:374px) {
+  .main:has(#newsSearch) .cat-filter-bar { float:none; width:100%; }
+  #newsSearch ~ #allListWrap .tl-group:first-child .tl-date-divider { min-height:0; }
+}
+
+#dataStatus a { display:inline-block; position:relative; }
+#dataStatus a::after { content:""; position:absolute; inset:-5px -4px; }
+.phone-panel :focus-visible { outline-offset:-2px; }
+.phone-panel fieldset input:focus-visible + span { outline-offset:-2px; }
