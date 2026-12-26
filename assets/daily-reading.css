@@ -11,3 +11,13 @@ article p { font-size: 14px; line-height: 1.6; }
 .mobile-reading[hidden] { display: block; }
 details.mobile-reading { font-size: 14px; }
 details.mobile-reading summary { cursor: pointer; color: #b71924; padding-block: 5px; }
+.wrap a,.wrap details.mobile-reading summary { min-height:44px; min-width:44px; display:inline-flex; align-items:center; max-width:100%; overflow-wrap:anywhere; }
+.wrap ul.archive .count { color:#485568; }
+.wrap :is(.src,.sub,.top,footer,.count,footer a) { color:#485568; }
+.wrap .top,.wrap .nav { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+.wrap :is(.top,.nav,.sub,footer) a { color:#ac1420; }
+.wrap ul.archive a { display:flex; flex-wrap:wrap; gap:8px; }
+.wrap .archive-jump { display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-bottom:12px; }
+.archive-jump select,.archive-jump button { min-height:44px; max-width:100%; padding:4px 12px; font:inherit; color:#99212a; border:1px solid #ccd2da; border-radius:10px; background:white; }
+.archive a:focus-visible,.wrap a:focus-visible { outline:2px solid #15518f; }
+.archive-jump select { appearance:none; height:44px; padding-right:32px; background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='12'%3E%3Cpath d='M3 3l5 5 5-5' fill='none' stroke='%23344155' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 8px center; }

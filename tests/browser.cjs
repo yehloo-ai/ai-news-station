@@ -42,7 +42,7 @@ async function switchAndWait(page, id) {
 async function run(browserType,name,options,base) {
   const browser=await browserType.launch({headless:true});
   try {
-    const context=await browser.newContext({...options,timezoneId:'Asia/Shanghai'});
+    const context=await browser.newContext({...options,hasTouch:!!options.isMobile,timezoneId:'Asia/Shanghai'});
     await context.addInitScript(()=>localStorage.setItem('ai_station_analytics','off'));
     await context.route('**/*',route=>new URL(route.request().url()).origin===new URL(base).origin ? route.continue() : route.abort());
     const page=await context.newPage(),errors=[],requests=[];
@@ -50,7 +50,19 @@ async function run(browserType,name,options,base) {
     await page.goto(base);await page.locator('.dnp-row').first().waitFor();
     await checkLayout(page,name+'-daily');
     const edition=JSON.parse(fs.readFileSync(path.join(root,'data/daily-latest.json'),'utf8'));
-    assert((await page.locator('.dnp-dateline').innerText()).includes(String(Number(edition.date.slice(5,7)))));
+    if (options.isMobile) {
+      assert((await page.locator('#calendarBtn').innerText()).includes(edition.date.replaceAll('-', '/')));
+      const bar = await page.locator('#mobileNav').boundingBox();
+      assert(bar.height >= 60);
+      // Tap the top edge, where mobile hit adjustment can otherwise open a story.
+      const second = await page.locator('.mob-tab-btn').nth(1).boundingBox();
+      await page.touchscreen.tap(second.x + second.width - 2,bar.y + 3);
+      await page.locator('.feat-tl-card').first().waitFor();
+      await page.locator('.mob-tab-btn').first().tap();
+      await page.locator('#calendarBtn').waitFor();
+    } else {
+      assert((await page.locator('.dnp-dateline').innerText()).includes(String(Number(edition.date.slice(5,7)))));
+    }
     assert.equal(await page.locator('.dnp-row').count(),edition.sections.reduce((n,s)=>n+s.items.length,0));
     for (const id of ['featured','all','timeline','funding','tools']) {
       await switchAndWait(page, id);
@@ -79,6 +91,19 @@ async function run(browserType,name,options,base) {
           await page.screenshot({path:path.join(output,name+'-featured-translated.png')});
         }
       }
+    }
+    if (options.isMobile) {
+      const search = await page.locator('#toolSearch').boundingBox();
+      const free = await page.locator('#toolFreeChip').boundingBox();
+      assert(Math.abs(search.y - free.y) < 2);
+      await page.locator('.more-filter').click();
+      assert(await page.locator('dialog select').evaluateAll(nodes=>nodes.length===2 && nodes.every(n=>n.getBoundingClientRect().height>=44)));
+      await page.locator('dialog select[name=cat]').selectOption({index:1});
+      await page.locator('dialog select[name=source]').selectOption('海外');
+      await page.locator('dialog .confirm').click();
+      assert(await page.locator('.tool-card:visible').count() > 0);
+      assert(await page.locator('.tool-card:visible').evaluateAll(cards=>cards.every(card=>card.dataset.region==='海外')));
+      await page.locator('.applied button').last().click();
     }
     await page.locator('#toolSearch').fill('Claude');
     await page.reload();await page.locator('#toolSearch').waitFor();
@@ -119,6 +144,7 @@ async function run(browserType,name,options,base) {
       const hit=await page.locator('#backToTop').evaluate(e=>{const r=e.getBoundingClientRect();const target=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2);return {rect:r.toJSON(),hit:target?.outerHTML.slice(0,400),viewport:{width:innerWidth,height:innerHeight,visualWidth:visualViewport?.width,visualHeight:visualViewport?.height},top:scrollY};});
       results.push({label:name+'-back-to-top-hit',...hit});
       await page.screenshot({path:path.join(output,name+'-bottom.png')});
+      assert(await page.locator('.mobile-header #backToTop').isVisible());
       await page.locator('#backToTop').click();
       await page.waitForFunction(()=>scrollY===0);
     }

@@ -1,0 +1,29 @@
+/* Shared only by standalone mobile catalogues. */
+.wrap { overflow-wrap:anywhere; padding:12px 16px 48px; }
+.wrap a,.wrap button,.wrap select,.wrap input { display:inline-flex; box-sizing:border-box; align-items:center; min-height:44px; min-width:44px; max-width:100%; white-space:normal; }
+.wrap :is(.src,.sub,.top,footer,.tl-time-n,.year-count,.cn,.by,.empty,.tag,.meta span,.minor-desc,.sub-label,footer a) { color:#485568; }
+.wrap :is(.top,.src,.sub,footer) a,.wrap .host { color:#a81723; }
+.wrap .tl-row,.wrap .year-node { grid-template-columns:4em minmax(0,1fr); }
+.wrap .tl-list::after { left:2em; }
+.wrap .year-node h2,.wrap .thead,.wrap .tfoot { flex-wrap:wrap; }
+.wrap .price.free { color:#11633d; }
+.wrap .price.trial { color:#854000; }
+.wrap :is(.price,.meta span,.tag,.host,.by) { font-size:12px; }
+.wrap .logo { width:2.6em; height:2.6em; white-space:nowrap; background:#344966 !important; }
+.wrap .thead-main { flex:1 1 6em; }
+.wrap .tool p { font-size:14px; }
+.wrap .search { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:8px; }
+.search input#q { flex:1 1 7em; min-width:min(100%,7em); }
+.wrap .search::before { top:22px; }
+.wrap .search button { padding:4px 8px; color:#344155; background:#e7ebf1; border:solid transparent; border-width:4px 0; background-clip:padding-box; border-radius:12px; font-size:14px; font-weight:600; }
+.wrap .search button:is(.on,[aria-expanded=true]) { color:white; background-color:#b61926; }
+.catalog-selects { display:grid; gap:8px; margin-bottom:16px; }
+.catalog-selects label { display:grid; grid-template-columns:auto minmax(0,1fr); gap:12px; align-items:center; }
+.catalog-selects select { appearance:none; height:44px; background:white; border:1px solid #ccd2da; border-radius:10px; font-size:16px; padding-inline:12px; color:#182333; }
+.catalog-selects[hidden],.wrap:has(.catalog-selects) :is(.catnav,.subfilter) { display:none; }
+.wrap article :is(.cat,.mile-tag,.impact) { color:#344155 !important; }
+
+.wrap:has(.catalog-selects) { container-type:inline-size; }
+@container (max-width:16em) {
+  .search input#q { flex-basis:100%; }
+}

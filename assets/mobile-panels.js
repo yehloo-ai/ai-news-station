@@ -49,7 +49,7 @@ window.MobilePanels = (() => {
     const latest = archiveList[0].date;
     const adjacent = (label, entry) => `<button ${entry ? `data-date="${entry.date}" aria-label="${label} ${entry.date}"` : 'disabled'}>${label}</button>`;
     panel.innerHTML = `${adjacent('上期', archiveList.find(entry=>entry.date<date))}
-      <button id="calendarBtn" aria-haspopup="dialog">${date.slice(5).replace('-', '/')} 日历 ▾</button>
+      <button id="calendarBtn" aria-label="选择日报日期 ${date}" aria-haspopup="dialog">${date.replaceAll('-', '/')} ▾</button>
       ${adjacent('下期', index >= 0 ? archiveList[index - 1] : archiveList.filter(entry=>entry.date>date).pop())}
       <button data-date="${latest}" ${latest === date ? 'disabled' : ''}>${latest === Station.beijingDate() ? '今天' : '最新'}</button>`;
     panel.onclick = event => {
@@ -120,28 +120,29 @@ window.MobilePanels = (() => {
   }
 
   function advanced(trigger, tools) {
-    const categories = tools ? [{val:'all',label:'全部'}, ...cache.tools.data.categories.map(c=>({val:c.id,label:c.name}))] : CAT_PILLS;
+    const categories = tools && [{val:'all',label:'全部'}, ...cache.tools.data.categories.map(c=>({val:c.id,label:c.name}))];
     const regions = ['all','国产','海外'].map(val => ({val,label:val==='all'?'全部':val}));
+    const select = (label, name, choices, value) => `<label class="filter-select">${label}
+      <select name="${name}">${choices.map(c => `<option value="${esc(c.val)}" ${c.val===value?'selected':''}>${esc(c.label)}</option>`).join('')}</select></label>`;
+    const fields = tools
+      ? select('类型','cat',categories,toolFil.cat) + select('地区','source',regions,toolFil.region)
+      : `<fieldset><legend>来源</legend>${options(SRC_PILLS,allSrcFilter,'source')}</fieldset>`;
     const dialog = open(trigger, tools ? '筛选工具' : '筛选动态', `<form>
-      <div class="panel-body"><fieldset><legend>${tools?'类型':'分类'}</legend>
-      ${options(categories,tools?toolFil.cat:allCatFilter,'cat')}</fieldset>
-      <fieldset><legend>${tools?'地区':'来源'}</legend>${options(tools?regions:SRC_PILLS,tools?toolFil.region:allSrcFilter,'source')}</fieldset>
-      ${tools?`<label class="free-option"><input type="checkbox" name="free" ${toolFil.free?'checked':''}>仅看免费</label>`:''}</div>
+      <div class="panel-body">${fields}</div>
       <footer><button type="button">重置条件</button><button class="confirm">应用筛选</button></footer></form>`);
     const form = dialog.querySelector('form');
     form.querySelector('footer button').onclick = () => {
-      form.elements.cat.value = 'all';
+      if (tools) form.elements.cat.value = 'all';
       form.elements.source.value = 'all';
-      if (tools) form.elements.free.checked = false;
     };
     form.onsubmit = event => {
       event.preventDefault();
       const data = new FormData(form);
       dialog.close();
       if (tools) {
-        toolFil = {cat:data.get('cat'),region:data.get('source'),free:data.has('free')};
+        toolFil = {cat:data.get('cat'),region:data.get('source'),free:toolFil.free};
         filterToolsRun();
-      } else setNews(data.get('cat'),data.get('source'));
+      } else setNews(allCatFilter,data.get('source'));
     };
   }
 
@@ -154,7 +155,7 @@ window.MobilePanels = (() => {
     refilterAll();
   }
 
-  function selected(container, filters, clear) {
+  function selected(container, filters, clear, showClear) {
     container.replaceChildren();
     for (const [label, remove] of filters) {
       const button = document.createElement('button');
@@ -166,7 +167,7 @@ window.MobilePanels = (() => {
       };
       container.append(button);
     }
-    if (filters.length) {
+    if (showClear && filters.length) {
       const reset = document.createElement('button');
       reset.textContent = '清空';
       reset.onclick = clear;
@@ -178,10 +179,13 @@ window.MobilePanels = (() => {
     const controls = get('.tool-controls');
     if (!controls) return;
     if (!controls.querySelector('.more-filter')) {
+      get('#toolSearch').placeholder = '搜索工具';
+      get('#toolFreeChip').textContent = '免费';
+      get('#toolFreeChip').setAttribute('aria-label','仅看完全免费工具');
       get('#toolSearch').onkeydown = event => {
         if (event.key === 'Enter' && !event.isComposing) event.target.blur();
       };
-      controls.insertAdjacentHTML('beforeend','<button class="more-filter" aria-haspopup="dialog">更多筛选</button><div class="applied"></div>');
+      controls.insertAdjacentHTML('beforeend','<button class="more-filter" aria-haspopup="dialog">筛选</button><div class="applied"></div>');
       const button = controls.querySelector('.more-filter');
       button.onclick = () => advanced(button,true);
     }
@@ -196,10 +200,9 @@ window.MobilePanels = (() => {
     if (q) filters.push([q,()=>{field.value='';filterToolsRun();}]);
     if (toolFil.cat!=='all') filters.push([cache.tools.data.categories.find(c=>c.id===toolFil.cat)?.name,()=>filterToolsCat('all')]);
     if (toolFil.region!=='all') filters.push([toolFil.region,()=>filterToolsRegion('all')]);
-    if (toolFil.free) filters.push(['仅看免费',filterToolsFree]);
-    selected(controls.querySelector('.applied'),filters,clear);
+    selected(controls.querySelector('.applied'),filters,clear,shown);
     if (!shown) {
-      get('#toolEmpty').innerHTML = '<p>没有匹配的工具</p><button>清空搜索和筛选</button>';
+      get('#toolEmpty').innerHTML = '<p>没有匹配的工具</p>' + (toolFil.free ? '<p>仅显示完全免费工具，不含免费额度。</p>' : '') + '<button>清空搜索和筛选</button>';
       get('#toolEmpty button').onclick = clear;
     }
   }
@@ -230,7 +233,7 @@ window.MobilePanels = (() => {
     if (searchTerm()) filters.push([searchTerm(),()=>{clearSearch();refilterAll();}]);
     if (allCatFilter!=='all') filters.push([CAT_PILLS.find(c=>c.val===allCatFilter).label,()=>switchAllCat('all')]);
     if (allSrcFilter!=='all') filters.push(['官方',()=>switchAllSrc('all')]);
-    selected(get('.applied'),filters,clear);
+    selected(get('.applied'),filters,clear,count);
     if (!count && filters.length) {
       const wrap = get('#allListWrap');
       wrap.innerHTML = '<div role="status" class="empty-state"><p>没有匹配的动态</p><button>清空搜索和筛选</button></div>';
@@ -243,8 +246,8 @@ window.MobilePanels = (() => {
     const names = [...(line?.querySelectorAll('.source-popover-item') || [])].map(node => node.textContent.trim());
     const dialog = open(trigger, '来源与采集状态', `<div class="panel-body">
       <div class="health-summary" role="status">正在读取采集记录…</div>
-      <p>采集入口是全站检查的订阅或网页。内容来源是当前频道的署名，两者数量可能不同。</p>
-      <details><summary>内容来源 · ${names.length} 个</summary>
+      <p>上方统计全站订阅和网页入口。下方署名只统计当前频道，同一署名可对应多个入口。</p>
+      <details><summary>本页署名来源 · ${names.length} 个</summary>
       <ul>${names.map(name=>`<li>${esc(name)}</li>`).join('')}</ul></details>
       <div class="health-list"></div><a href="about/#sources">来源说明与纠错 ↗</a></div>`);
     const summary = dialog.querySelector('.health-summary');
@@ -280,9 +283,17 @@ window.MobilePanels = (() => {
     sources(trigger);
   }, true);
   window.addEventListener('popstate', () => panel?.close('navigate'));
+  // Keep the return control in the sticky header, outside the reading surface.
+  function placeReturn() {
+    const button = get('#backToTop');
+    if (enabled()) get('.mobile-refresh-btn').before(button);
+    else if (button.closest('.mobile-header')) get('#mobileNav').before(button);
+  }
+  placeReturn();
   media.addEventListener('change', () => {
+    placeReturn();
     panel?.close();
-    if (['all','tools','daily'].includes(activeTab)) switchTab(activeTab,{history:false});
+    if (['all','tools','daily','timeline','funding','featured'].includes(activeTab)) switchTab(activeTab,{history:false});
   });
   return {enabled,archive,searchTerm,newsControls,toolControls,rememberDate,restoreDate,dateChanged};
 })();

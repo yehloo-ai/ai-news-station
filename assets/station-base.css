@@ -239,7 +239,7 @@
       transition: border-color 0.12s;
       position: relative;
     }
-    .tl-card:hover { border-color: var(--accent-border, rgba(208,25,34,0.35)); }
+    @media (min-width:769px) { .tl-card:hover { border-color: var(--accent-border, rgba(208,25,34,0.35)); } }
     /* 模态色载体：每张卡挂 .m-xxx，供分类胶囊/强调色条/影响判断行取色 */
     .m-lang    { --m:#185FA5; --mb:#E6F1FB; --mbd:#9FC3EA; }
     .m-video   { --m:#B4610F; --mb:#FAEEDA; --mbd:#EAC07A; }

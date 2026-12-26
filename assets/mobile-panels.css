@@ -89,9 +89,7 @@ html:has(.phone-panel[open]), body:has(.phone-panel[open]) { overflow:hidden; }
 .main:has(#newsSearch) .applied:not(:empty) ~ #allListWrap .tl-group:first-child .tl-date-divider { min-height:0; margin-top:6px; }
 .main:has(#newsSearch) .cat-filter-bar .seg-field { flex:1 1 0; }
 .main:has(#newsSearch) .seg .seg-opt { padding-inline:4px; }
-.daily-archive-col button:disabled { opacity:.65; }
 .daily-archive-col #calendarBtn { color:var(--accent); background:var(--accent-muted); }
-.daily-source-mobile .source-info summary { height:38px; }
 @media (max-width:374px) {
   .main:has(#newsSearch) .cat-filter-bar { float:none; width:100%; }
   #newsSearch ~ #allListWrap .tl-group:first-child .tl-date-divider { min-height:0; }
@@ -101,3 +99,110 @@ html:has(.phone-panel[open]), body:has(.phone-panel[open]) { overflow:hidden; }
 #dataStatus a::after { content:""; position:absolute; inset:-5px -4px; }
 .phone-panel :focus-visible { outline-offset:-2px; }
 .phone-panel fieldset input:focus-visible + span { outline-offset:-2px; }
+
+/* Mobile reading and controls. This sheet is media-gated in index.html. */
+:root { --muted:#485568; --accent:#b61926; --green:#12633d; --yellow:#894400; }
+html { scroll-padding-block:64px calc(88px + env(safe-area-inset-bottom)); }
+.mobile-header { padding:0 12px; gap:4px; }
+.mobile-header .mobile-refresh-btn,.mobile-header .back-to-top {
+  flex:none; width:44px; height:44px; display:flex; align-items:center; justify-content:center;
+}
+.mobile-header .back-to-top { position:static; box-shadow:none; transform:none; border:0; background:none; color:var(--accent); }
+.mobile-header .back-to-top:not(.visible) { display:none; }
+.mobile-header .mobile-subscribe-btn { min-height:44px; font-size:13px; padding:0 8px; border-radius:12px; }
+.mobile-nav { padding-top:5px; }
+.mobile-nav .mob-tab-btn { position:relative; min-height:54px; padding:7px 0 4px; gap:4px; }
+.mob-tab-btn .mob-tab-label { font-size:12px; line-height:1.25; white-space:normal; overflow-wrap:anywhere; }
+.mob-tab-btn .mob-tab-icon,.mob-tab-icon svg { width:24px; height:24px; }
+.mob-tab-btn.active::after { content:""; position:absolute; top:0; width:28px; height:3px; border-radius:0 0 4px 4px; background:currentColor; }
+.mob-tab-btn.active { background:#fff5f5; }
+.main:not(.daily-mode),.daily-content-col { padding-bottom:calc(96px + env(safe-area-inset-bottom)); }
+.data-status { padding:4px 12px; font-size:12px; }
+#dataStatus:has(a) a { display:none; }
+.main:has(.keywords-toggle) .feed-source-text { font-size:12px; color:var(--muted); }
+.daily-archive-col { gap:4px; padding-inline:12px; }
+.daily-archive-col button:disabled,.phone-panel button:disabled { opacity:1; color:#566375; background:transparent; font-weight:400; }
+.daily-archive-col button:disabled { color:#606b79; border:1px dashed #cbd1d9; }
+body:has(#calendarBtn) .dnp-dateline > span:first-child,body:has(#calendarBtn) .dnp-dateline-sep { display:none; }
+.dnp-dateline .dnp-actions { margin:0; gap:8px; }
+.dnp-actions .dnp-tag,.daily-source-mobile .source-info summary,.related-link,
+.empty-state a,.chronicle-timeline .tl-source-main a,.tl-model a,.tl-minor-src {
+  display:inline-flex; min-width:44px; min-height:44px; align-items:center; white-space:normal;
+  overflow-wrap:anywhere; max-width:100%; font-size:14px; color:var(--accent);
+}
+.dnp-actions .dnp-tag { border-radius:10px; padding:4px 8px; font-size:13px; }
+.summary-toggle,.empty-state button { min-height:44px; font-size:14px; }
+.empty-state button { border:0; padding:8px 12px; color:white; background:var(--accent); border-radius:10px; min-height:48px; }
+.dnp-row:has(.summary-toggle:not([hidden])) .card { padding-bottom:48px; }
+.dnp-row:has(.summary-toggle:not([hidden])) .card:has(.card-tags) { padding-block:8px 10px; }
+.dnp-row:has(.summary-toggle:not([hidden])) .card-tags { min-height:26px; margin-top:8px; align-items:center; }
+.summary-toggle { bottom:0; }
+.chronicle-tabs,.cat-filter-bar:has(.more-filter) .seg { height:auto; padding:0; border:0; background:transparent; gap:4px; }
+.chronicle-tabs { flex-wrap:wrap; max-width:100%; flex:0 1 auto; width:auto; box-shadow:none; }
+.chronicle-tabs .chronicle-tab,.main .seg .seg-opt,.tool-controls #toolFreeChip,.more-filter,.applied button,.phone-panel label span,
+.mobile-header .mobile-subscribe-btn,.dnp-actions .dnp-tag {
+  box-sizing:border-box; min-height:44px; height:auto; font-size:14px; font-weight:600;
+  padding:4px 8px; border:4px solid transparent; border-inline:0; background-clip:padding-box;
+  border-radius:12px; line-height:1.4; color:#344155; background-color:#e7ebf1;
+}
+.chronicle-tabs .chronicle-tab.active,.main .seg .seg-opt.on,.tool-controls #toolFreeChip.on,.mobile-header .mobile-subscribe-btn {
+  background-color:var(--accent); color:#fff; font-weight:700;
+}
+.more-filter,.dnp-actions .dnp-tag,.phone-panel input:checked + span { color:var(--accent); background-color:#fbecee; background-clip:padding-box; }
+.phone-panel input:checked + span { box-shadow:none; font-weight:800; }
+.phone-panel input:checked + span::before { content:'✓'; }
+.phone-panel footer,.panel-body fieldset,.applied,.tool-controls:has(.more-filter) { gap:8px; }
+.phone-panel footer { align-items:center; }
+.phone-panel button.confirm { min-height:48px; }
+.phone-panel .filter-select { display:grid; gap:4px; margin-bottom:12px; font-weight:600; }
+.filter-select select { width:100%; font-size:16px; padding:8px 12px; }
+.tool-controls:has(.more-filter) .tool-search { width:auto; max-width:100%; flex:1 1 7em; min-width:min(100%,7em); }
+.tool-controls #toolSearch { padding:0 8px 0 32px; }
+.tool-controls #toolFreeChip,.more-filter { min-width:48px; }
+.tool-controls .tool-filter-options { gap:0; }
+.tool-card .tool-price,.tool-card .tool-meta span,.tool-card .tool-tag,.tool-card .tool-by,.tool-card .tool-host { font-size:12px; }
+.tool-card .tool-price.trial { color:#854000; }
+.tool-card .tool-price.free { color:#11633d; }
+.tool-desc { font-size:14px; }
+.tool-logo { background:#344966 !important; width:max(34px,2.5em); height:max(34px,2.5em); white-space:nowrap; }
+.tool-card-head,.tool-foot,.tool-name-row { flex-wrap:wrap; gap:8px; }
+.tool-card-head-main { flex:1 1 6em; }
+.tool-name,.tool-card .tool-host { white-space:normal; overflow-wrap:anywhere; }
+.tool-card .tool-name { font-size:16px; }
+.main :is(.tl-cat,.tl-mile-tag,.tl-impact,.translation-label,.card-tag,.badge,.tool-new,.review-label) { color:#39475b; background:#edf1f6; }
+.main :is(.card-source,.tool-by,.tl-time-label,.tl-attr,.tl-source-line,.tl-date-count,.tool-cat-n,.tool-tag,.tool-meta span) { color:#485568; }
+.main .tl-source-main { align-items:center; white-space:normal; }
+.main .tl-source-line { align-items:center; }
+.main :is(.tl-model,.tl-card,.tl-foot,.tl-source-main,.tl-source,.tl-highlight) { overflow-wrap:anywhere; min-width:0; }
+.main .tl-foot { flex-wrap:wrap; }
+input::placeholder { color:#566375; opacity:1; }
+button:not(:disabled):active,a:active { filter:brightness(.9); }
+:focus-visible { outline:2px solid #15518f; outline-offset:-2px; }
+.chronicle-tabs .chronicle-tab { flex:1 0 auto; box-shadow:none; min-width:0; white-space:normal; }
+.chronicle-top { flex-wrap:wrap; gap:8px; }
+.main .tl-source-date { display:none; }
+.main .tl-source-main a { white-space:normal; overflow:visible; }
+.main .tl-model a { color:var(--text); font-size:16px; }
+.main:has(#toolSearch) { container-type:inline-size; }
+@container (max-width: 16em) {
+  .tool-controls:has(.more-filter) .tool-search { flex-basis:100%; }
+}
+/* WebKit native select controls can ignore min-height. */
+.phone-panel select,.phone-panel .month-nav select {
+  appearance:none; height:44px; padding-right:32px;
+  background: #eef1f5 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='12'%3E%3Cpath d='M3 3l5 5 5-5' fill='none' stroke='%23344155' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 8px center;
+}
+.mobile-header-title { text-wrap:balance; white-space:normal; line-height:1.25; }
+.main:has(.keywords-toggle) .feed-source-text { white-space:normal; overflow-wrap:anywhere; }
+
+/* Keep grey read-state text opaque, even when a card has been visited. */
+.main .card.is-read,.main .card-desc-empty,.kw-item:hover,.mobile-header .mobile-subscribe-btn:active { opacity:1; }
+.main .card.is-read { background:#f8fafc; border-left:3px solid #12633d; }
+.main .card.is-read :is(.card-title,.feat-tl-title) { color:#485568; }
+body:has(#calendarBtn) .data-status { padding-block:0; line-height:1.58; }
+/* Chromium may adjust a touch near the top edge up to the link behind
+   the bar. Cover that seam with the button's own opaque hit surface. */
+.mobile-nav .mob-tab-btn::before {
+  content:""; position:absolute; inset:-6px 0 auto; height:6px;
+  background:white; border-top:1px solid var(--border); box-sizing:border-box;
+}

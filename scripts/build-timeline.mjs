@@ -144,6 +144,7 @@ writeFileSync('timeline/index.html', `<!DOCTYPE html>
   footer { margin-top:40px; font-size:12px; color:#9ca3af; text-align:center; }
   footer a { color:#6b7280; }
 </style>
+<link rel="stylesheet" media="(max-width: 768px)" href="../assets/catalog-mobile.css">
 </head>
 <body>
 <div class="wrap">
