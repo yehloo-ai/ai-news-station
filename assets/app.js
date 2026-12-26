@@ -14,7 +14,8 @@ const stationData = Station.createDataClient({fallback: Station.validSnapshot(em
 let dailyRequest = 0;
 let viewRequest = 0;
 const tabScroll = {};
-function showDataStatus(message = '') {
+function showDataStatus(message = '', desktopOnly = false) {
+  if (desktopOnly && window.MobilePanels?.enabled()) message = '';
   const el = document.getElementById('dataStatus');
   el.textContent = message;
   if (message.includes('来源采集异常')) {
@@ -531,7 +532,8 @@ async function loadDailyDate(date, options = {}) {
     if (request !== dailyRequest || activeTab !== 'daily') return;
     const data = result.data;
     renderSnapshot(data);
-    showDataStatus(result.stale ? `暂时无法连接，正在显示已保存的 ${data.date} 日报。可点击顶部刷新重试。` : data.date !== Station.beijingDate() && !date ? (window.MobilePanels?.enabled() ? '今日暂未发布，显示最近一期。' : `最近一期：${data.date}；今日日报尚未发布。`) : '');
+    if (result.stale) showDataStatus(`暂时无法连接，正在显示已保存的 ${data.date} 日报。可点击顶部刷新重试。`);
+    else showDataStatus(data.date !== Station.beijingDate() && !date ? `最近一期：${data.date}；今日日报尚未发布。` : '', true);
   } catch {
     if (request !== dailyRequest || activeTab !== 'daily') return;
     main.innerHTML = `<div class="empty-state"><h1>本期日报暂不可用</h1><p>${esc(date || '')}</p><button type="button" onclick="manualRefresh()">重新加载</button><p><a href="?tab=daily">查看最近一期</a> · <a href="daily/">日报存档</a></p></div>`;
@@ -1272,8 +1274,8 @@ async function switchTab(id, options = {}) {
       renderNav();
       renderTab(tab, data.items, []);
       if (data.stale) showDataStatus('暂时无法连接，正在显示上次保存的资讯。');
-      else if (data.degradedSources?.length) showDataStatus('部分来源采集异常，已保留可用内容。');
-      else if (Date.now() - Date.parse(data.updated) > 6 * 3600000) showDataStatus('资讯更新延迟，当前显示最近一次有效数据。');
+      else if (data.degradedSources?.length) showDataStatus('部分来源采集异常，已保留可用内容。', true);
+      else if (Date.now() - Date.parse(data.updated) > 6 * 3600000) showDataStatus('资讯更新延迟，当前显示最近一次有效数据。', true);
     } else if (['tools','timeline','funding'].includes(id)) {
       const file = id === 'timeline' ? 'models' : id;
       const result = await stationData.get(`data/${file}.json`, {force:!!options.force, validate:data => id === 'tools' ? Array.isArray(data?.categories) : Array.isArray(data?.entries)});
@@ -1286,10 +1288,8 @@ async function switchTab(id, options = {}) {
       else if (id === 'timeline') renderModelTimeline(data);
       else renderFundingTimeline(data);
       if (result.stale) showDataStatus('暂时无法连接，正在显示上次保存的数据。');
-      else if (id === 'tools' && window.MobilePanels?.enabled()) showDataStatus(`收录 ${data.updatedAt || '未记录'} · 价格与可用性请核对官网`);
-      else if (id === 'tools') showDataStatus(`工具资料收录于 ${data.updatedAt || '未记录'}，价格与可用性以官网为准。`);
-      else if (window.MobilePanels?.enabled()) showDataStatus(`档案维护 ${data.updatedAt || '未记录'} · 列表按事件日期排列`);
-      else if (id === 'funding') showDataStatus(`档案更新于 ${data.updatedAt || '未记录'}，新增候选经核验后发布。`);
+      else if (id === 'tools') showDataStatus(`工具资料收录于 ${data.updatedAt || '未记录'}，价格与可用性以官网为准。`, true);
+      else if (id === 'funding') showDataStatus(`档案更新于 ${data.updatedAt || '未记录'}，新增候选经核验后发布。`, true);
     }
     requestAnimationFrame(() => {
       if (request !== viewRequest) return;
@@ -1636,6 +1636,12 @@ function renderTab(tab, items, feedErrors = [], aiHotData = null) {
     ${catPillsHtml}
     ${tab.id === 'all' ? `<div id="allListWrap">${content}</div>` : content}`;
   if (tab.id === 'all' && window.MobilePanels?.enabled()) MobilePanels.newsControls(displayItems.length);
+  if (tab.id === 'featured' && kwInline && window.MobilePanels?.enabled()) {
+    const line = main.querySelector('.feed-source-line');
+    line.classList.add('featured-controls');
+    line.querySelector('summary span').textContent = '来源';
+    line.append(main.querySelector('.keywords-toggle'));
+  }
 }
 
 function feedSourceLine(feeds, extraClass = '') {

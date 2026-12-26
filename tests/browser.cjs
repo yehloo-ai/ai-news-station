@@ -53,7 +53,14 @@ async function run(browserType,name,options,base) {
     if (options.isMobile) {
       assert((await page.locator('#calendarBtn').innerText()).includes(edition.date.replaceAll('-', '/')));
       const bar = await page.locator('#mobileNav').boundingBox();
-      assert(bar.height >= 60);
+      assert(bar.height >= 60 && bar.x >= 12 && bar.y + bar.height <= page.viewportSize().height - 12);
+      assert.equal(await page.locator('#dailyBody .dnp-actions:visible, .edition-latest:visible').count(), 0);
+      assert(await page.locator('.edition-arrow').last().isDisabled());
+      await page.locator('.edition-arrow').first().tap();
+      await page.locator('.edition-latest').waitFor();
+      assert((await page.locator('#calendarBtn').innerText()).includes(new URL(page.url()).searchParams.get('date').replaceAll('-', '/')));
+      await page.locator('.edition-latest').tap();
+      await page.locator('.edition-latest').waitFor({state:'hidden'});
       // Tap the top edge, where mobile hit adjustment can otherwise open a story.
       const second = await page.locator('.mob-tab-btn').nth(1).boundingBox();
       await page.touchscreen.tap(second.x + second.width - 2,bar.y + 3);
