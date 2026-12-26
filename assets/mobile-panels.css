@@ -242,13 +242,17 @@ body:has(#calendarBtn) .data-status { padding-block:0; line-height:1.58; }
 
 /* Floating tab bar. Keep a full-height target through the upper seam. */
 .mobile-nav {
-  left:max(15px,env(safe-area-inset-left)); right:max(15px,env(safe-area-inset-right));
+  --gutter:max(10px,env(safe-area-inset-left),env(safe-area-inset-right));
+  left:0; right:0; margin-inline:auto; font-size:12px;
+  --bar-width:min(calc(100% - 2 * var(--gutter)),max(22.5em,min(82%,330px)));
+  width:var(--bar-width);
+  width:round(down,var(--bar-width),5px);
   bottom:calc(12px + env(safe-area-inset-bottom)); padding-bottom:0;
   border:0; padding-top:6px; background:transparent;
 }
 .mobile-nav::before {
   content:""; position:absolute; inset:0; pointer-events:none; background:white;
-  border:1px solid #dce1e9; border-radius:24px;
+  border:1px solid #dce1e9; border-radius:999px;
   box-shadow:0 6px 20px #17283d24,0 1px 4px #17283d0d;
 }
 .mobile-nav .mob-tab-btn::before { inset:-10px 0 -4px; height:auto; border:none; background:transparent; }
@@ -261,3 +265,20 @@ body:has(#calendarBtn) .data-status { padding-block:0; line-height:1.58; }
 html { scroll-padding-bottom:calc(112px + env(safe-area-inset-bottom)); }
 .main:not(.daily-mode),.daily-content-col { padding-bottom:calc(116px + env(safe-area-inset-bottom)); }
 .mobile-nav.keyboard-open,body:has(.phone-panel[open]) .mobile-nav { visibility:hidden; }
+
+
+/* Keep the channel title and actions on one baseline. Wrap the pair as a unit. */
+.mobile-header { flex-wrap:wrap; row-gap:0; }
+.mobile-header-title { flex:1 0 auto; white-space:nowrap; }
+.mobile-header .chronicle-tabs[hidden],.main .chronicle-top { display:none; }
+.mobile-header .chronicle-tabs { flex:0 0 auto; margin-left:auto; }
+.mobile-header:has(.chronicle-tabs:not([hidden])) .mobile-subscribe-btn {
+  width:44px; justify-content:center;
+}
+.mobile-header:has(.chronicle-tabs:not([hidden])) .mobile-subscribe-btn span { display:none; }
+.mobile-header:has(.chronicle-tabs:not([hidden])) .mobile-subscribe-btn svg { width:18px; height:18px; }
+
+.mobile-header .chronicle-tab { padding-inline:6px; min-width:44px; }
+@media (max-width: 365px) {
+  .mobile-header:has(.back-to-top.visible) .chronicle-tab span { display:none; }
+}
