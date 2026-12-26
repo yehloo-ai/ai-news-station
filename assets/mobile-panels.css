@@ -114,7 +114,6 @@ html { scroll-padding-block:64px calc(88px + env(safe-area-inset-bottom)); }
 .mobile-nav .mob-tab-btn { position:relative; min-height:54px; padding:7px 0 4px; gap:4px; }
 .mob-tab-btn .mob-tab-label { font-size:12px; line-height:1.25; white-space:normal; overflow-wrap:anywhere; }
 .mob-tab-btn .mob-tab-icon,.mob-tab-icon svg { width:24px; height:24px; }
-.mob-tab-btn.active::after { content:""; position:absolute; top:0; width:28px; height:3px; border-radius:0 0 4px 4px; background:currentColor; }
 .mob-tab-btn.active { background:#fff5f5; }
 .main:not(.daily-mode),.daily-content-col { padding-bottom:calc(96px + env(safe-area-inset-bottom)); }
 .data-status { padding:4px 12px; font-size:12px; }
@@ -240,6 +239,10 @@ body:has(#calendarBtn) .data-status { padding-block:0; line-height:1.58; }
 .main .featured-controls .keywords-toggle::after { margin-left:4px; color:var(--accent); }
 .main .kw-btn { font-size:14px; line-height:1.5; font-weight:600; min-height:44px; max-width:100%; white-space:normal; overflow-wrap:anywhere; }
 
+/* The former More drawer is anchored above the viewport bottom. Its
+   translated background can still show through the floating bar's margins. */
+.mob-more-panel:not(.open) { visibility:hidden; }
+
 /* Floating tab bar. Keep a full-height target through the upper seam. */
 .mobile-nav {
   --gutter:max(10px,env(safe-area-inset-left),env(safe-area-inset-right));
@@ -259,7 +262,6 @@ body:has(#calendarBtn) .data-status { padding-block:0; line-height:1.58; }
 .mobile-nav .mob-tab-btn:first-child::before { left:-4px; }
 .mobile-nav .mob-tab-btn:last-child::before { right:-4px; }
 .mobile-nav .mob-tab-btn.active { background:transparent; }
-.mobile-nav .mob-tab-btn.active::after { top:-2px; }
 .mob-tab-btn.active .mob-tab-icon { width:44px; background:#fbe7ea; border-radius:16px; }
 .mob-tab-btn .mob-tab-label { letter-spacing:0; }
 html { scroll-padding-bottom:calc(112px + env(safe-area-inset-bottom)); }

@@ -55,6 +55,10 @@ async function run(browserType,name,options,base) {
       assert((await page.locator('#calendarBtn').innerText()).includes(edition.date.replaceAll('-', '/')));
       const bar = await page.locator('#mobileNav').boundingBox();
       assert.equal(await page.locator('.mobile-header-title').innerText(),'日报');
+      assert.equal(await page.locator('#mobMorePanel').isVisible(),false);
+      const checkTabs = () => page.locator('#mobileNav .mob-tab-btn').evaluateAll(buttons =>
+        buttons.length === 5 && buttons.every(button => getComputedStyle(button,'::after').content === 'none'));
+      assert(await checkTabs(),name+': tab indicator should not be drawn');
       assert(Math.abs(bar.x * 2 + bar.width - page.viewportSize().width) <= 1);
       assert(bar.width / 5 >= 44 && bar.width <= 330);
       assert(bar.height >= 60 && bar.x >= 20 && bar.y + bar.height <= page.viewportSize().height - 12);
@@ -84,6 +88,8 @@ async function run(browserType,name,options,base) {
         const title = {featured:'精选',all:'动态',timeline:'大事件',funding:'大事件',tools:'工具库'}[id];
         assert.equal(await page.locator('.mobile-header-title').innerText(),title);
         assert.equal(await page.locator('.mob-tab-btn.active .mob-tab-label').innerText(),title);
+        assert.equal(await page.locator('.mob-tab-btn.active').evaluate(b=>getComputedStyle(b,'::after').content),'none');
+        assert.equal(await page.locator('#mobMorePanel').isVisible(),false);
         assert.equal(await page.locator('.mobile-header .chronicle-tabs').isVisible(),title==='大事件');
         if (title==='大事件') assert.equal(await page.locator('.chronicle-tab.active').getAttribute('data-channel'),id);
       }
