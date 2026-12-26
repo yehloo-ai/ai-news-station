@@ -119,7 +119,7 @@ function pageShell({ title, description, canonical, body, jsonLd }) {
 <meta property="og:image" content="${SITE}/assets/share-cover.png">
 <link rel="icon" href="${SITE}/assets/favicon.svg" type="image/svg+xml">
 ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>` : ''}
-<style>${PAGE_CSS}</style>
+<style>${PAGE_CSS}</style>${body.includes('<article>') ? '\n<link rel="stylesheet" media="(max-width: 768px)" href="../assets/daily-reading.css">' : ''}
 </head>
 <body>
 <div class="wrap">
@@ -132,6 +132,23 @@ ${body}
 `;
 }
 
+// Keep archived text and source destinations intact on desktop.
+function articleText(item) {
+  const source = core.safeURL(item.sourceUrl);
+  const link = (href, label) => href ? `<a href="${esc(href)}" rel="noopener" target="_blank">${esc(label)}</a>` : esc(label);
+  const bare = text => /^https?:\/\/\S+$/i.test(String(text || '').trim()) && core.safeURL(text);
+  const titleUrl = bare(item.title);
+  const summaryUrl = bare(item.summary);
+  const title = link(source, item.title);
+  const summary = esc(item.summary);
+  const mobile = html => `<span hidden class="mobile-reading">${html}</span>`;
+  const desktop = html => `<span class="desktop-reading">${html}</span>`;
+  const references = [...new Set([titleUrl, summaryUrl])].filter(url => url && url !== source);
+  const links = references.map(url => mobile(link(url, '查看引用 · ' + new URL(url).hostname + ' ↗'))).join(' ');
+  return `<h3>${titleUrl ? desktop(title) + mobile(link(source, '查看 ' + (item.sourceName || new URL(titleUrl).hostname) + ' 原文 ↗')) : title}</h3>
+<p>${summaryUrl ? desktop(summary) : summary}${links}</p>`;
+}
+
 function renderDay(date, data, prev, next) {
   const items = data.sections.flatMap((s) => s.items || []);
   const description = `${date} AI日报（${items.length} 条）：` +
@@ -141,15 +158,15 @@ function renderDay(date, data, prev, next) {
 <div class="sub">共 ${items.length} 条 · 自动整理 · <a href="../daily-share/?date=${date}">分享长图</a></div>`;
 
   const lead = typeof data.lead === 'string' ? data.lead : data.lead?.leadParagraph || data.lead?.title;
-  if (lead) body += `<p style="font-size:14px;background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:14px 16px;margin-bottom:8px;">${esc(lead)}</p>`;
+  if (lead) body += `<details hidden class="mobile-reading"><summary>本期导读</summary><p>${esc(lead)}</p></details>
+<p class="desktop-reading" style="font-size:14px;background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:14px 16px;margin-bottom:8px;">${esc(lead)}</p>`;
 
   for (const sec of data.sections) {
     if (!sec.items?.length) continue;
     body += `<h2>${esc(sec.label)}</h2>`;
     for (const it of sec.items) {
       body += `<article>
-<h3>${core.safeURL(it.sourceUrl) ? `<a href="${esc(core.safeURL(it.sourceUrl))}" rel="noopener" target="_blank">${esc(it.title)}</a>` : esc(it.title)}</h3>
-<p>${esc(it.summary)}</p>
+${articleText(it)}
 <div class="src">来源：${esc(it.sourceName || '未知')}</div>
 </article>`;
     }
