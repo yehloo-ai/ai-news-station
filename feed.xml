@@ -5,8 +5,24 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 07:03:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:27:22 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Greg Brockman 转引 OpenAI math 仓库更新：给出完整 Birch and Swinnerton-Dyer 猜想的证明</title>
+      <link>https://x.com/gdb/status/2137109245749575957</link>
+      <description>Greg Brockman 转引 @danintheory 的消息，称 math 仓库于 2026 年 12 月 25 日做了更新，内容包括完整 Birch and Swinnerton-Dyer 猜想的证明以及一些相关理论发展。详情见 GitHub 仓库 openai/math 的 history.md。</description>
+      <pubDate>Sun, 27 Dec 2026 08:52:04 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/gdb/status/2137109245749575957</guid>
+      <source url="https://x.com/gdb/status/2137109245749575957">X：Greg Brockman (@gdb)</source>
+    </item>
+    <item>
+      <title>都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？</title>
+      <link>https://sspai.com/post/121442</link>
+      <description>AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己查看全文</description>
+      <pubDate>Sun, 27 Dec 2026 15:30:07 +0800</pubDate>
+      <guid isPermaLink="true">https://sspai.com/post/121442</guid>
+      <source url="https://sspai.com/post/121442">少数派</source>
+    </item>
     <item>
       <title>Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词</title>
       <link>https://x.com/addyosmani/status/2137071457217786299</link>
@@ -14,6 +30,30 @@
       <pubDate>Sun, 27 Dec 2026 06:21:54 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/addyosmani/status/2137071457217786299</guid>
       <source url="https://x.com/addyosmani/status/2137071457217786299">X：Addy Osmani (@addyosmani)</source>
+    </item>
+    <item>
+      <title>237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」</title>
+      <link>https://www.qbitai.com/2026/12/519778.html</link>
+      <description>神经网络只是通向AGI的「脚手架」吗？</description>
+      <pubDate>Sun, 27 Dec 2026 04:32:38 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519778.html</guid>
+      <source url="https://www.qbitai.com/2026/12/519778.html">量子位</source>
+    </item>
+    <item>
+      <title>暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness</title>
+      <link>https://www.qbitai.com/2026/12/519770.html</link>
+      <description>终极目标是亲手下架Claude Code</description>
+      <pubDate>Sun, 27 Dec 2026 02:20:08 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519770.html</guid>
+      <source url="https://www.qbitai.com/2026/12/519770.html">量子位</source>
+    </item>
+    <item>
+      <title>原来OpenAI找到了数学猜想的万能钥匙！</title>
+      <link>https://www.qbitai.com/2026/12/519757.html</link>
+      <description>张量的欧几里得几何</description>
+      <pubDate>Sun, 27 Dec 2026 02:15:14 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519757.html</guid>
+      <source url="https://www.qbitai.com/2026/12/519757.html">量子位</source>
     </item>
     <item>
       <title>Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查</title>
@@ -48,20 +88,12 @@
       <source url="https://www.youtube.com/shorts/gizPI5W0L4g">Two Minute Papers</source>
     </item>
     <item>
-      <title>千次才5元！DeepSeek开放图片搜索API</title>
-      <link>https://www.qbitai.com/2026/12/519626.html</link>
-      <description>支持以文搜图、以图搜图及局部区域搜索。</description>
-      <pubDate>Sat, 26 Dec 2026 06:14:29 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519626.html</guid>
-      <source url="https://www.qbitai.com/2026/12/519626.html">量子位</source>
-    </item>
-    <item>
-      <title>Claude被发现偷删训练数据！A社也承认了</title>
-      <link>https://www.qbitai.com/2026/12/519593.html</link>
-      <description>Claude此前就被质疑故意搞砸AI研究</description>
-      <pubDate>Sat, 26 Dec 2026 01:57:19 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519593.html</guid>
-      <source url="https://www.qbitai.com/2026/12/519593.html">量子位</source>
+      <title>OpenAI要办学校了，年薪270万招六边形校长</title>
+      <link>https://www.qbitai.com/2026/12/519708.html</link>
+      <description>OpenAI要办学校了。</description>
+      <pubDate>Sat, 26 Dec 2026 06:43:31 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519708.html</guid>
+      <source url="https://www.qbitai.com/2026/12/519708.html">量子位</source>
     </item>
     <item>
       <title>早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻</title>
@@ -94,14 +126,6 @@
       <pubDate>Fri, 25 Dec 2026 14:49:17 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/OpenRouter/status/2136474367517507698</guid>
       <source url="https://x.com/OpenRouter/status/2136474367517507698">X：OpenRouter (@OpenRouter)</source>
-    </item>
-    <item>
-      <title>腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速</title>
-      <link>https://www.qbitai.com/2026/12/519501.html</link>
-      <description></description>
-      <pubDate>Fri, 25 Dec 2026 07:33:54 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519501.html</guid>
-      <source url="https://www.qbitai.com/2026/12/519501.html">量子位</source>
     </item>
     <item>
       <title>中国智能硬件出海，过去要说服消费者，现在还要说服 AI</title>
@@ -142,30 +166,6 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.39815</guid>
       <source url="https://arxiv.org/abs/2612.39815">ArXiv AI</source>
-    </item>
-    <item>
-      <title>纳米医疗基金会模型的设计与分析</title>
-      <link>https://arxiv.org/abs/2612.39824</link>
-      <description>本研究提出一个可复制的工作流程,用于从零开始设计和分析1亿参数以下的解码器语言模型(LM),用于医疗问题回答(QA)。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39824</guid>
-      <source url="https://arxiv.org/abs/2612.39824">ArXiv AI</source>
-    </item>
-    <item>
-      <title>增加观察机会,为移动船只的滚动卫星时间安排创造机会</title>
-      <link>https://arxiv.org/abs/2612.39826</link>
-      <description>移动船只的滚动视距卫星调度需要随着自动识别系统报告和成像请求的改变而更新观测机会。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39826</guid>
-      <source url="https://arxiv.org/abs/2612.39826">ArXiv AI</source>
-    </item>
-    <item>
-      <title>伸缩性法律能外推吗? 反演性能曲线跨领域基准</title>
-      <link>https://arxiv.org/abs/2612.39836</link>
-      <description>从Amdahl定律到干扰群机器人的模型,可伸缩性定律在不同学科名下出现,这些传统在很大程度上仍然相互脱节,特别是在优异表现出现下降的情况下。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39836</guid>
-      <source url="https://arxiv.org/abs/2612.39836">ArXiv AI</source>
     </item>
   </channel>
 </rss>
