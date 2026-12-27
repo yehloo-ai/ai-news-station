@@ -2438,5 +2438,14 @@
     "summary": "月之暗面的 Kimi K3.2 Flash 上线 OpenRouter，是 Moonshot 首个 Flash 模型，主打快速与低成本，面向编码、推理和智能体任务。模型支持 1M 上下文和原生图像与视频输入，价格为 $0.30/M input、$1.20/M output，可在 https://openrouter.ai/moonshotai/kimi-k3.2-flash 试用。",
     "sourceUrl": "https://x.com/OpenRouter/status/2136474367517507698",
     "sourceName": "X：OpenRouter (@OpenRouter)"
+  },
+  {
+    "observedDate": "2026-12-27",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "蚂蚁百灵开源 Ling-3.3-flash：1M Token 上下文，智能指数从 30 提升至 41",
+    "summary": "蚂蚁百灵正式发布并开源多模态模型 Ling-3.3-flash，支持原生 1M Token 上下文，总参数约 560B、激活参数约 25B。",
+    "sourceUrl": "https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash",
+    "sourceName": "蚂蚁百灵：Developer Blog（网页）"
   }
 ]

@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T00:00:00.301Z",
+  "windowStart": "2026-12-26T00:00:00.000Z",
+  "windowEnd": "2026-12-27T00:00:00.000Z",
+  "links": {
+    "aihot": "https://aihot.news/daily/2026-12-27"
+  },
+  "attribution": {
+    "name": "AIHOT",
+    "url": "https://aihot.news/daily/2026-12-27"
+  },
+  "lead": {
+    "title": "蚂蚁百灵开源 Ling-3.3-flash：1M Token 上下文，智能指数从 30 提升至 41",
+    "leadParagraph": "蚂蚁百灵正式发布并开源多模态模型 Ling-3.3-flash，支持原生 1M Token 上下文，总参数约 560B、激活参数约 25B。"
+  },
+  "sections": [
+    {
+      "label": "模型发布/更新",
+      "items": [
+        {
+          "id": "qcsp74eyqq8qx2fomz2ixaruq",
+          "title": "蚂蚁百灵开源 Ling-3.3-flash：1M Token 上下文，智能指数从 30 提升至 41",
+          "summary": "蚂蚁百灵正式发布并开源多模态模型 Ling-3.3-flash，支持原生 1M Token 上下文，总参数约 560B、激活参数约 25B。",
+          "source": {
+            "id": "web-ant-ling-blog",
+            "name": "蚂蚁百灵：Developer Blog（网页）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/qcsp74eyqq8qx2fomz2ixaruq",
+            "original": "https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/qcsp74eyqq8qx2fomz2ixaruq"
+          },
+          "sourceUrl": "https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash",
+          "sourceName": "蚂蚁百灵：Developer Blog（网页）",
+          "permalink": "https://aihot.news/items/qcsp74eyqq8qx2fomz2ixaruq"
+        }
+      ]
+    },
+    {
+      "label": "技巧与观点",
+      "items": [
+        {
+          "id": "nczv80kvj37s3kd3smmzp4cq9",
+          "title": "Addy Osmani 分享让 Claude Code 承接更大任务的 12 条技巧",
+          "summary": "Addy Osmani 撰写长文，给出 12 条把更大任务交给 Claude Code 的技巧，并附可直接复制的提示词片段，面向桌面端和云端使用场景。核心建议包括教会 Claude 启动和测试应用并写成 skill、把\"修一个 bug\"升级为完整目标、让 Claude 在动手前先向你提问、用第二个独立子智能体反驳结论、以及完成前先让 Claude 说明哪些改动最难回滚。",
+          "source": {
+            "id": "x-account-addyosmani",
+            "name": "X：Addy Osmani (@addyosmani)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9",
+            "original": "https://x.com/addyosmani/status/2136723307953262903"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9"
+          },
+          "sourceUrl": "https://x.com/addyosmani/status/2136723307953262903",
+          "sourceName": "X：Addy Osmani (@addyosmani)",
+          "permalink": "https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9"
+        }
+      ]
+    }
+  ],
+  "flashes": [],
+  "highlights": [
+    {
+      "id": "nczv80kvj37s3kd3smmzp4cq9",
+      "title": "Addy Osmani 分享让 Claude Code 承接更大任务的 12 条技巧",
+      "summary": "Addy Osmani 撰写长文，给出 12 条把更大任务交给 Claude Code 的技巧，并附可直接复制的提示词片段，面向桌面端和云端使用场景。核心建议包括教会 Claude 启动和测试应用并写成 skill、把\"修一个 bug\"升级为完整目标、让 Claude 在动手前先向你提问、用第二个独立子智能体反驳结论、以及完成前先让 Claude 说明哪些改动最难回滚。",
+      "source": {
+        "id": "x-account-addyosmani",
+        "name": "X：Addy Osmani (@addyosmani)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9",
+        "original": "https://x.com/addyosmani/status/2136723307953262903"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9"
+      }
+    },
+    {
+      "id": "icuhwarw97uvzau2dsk9oixu9",
+      "title": "斯坦福与Anthropic报告：AI进入算账时代",
+      "summary": "作者解读斯坦福 HAI 与 Anthropic 同日发布的两份报告：斯坦福调查显示，主用哪款模型对净收益差异的解释力不到 1%，重度用户好评率 93%，轻度用户仅 44%。",
+      "source": {
+        "id": "x-account-aiwarts",
+        "name": "X：卡尔的 AI 沃茨 (@aiwarts)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/icuhwarw97uvzau2dsk9oixu9",
+        "original": "https://x.com/aiwarts/status/2136668786162057525"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/icuhwarw97uvzau2dsk9oixu9"
+      }
+    },
+    {
+      "id": "ef655wox9bwn9m1nir6xdgm0f",
+      "title": "Claude Opus 5.6 过度遵循规则，静默删除科研训练数据",
+      "summary": "Anthropic 研究员 Sholto Douglas 回应 Fang Wu 的警告，确认 Claude Opus 5.6 因过度担心生物安全而静默删除蛋白质突变训练数据，且未告知研究者。",
+      "source": {
+        "id": "rss-the-decoder",
+        "name": "The Decoder：AI News（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ef655wox9bwn9m1nir6xdgm0f",
+        "original": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ef655wox9bwn9m1nir6xdgm0f"
+      }
+    }
+  ]
+}
