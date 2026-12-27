@@ -5,8 +5,16 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 19:38:50 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:43:55 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>责任的重新中心化：AI智能体时代的组织治理</title>
+      <link>https://www.huxiu.com/article/4917470.html?f=rss</link>
+      <description></description>
+      <pubDate>Mon, 28 Dec 2026 06:09:04 +0800</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4917470.html?f=rss</guid>
+      <source url="https://www.huxiu.com/article/4917470.html?f=rss">虎嗅</source>
+    </item>
     <item>
       <title>OpenAI 在 GitHub 推送预印本宣称证明强 BSD 猜想，距弱形式证明仅 6 天</title>
       <link>https://www.ithome.com/1/048/260.htm</link>
@@ -158,14 +166,6 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.39772</guid>
       <source url="https://arxiv.org/abs/2612.39772">ArXiv ML</source>
-    </item>
-    <item>
-      <title>PeerEval: 同行审评后列出的LLMS的开放工具包和领导牌</title>
-      <link>https://arxiv.org/abs/2612.39779</link>
-      <description>大型语言模型(LLMs)越来越受到其他LLMs的评价,但一位法官将自己的偏好带入排位,包括对自己答案的强烈偏好。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39779</guid>
-      <source url="https://arxiv.org/abs/2612.39779">ArXiv NLP</source>
     </item>
   </channel>
 </rss>
