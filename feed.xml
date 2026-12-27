@@ -5,8 +5,16 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 14:27:22 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:38:50 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI 在 GitHub 推送预印本宣称证明强 BSD 猜想，距弱形式证明仅 6 天</title>
+      <link>https://www.ithome.com/1/048/260.htm</link>
+      <description>OpenAI 于 12 月 25 日在官方 GitHub 数学仓库上传多篇预印本，宣称证明了强 BSD 猜想以及数域上阿贝尔簇版本的 BSD 猜想，附 Lean 形式化证明文件。</description>
+      <pubDate>Sun, 27 Dec 2026 14:42:08 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ithome.com/1/048/260.htm</guid>
+      <source url="https://www.ithome.com/1/048/260.htm">IT之家·人工智能</source>
+    </item>
     <item>
       <title>Greg Brockman 转引 OpenAI math 仓库更新：给出完整 Birch and Swinnerton-Dyer 猜想的证明</title>
       <link>https://x.com/gdb/status/2137109245749575957</link>
@@ -158,14 +166,6 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.39779</guid>
       <source url="https://arxiv.org/abs/2612.39779">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>安全自动化研究</title>
-      <link>https://arxiv.org/abs/2612.39815</link>
-      <description>随着人工智能系统在推理和解决问题方面接近人的能力,我们面临着一个前所未有的机会:对齐研究的自动化。这个论文将超对齐问题从控制超对称到创建超对称</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39815</guid>
-      <source url="https://arxiv.org/abs/2612.39815">ArXiv AI</source>
     </item>
   </channel>
 </rss>
