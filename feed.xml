@@ -5,8 +5,24 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:36:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:03:36 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词</title>
+      <link>https://x.com/addyosmani/status/2137071457217786299</link>
+      <description>Addy Osmani 提出，发现智能体出错时让它 shift left，把检查尽量前移到错误最早可被捕获的环节。例如智能体漏写权限检查时，让它写一个对缺少权限检查的 endpoint 必然失败的测试并接入 CI，下次智能体会在 review 前自行修复；类型或 lint 规则比测试更早暴露问题，复杂并发可用 TLA+ 在写代码前检查设计。</description>
+      <pubDate>Sun, 27 Dec 2026 06:21:54 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/addyosmani/status/2137071457217786299</guid>
+      <source url="https://x.com/addyosmani/status/2137071457217786299">X：Addy Osmani (@addyosmani)</source>
+    </item>
+    <item>
+      <title>Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查</title>
+      <link>https://x.com/bcherny/status/2136982002243101156</link>
+      <description>Boris Cherny 分享一条适合大型存量代码库的提示词：让 Claude 查看每一个历史 bug 和回归，实现能防止它们的 CI 检查，优先使用类型和 lint 规则等简单检查，并迭代优化直到找到可防止约 90% 历史故障的护栏。作者称 Claude 难以达到 90%，但在 Claude Code 代码库上工作一夜后轻松达到了约 30-40%。</description>
+      <pubDate>Sun, 27 Dec 2026 00:26:27 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/bcherny/status/2136982002243101156</guid>
+      <source url="https://x.com/bcherny/status/2136982002243101156">X：Boris Cherny (@bcherny)</source>
+    </item>
     <item>
       <title>这就是人工智能应该做的</title>
       <link>https://www.youtube.com/shorts/i7cGwjQCk64</link>
@@ -150,22 +166,6 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.39836</guid>
       <source url="https://arxiv.org/abs/2612.39836">ArXiv AI</source>
-    </item>
-    <item>
-      <title>神经纤维操作员:学习反对称球形纤维函数</title>
-      <link>https://arxiv.org/abs/2612.39812</link>
-      <description>传播核磁共振(dMRI)是描述白物质完整性的关键非侵入性技术。 预测高角分辨率纤维定向分布(FOD)在临床实践中至关重要。 现有的基于学习的方法能够使这种FO成为可能。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39812</guid>
-      <source url="https://arxiv.org/abs/2612.39812">ArXiv ML</source>
-    </item>
-    <item>
-      <title>流数据中用于弱格式 PDE 识别的随机缩写框架</title>
-      <link>https://arxiv.org/abs/2612.39832</link>
-      <description>非线性动力学(WSINDy)的离线弱式稀释识别将全数据集分批处理。我们开发了一个流式的WSIND配方,以便在内存限制下从高分辨率数据中识别部分微分方程(PDEs).</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39832</guid>
-      <source url="https://arxiv.org/abs/2612.39832">ArXiv ML</source>
     </item>
   </channel>
 </rss>
