@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T00:00:00.373Z",
+  "windowStart": "2026-12-27T00:00:00.000Z",
+  "windowEnd": "2026-12-28T00:00:00.000Z",
+  "links": {
+    "aihot": "https://aihot.news/daily/2026-12-28"
+  },
+  "attribution": {
+    "name": "AIHOT",
+    "url": "https://aihot.news/daily/2026-12-28"
+  },
+  "lead": {
+    "title": "OpenAI 在 GitHub 推送预印本宣称证明强 BSD 猜想，距弱形式证明仅 6 天",
+    "leadParagraph": "OpenAI 于 12 月 25 日在官方 GitHub 数学仓库上传多篇预印本，宣称证明了强 BSD 猜想以及数域上阿贝尔簇版本的 BSD 猜想，附 Lean 形式化证明文件。"
+  },
+  "sections": [
+    {
+      "label": "行业动态",
+      "items": [
+        {
+          "id": "ik7fiy5fvsmmbswgnp4yo40tn",
+          "title": "Google DeepMind 为 Gemini 上线密码分析防护",
+          "summary": "Google DeepMind 更新生成式 AI 禁止使用政策，明确禁止用模型削弱广泛使用的密码学安全性，并已在最新 Gemini 模型（Carbon 与 Neon）上开始上线防护措施。防护旨在阻止 Gemini 破解常用密码方案或削弱密码学难度假设，但网络安全防御者仍可用其迁移至后量子密码、加固软件，学术研究与数学证明辅助也不受影响。",
+          "source": {
+            "id": "web-deepmind-blog",
+            "name": "Google DeepMind：Blog（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/ik7fiy5fvsmmbswgnp4yo40tn",
+            "original": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/ik7fiy5fvsmmbswgnp4yo40tn"
+          },
+          "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "sourceName": "Google DeepMind：Blog（RSS）",
+          "permalink": "https://aihot.news/items/ik7fiy5fvsmmbswgnp4yo40tn"
+        }
+      ]
+    },
+    {
+      "label": "论文研究",
+      "items": [
+        {
+          "id": "lmcb6x48m8lrai4qgt41srvh8",
+          "title": "OpenAI 在 GitHub 推送预印本宣称证明强 BSD 猜想，距弱形式证明仅 6 天",
+          "summary": "OpenAI 于 12 月 25 日在官方 GitHub 数学仓库上传多篇预印本，宣称证明了强 BSD 猜想以及数域上阿贝尔簇版本的 BSD 猜想，附 Lean 形式化证明文件。",
+          "source": {
+            "id": "rss-ithome",
+            "name": "IT之家·人工智能"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/lmcb6x48m8lrai4qgt41srvh8",
+            "original": "https://www.ithome.com/1/048/260.htm"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/lmcb6x48m8lrai4qgt41srvh8"
+          },
+          "sourceUrl": "https://www.ithome.com/1/048/260.htm",
+          "sourceName": "IT之家·人工智能",
+          "permalink": "https://aihot.news/items/lmcb6x48m8lrai4qgt41srvh8"
+        },
+        {
+          "id": "f8vjtnt0nj67d65oi8j1wfk7q",
+          "title": "Greg Brockman 转引 OpenAI math 仓库更新：给出完整 Birch and Swinnerton-Dyer 猜想的证明",
+          "summary": "Greg Brockman 转引 @danintheory 的消息，称 math 仓库于 2026 年 12 月 25 日做了更新，内容包括完整 Birch and Swinnerton-Dyer 猜想的证明以及一些相关理论发展。详情见 GitHub 仓库 openai/math 的 history.md。",
+          "source": {
+            "id": "x-account-gdb",
+            "name": "X：Greg Brockman (@gdb)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/f8vjtnt0nj67d65oi8j1wfk7q",
+            "original": "https://x.com/gdb/status/2137109245749575957"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/f8vjtnt0nj67d65oi8j1wfk7q"
+          },
+          "sourceUrl": "https://x.com/gdb/status/2137109245749575957",
+          "sourceName": "X：Greg Brockman (@gdb)",
+          "permalink": "https://aihot.news/items/f8vjtnt0nj67d65oi8j1wfk7q"
+        }
+      ]
+    },
+    {
+      "label": "技巧与观点",
+      "items": [
+        {
+          "id": "jpn8ed6cf833qc6c9c329g4a9",
+          "title": "Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词",
+          "summary": "Addy Osmani 提出，发现智能体出错时让它 shift left，把检查尽量前移到错误最早可被捕获的环节。例如智能体漏写权限检查时，让它写一个对缺少权限检查的 endpoint 必然失败的测试并接入 CI，下次智能体会在 review 前自行修复；类型或 lint 规则比测试更早暴露问题，复杂并发可用 TLA+ 在写代码前检查设计。",
+          "source": {
+            "id": "x-account-addyosmani",
+            "name": "X：Addy Osmani (@addyosmani)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/jpn8ed6cf833qc6c9c329g4a9",
+            "original": "https://x.com/addyosmani/status/2137071457217786299"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/jpn8ed6cf833qc6c9c329g4a9"
+          },
+          "sourceUrl": "https://x.com/addyosmani/status/2137071457217786299",
+          "sourceName": "X：Addy Osmani (@addyosmani)",
+          "permalink": "https://aihot.news/items/jpn8ed6cf833qc6c9c329g4a9"
+        },
+        {
+          "id": "w9m0euhjf1378mz2wduqduhak",
+          "title": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查",
+          "summary": "Boris Cherny 分享一条适合大型存量代码库的提示词：让 Claude 查看每一个历史 bug 和回归，实现能防止它们的 CI 检查，优先使用类型和 lint 规则等简单检查，并迭代优化直到找到可防止约 90% 历史故障的护栏。作者称 Claude 难以达到 90%，但在 Claude Code 代码库上工作一夜后轻松达到了约 30-40%。",
+          "source": {
+            "id": "x-account-bcherny",
+            "name": "X：Boris Cherny (@bcherny)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/w9m0euhjf1378mz2wduqduhak",
+            "original": "https://x.com/bcherny/status/2136982002243101156"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/w9m0euhjf1378mz2wduqduhak"
+          },
+          "sourceUrl": "https://x.com/bcherny/status/2136982002243101156",
+          "sourceName": "X：Boris Cherny (@bcherny)",
+          "permalink": "https://aihot.news/items/w9m0euhjf1378mz2wduqduhak"
+        }
+      ]
+    }
+  ],
+  "flashes": [],
+  "highlights": [
+    {
+      "id": "f8vjtnt0nj67d65oi8j1wfk7q",
+      "title": "Greg Brockman 转引 OpenAI math 仓库更新：给出完整 Birch and Swinnerton-Dyer 猜想的证明",
+      "summary": "Greg Brockman 转引 @danintheory 的消息，称 math 仓库于 2026 年 12 月 25 日做了更新，内容包括完整 Birch and Swinnerton-Dyer 猜想的证明以及一些相关理论发展。详情见 GitHub 仓库 openai/math 的 history.md。",
+      "source": {
+        "id": "x-account-gdb",
+        "name": "X：Greg Brockman (@gdb)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/f8vjtnt0nj67d65oi8j1wfk7q",
+        "original": "https://x.com/gdb/status/2137109245749575957"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/f8vjtnt0nj67d65oi8j1wfk7q"
+      }
+    },
+    {
+      "id": "jpn8ed6cf833qc6c9c329g4a9",
+      "title": "Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词",
+      "summary": "Addy Osmani 提出，发现智能体出错时让它 shift left，把检查尽量前移到错误最早可被捕获的环节。例如智能体漏写权限检查时，让它写一个对缺少权限检查的 endpoint 必然失败的测试并接入 CI，下次智能体会在 review 前自行修复；类型或 lint 规则比测试更早暴露问题，复杂并发可用 TLA+ 在写代码前检查设计。",
+      "source": {
+        "id": "x-account-addyosmani",
+        "name": "X：Addy Osmani (@addyosmani)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/jpn8ed6cf833qc6c9c329g4a9",
+        "original": "https://x.com/addyosmani/status/2137071457217786299"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/jpn8ed6cf833qc6c9c329g4a9"
+      }
+    },
+    {
+      "id": "ik7fiy5fvsmmbswgnp4yo40tn",
+      "title": "Google DeepMind 为 Gemini 上线密码分析防护",
+      "summary": "Google DeepMind 更新生成式 AI 禁止使用政策，明确禁止用模型削弱广泛使用的密码学安全性，并已在最新 Gemini 模型（Carbon 与 Neon）上开始上线防护措施。防护旨在阻止 Gemini 破解常用密码方案或削弱密码学难度假设，但网络安全防御者仍可用其迁移至后量子密码、加固软件，学术研究与数学证明辅助也不受影响。",
+      "source": {
+        "id": "web-deepmind-blog",
+        "name": "Google DeepMind：Blog（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/ik7fiy5fvsmmbswgnp4yo40tn",
+        "original": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ik7fiy5fvsmmbswgnp4yo40tn"
+      }
+    }
+  ]
+}
