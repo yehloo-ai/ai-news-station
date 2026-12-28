@@ -5,15 +5,47 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 23:43:55 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:02:29 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>责任的重新中心化：AI智能体时代的组织治理</title>
-      <link>https://www.huxiu.com/article/4917470.html?f=rss</link>
+      <title>亲历一家企业的AI原生转型，十条最佳实践</title>
+      <link>https://www.huxiu.com/article/4917591.html?f=rss</link>
+      <description>存量核心业务的 AI 变革需要自上而下推动</description>
+      <pubDate>Mon, 28 Dec 2026 13:42:50 +0800</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4917591.html?f=rss</guid>
+      <source url="https://www.huxiu.com/article/4917591.html?f=rss">虎嗅</source>
+    </item>
+    <item>
+      <title>印度举国扶持的AI独角兽，做起了中国大模型的“安装商”</title>
+      <link>https://www.huxiu.com/article/4917597.html?f=rss</link>
       <description></description>
-      <pubDate>Mon, 28 Dec 2026 06:09:04 +0800</pubDate>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4917470.html?f=rss</guid>
-      <source url="https://www.huxiu.com/article/4917470.html?f=rss">虎嗅</source>
+      <pubDate>Mon, 28 Dec 2026 13:37:48 +0800</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4917597.html?f=rss</guid>
+      <source url="https://www.huxiu.com/article/4917597.html?f=rss">虎嗅</source>
+    </item>
+    <item>
+      <title>当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」</title>
+      <link>https://www.ifanr.com/1704707?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>让 AI 视频模型按需上岗#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Mon, 28 Dec 2026 02:00:38 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1704707?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1704707?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密</title>
+      <link>https://www.ifanr.com/1704750?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>· 我国 AI 日均 Token 调用量突破 1200 万亿 · Google 开始限制 Gemini 协助破解加密系统 · SK 海力士提前量产 HBM4E，先推 8 层 32GB 版#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:56 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1704750?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1704750?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>派早报：国补带动销售超 2.4 万亿，将优化实施机制</title>
+      <link>https://sspai.com/post/121734</link>
+      <description>国补带动销售超 2.4 万亿，将优化实施机制黄仁勋称英伟达将成为前沿模型公司北京移动默认关闭境外来电与短信接收功能黑客借 AI 攻击银企直联账户，有企业被盗数百万元央行发布多用途预付卡新规，首次将虚拟卡纳入监管亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影看看就行的简讯少数派的近期动态你可能错过的好文章查看全文</description>
+      <pubDate>Mon, 28 Dec 2026 07:21:09 +0800</pubDate>
+      <guid isPermaLink="true">https://sspai.com/post/121734</guid>
+      <source url="https://sspai.com/post/121734">少数派</source>
     </item>
     <item>
       <title>OpenAI 在 GitHub 推送预印本宣称证明强 BSD 猜想，距弱形式证明仅 6 天</title>
@@ -134,38 +166,6 @@
       <pubDate>Fri, 25 Dec 2026 16:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash</guid>
       <source url="https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash">蚂蚁百灵：Developer Blog（网页）</source>
-    </item>
-    <item>
-      <title>Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型</title>
-      <link>https://x.com/OpenRouter/status/2136474367517507698</link>
-      <description>月之暗面的 Kimi K3.2 Flash 上线 OpenRouter，是 Moonshot 首个 Flash 模型，主打快速与低成本，面向编码、推理和智能体任务。模型支持 1M 上下文和原生图像与视频输入，价格为 $0.30/M input、$1.20/M output，可在 https://openrouter.ai/moonshotai/kimi-k3.2-flash 试用。</description>
-      <pubDate>Fri, 25 Dec 2026 14:49:17 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/OpenRouter/status/2136474367517507698</guid>
-      <source url="https://x.com/OpenRouter/status/2136474367517507698">X：OpenRouter (@OpenRouter)</source>
-    </item>
-    <item>
-      <title>中国智能硬件出海，过去要说服消费者，现在还要说服 AI</title>
-      <link>https://www.ifanr.com/1704530?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>中国的供应链让想法和产品之间的距离无限短，但产品到消费者之间的距离并未变短。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Fri, 25 Dec 2026 06:03:30 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1704530?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1704530?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>从DNA和蛋白质模型的重量中可以推断出什么语言模型代理</title>
-      <link>https://arxiv.org/abs/2612.39780</link>
-      <description>最近的工作报告称,语言模型剂可以直接从其重量中推断神经网络的特性。 对于生物序列模型,我们常常对从其培训数据中汲取的模型感兴趣,包括哪些生物体会</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39780</guid>
-      <source url="https://arxiv.org/abs/2612.39780">ArXiv AI</source>
-    </item>
-    <item>
-      <title>线性助变器 Are Turing complete:在 Lean 4 中一个机器检查过的证据</title>
-      <link>https://arxiv.org/abs/2612.39772</link>
-      <description>线性注意用点产品取代变压器的软max, 因此整个过去都适合固定大小的状态矩阵。 最近的生产模型在它们的大部分层中使用它。 我们询问这样的模型是否可以进行任何计算, 以及 prov</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39772</guid>
-      <source url="https://arxiv.org/abs/2612.39772">ArXiv ML</source>
     </item>
   </channel>
 </rss>
