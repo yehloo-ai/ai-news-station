@@ -2,23 +2,55 @@ name: 生成日报静态页
 
 on:
   schedule:
-    # UTC 04:30 / 10:30 / 15:30 → 北京时间 12:30 / 18:30 / 23:30，每天三次
-    - cron: '30 4,10,15 * * *'
+    # Shanghai 08:07/37, 09:07/37, 10:17, 11:17, 12:43, 15:43, 18:43, 22:43, 23:43
+    - cron: '7,37 0,1 * * *'
+    - cron: '17 2,3 * * *'
+    - cron: '43 4,7,10,14,15 * * *'
+  workflow_run:
+    workflows: ['更新频道数据']
+    branches: [main]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
-  contents: write
-
-concurrency:
-  group: site-data-writers
-  cancel-in-progress: false
+  contents: read
 
 jobs:
+  gate:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.head_repository.full_name == github.repository && github.event.workflow_run.event == 'schedule')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      needed: ${{ steps.check.outputs.needed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - id: check
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == workflow_run ]]; then
+            node scripts/check-daily.mjs --fallback >> "$GITHUB_OUTPUT"
+          elif [[ "$GITHUB_EVENT_NAME" == schedule && $(TZ=Asia/Shanghai date +%H) < 08 ]]; then
+            echo "needed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "needed=true" >> "$GITHUB_OUTPUT"
+          fi
+
   build:
+    needs: gate
+    if: needs.gate.outputs.needed == 'true'
+    permissions:
+      contents: write
+    concurrency:
+      group: site-data-writers
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-node@v4
         with:
@@ -42,5 +74,20 @@ jobs:
       - name: 提交
         run: |
           node scripts/validate.mjs
+          node scripts/check-daily.mjs
           git add index.html daily data/daily data/review data/daily-index.json data/daily-latest.json data/models.json data/model-candidates.json data/funding.json data/funding-candidates.json timeline funding tools sitemap.xml robots.txt
           bash scripts/commit-data.sh "更新 AI 日报静态页与审核候选"
+
+  verify:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/check-daily.mjs --published
