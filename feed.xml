@@ -5,23 +5,71 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:02:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:21:40 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>亲历一家企业的AI原生转型，十条最佳实践</title>
-      <link>https://www.huxiu.com/article/4917591.html?f=rss</link>
-      <description>存量核心业务的 AI 变革需要自上而下推动</description>
-      <pubDate>Mon, 28 Dec 2026 13:42:50 +0800</pubDate>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4917591.html?f=rss</guid>
-      <source url="https://www.huxiu.com/article/4917591.html?f=rss">虎嗅</source>
+      <title>特朗普拒绝签署更严厉的人工智能出口管制法案——但会让它成为法律.</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act</link>
+      <description>总统唐纳德·特朗普表示,他不会签署限制中国获取先进人工智能芯片的出口管制法案,而是会让它成为法律,如CNBC早些时候所报道的那样. 特朗普在星期日的"真相社会"一篇文章中写道,新立法是"被误导"的,并将"严重损害我们的相对关系".</description>
+      <pubDate>Mon, 28 Dec 2026 10:13:10 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act">The Verge AI</source>
     </item>
     <item>
-      <title>印度举国扶持的AI独角兽，做起了中国大模型的“安装商”</title>
-      <link>https://www.huxiu.com/article/4917597.html?f=rss</link>
-      <description></description>
-      <pubDate>Mon, 28 Dec 2026 13:37:48 +0800</pubDate>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4917597.html?f=rss</guid>
-      <source url="https://www.huxiu.com/article/4917597.html?f=rss">虎嗅</source>
+      <title>我准备把我的收件箱交给人工智能</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents</link>
+      <description>我再也不想直接查看我的电子邮件收件箱了。我删除邮件,然后第二天就回来。我不从列表中订阅,然后我又被签了名。管理一个收件箱是很少值得努力的。但是我认为时间已经很近了[......]。</description>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents">The Verge AI</source>
+    </item>
+    <item>
+      <title>人工智能打破了我们对书面世界的信念</title>
+      <link>https://www.theverge.com/tech/1062023/pangram-ai-writing-2026</link>
+      <description>人工智能写作无所不在:在粉丝小说网站和主要报纸的评分页上,在你从未听说过的小文学杂志上,以及在你拥有的杂志上。 出版商正在取出其作者被可信地指责使用人工智能的书籍;文学奖被授予可能的故事。</description>
+      <pubDate>Mon, 28 Dec 2026 07:30:00 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1062023/pangram-ai-writing-2026</guid>
+      <source url="https://www.theverge.com/tech/1062023/pangram-ai-writing-2026">The Verge AI</source>
+    </item>
+    <item>
+      <title>人工智能比赛到哪里?</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win</link>
+      <description>无论我们用人工智能来达到什么目的, 感觉我们做得不够快。我们听到的很多关于人工智能竞赛的演讲, 是一个非常多才多艺的借口,</description>
+      <pubDate>Mon, 28 Dec 2026 07:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win">The Verge AI</source>
+    </item>
+    <item>
+      <title>一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频</title>
+      <link>https://www.ifanr.com/1704965?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>我们让 Opus 5.6 拍一条全网最有 AI 味的视频，它挑了一把十二块钱的红色塑料凳。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Mon, 28 Dec 2026 11:50:33 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1704965?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1704965?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>强烈推荐开启 ChatGPT 这个功能，提前感受一下 AGI</title>
+      <link>https://www.ifanr.com/1704900?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>这聊天框比我还懂我#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Mon, 28 Dec 2026 08:18:22 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1704900?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1704900?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答</title>
+      <link>https://www.qbitai.com/2026/12/519945.html</link>
+      <description>巨头集体拉闸</description>
+      <pubDate>Mon, 28 Dec 2026 07:32:44 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519945.html</guid>
+      <source url="https://www.qbitai.com/2026/12/519945.html">量子位</source>
+    </item>
+    <item>
+      <title>20%任务吃掉80%Token预算！大模型算账指南来了</title>
+      <link>https://www.qbitai.com/2026/12/519889.html</link>
+      <description>Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。</description>
+      <pubDate>Mon, 28 Dec 2026 02:58:09 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519889.html</guid>
+      <source url="https://www.qbitai.com/2026/12/519889.html">量子位</source>
     </item>
     <item>
       <title>当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」</title>
@@ -30,6 +78,14 @@
       <pubDate>Mon, 28 Dec 2026 02:00:38 +0000</pubDate>
       <guid isPermaLink="true">https://www.ifanr.com/1704707?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
       <source url="https://www.ifanr.com/1704707?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求</title>
+      <link>https://www.qbitai.com/2026/12/519877.html</link>
+      <description>6天时间，从弱BSD干到强BSD</description>
+      <pubDate>Mon, 28 Dec 2026 00:37:34 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519877.html</guid>
+      <source url="https://www.qbitai.com/2026/12/519877.html">量子位</source>
     </item>
     <item>
       <title>早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密</title>
@@ -56,6 +112,14 @@
       <source url="https://www.ithome.com/1/048/260.htm">IT之家·人工智能</source>
     </item>
     <item>
+      <title>中国药企正在探索的肾病方向，被Claude科研猜想曝光了</title>
+      <link>https://www.qbitai.com/2026/12/519838.html</link>
+      <description>7款在研，1款上市，搭建肾病新药矩阵</description>
+      <pubDate>Sun, 27 Dec 2026 11:05:09 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519838.html</guid>
+      <source url="https://www.qbitai.com/2026/12/519838.html">量子位</source>
+    </item>
+    <item>
       <title>Greg Brockman 转引 OpenAI math 仓库更新：给出完整 Birch and Swinnerton-Dyer 猜想的证明</title>
       <link>https://x.com/gdb/status/2137109245749575957</link>
       <description>Greg Brockman 转引 @danintheory 的消息，称 math 仓库于 2026 年 12 月 25 日做了更新，内容包括完整 Birch and Swinnerton-Dyer 猜想的证明以及一些相关理论发展。详情见 GitHub 仓库 openai/math 的 history.md。</description>
@@ -80,30 +144,6 @@
       <source url="https://x.com/addyosmani/status/2137071457217786299">X：Addy Osmani (@addyosmani)</source>
     </item>
     <item>
-      <title>237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」</title>
-      <link>https://www.qbitai.com/2026/12/519778.html</link>
-      <description>神经网络只是通向AGI的「脚手架」吗？</description>
-      <pubDate>Sun, 27 Dec 2026 04:32:38 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519778.html</guid>
-      <source url="https://www.qbitai.com/2026/12/519778.html">量子位</source>
-    </item>
-    <item>
-      <title>暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness</title>
-      <link>https://www.qbitai.com/2026/12/519770.html</link>
-      <description>终极目标是亲手下架Claude Code</description>
-      <pubDate>Sun, 27 Dec 2026 02:20:08 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519770.html</guid>
-      <source url="https://www.qbitai.com/2026/12/519770.html">量子位</source>
-    </item>
-    <item>
-      <title>原来OpenAI找到了数学猜想的万能钥匙！</title>
-      <link>https://www.qbitai.com/2026/12/519757.html</link>
-      <description>张量的欧几里得几何</description>
-      <pubDate>Sun, 27 Dec 2026 02:15:14 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519757.html</guid>
-      <source url="https://www.qbitai.com/2026/12/519757.html">量子位</source>
-    </item>
-    <item>
       <title>Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查</title>
       <link>https://x.com/bcherny/status/2136982002243101156</link>
       <description>Boris Cherny 分享一条适合大型存量代码库的提示词：让 Claude 查看每一个历史 bug 和回归，实现能防止它们的 CI 检查，优先使用类型和 lint 规则等简单检查，并迭代优化直到找到可防止约 90% 历史故障的护栏。作者称 Claude 难以达到 90%，但在 Claude Code 代码库上工作一夜后轻松达到了约 30-40%。</description>
@@ -126,46 +166,6 @@
       <pubDate>Sat, 26 Dec 2026 07:18:29 +0000</pubDate>
       <guid isPermaLink="true">https://x.com/addyosmani/status/2136723307953262903</guid>
       <source url="https://x.com/addyosmani/status/2136723307953262903">X：Addy Osmani (@addyosmani)</source>
-    </item>
-    <item>
-      <title>OpenAI 的 GPT 6.3 Astra 越来越难控制</title>
-      <link>https://www.youtube.com/shorts/gizPI5W0L4g</link>
-      <description></description>
-      <pubDate>Sat, 26 Dec 2026 07:06:07 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/shorts/gizPI5W0L4g</guid>
-      <source url="https://www.youtube.com/shorts/gizPI5W0L4g">Two Minute Papers</source>
-    </item>
-    <item>
-      <title>OpenAI要办学校了，年薪270万招六边形校长</title>
-      <link>https://www.qbitai.com/2026/12/519708.html</link>
-      <description>OpenAI要办学校了。</description>
-      <pubDate>Sat, 26 Dec 2026 06:43:31 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519708.html</guid>
-      <source url="https://www.qbitai.com/2026/12/519708.html">量子位</source>
-    </item>
-    <item>
-      <title>早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻</title>
-      <link>https://www.ifanr.com/1704652?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1704652?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1704652?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议</title>
-      <link>https://www.ithome.com/1/047/774.htm</link>
-      <description>《科学》期刊刊登的一项研究测试了 9 家供应商的 13 款 AI 模型，包括 GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7，在 30 个模拟就医场景中进行了约 360 场对话。</description>
-      <pubDate>Fri, 25 Dec 2026 23:40:43 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ithome.com/1/047/774.htm</guid>
-      <source url="https://www.ithome.com/1/047/774.htm">IT之家·人工智能</source>
-    </item>
-    <item>
-      <title>蚂蚁百灵开源 Ling-3.3-flash：1M Token 上下文，智能指数从 30 提升至 41</title>
-      <link>https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash</link>
-      <description>蚂蚁百灵正式发布并开源多模态模型 Ling-3.3-flash，支持原生 1M Token 上下文，总参数约 560B、激活参数约 25B。</description>
-      <pubDate>Fri, 25 Dec 2026 16:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash</guid>
-      <source url="https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash">蚂蚁百灵：Developer Blog（网页）</source>
     </item>
   </channel>
 </rss>
