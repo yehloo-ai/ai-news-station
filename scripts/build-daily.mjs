@@ -5,6 +5,8 @@
 import { writeFileSync, mkdirSync, readdirSync, readFileSync, existsSync, renameSync } from 'node:fs';
 import core from '../assets/station-core.js';
 
+import {checkEdition, retry, shanghai} from './daily-sync.mjs';
+
 const SITE = 'https://yehloo-ai.github.io/ai-news-station';
 const AIHOT = 'https://aihot.news/api/v1';
 const FETCH_DAYS = 10;
@@ -14,8 +16,9 @@ const HEADERS = {
 };
 
 // 北京时间日期（UTC+8）
+const started = Date.now();
 function bjDate(offsetDays = 0) {
-  return new Date(Date.now() + 8 * 3600e3 + offsetDays * 86400e3).toISOString().slice(0, 10);
+  return new Date(started + 8 * 3600e3 + offsetDays * 86400e3).toISOString().slice(0, 10);
 }
 
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -48,6 +51,21 @@ async function fetchDaily(date) {
 mkdirSync('data/daily', { recursive: true });
 const today = bjDate(0);
 const corrections = [];
+const online = !process.argv.includes('--offline');
+if (online) {
+  const previous = ['data/daily-latest.json', `data/daily/${today}.json`]
+    .filter(path => existsSync(path)).map(path => JSON.parse(readFileSync(path, 'utf8')));
+  try {
+    const edition = await retry(async () => checkEdition(await fetchDaily(today), today, previous));
+    checkEdition(edition, shanghai().date, previous);
+    const path = `data/daily/${today}.json`;
+    writeFileSync(path + '.tmp', JSON.stringify(edition, null, 2) + '\n');
+    renameSync(path + '.tmp', path);
+  } catch (error) {
+    console.error(`::error::Shanghai daily expected ${today}, retained ${previous[0]?.date ?? 'none'}: ${error.message}`);
+    throw error;
+  }
+}
 for (const file of readdirSync('data/daily').filter(f => /^\d{4}-\d{2}-\d{2}\.json$/.test(f))) {
   const data = JSON.parse(readFileSync(`data/daily/${file}`, 'utf8'));
   if (core.validSnapshot(data, file.slice(0, 10))) continue;
@@ -58,12 +76,14 @@ for (const file of readdirSync('data/daily').filter(f => /^\d{4}-\d{2}-\d{2}\.js
   corrections.push({requested: file.slice(0, 10), actual: core.validSnapshot(data) ? data.date : null});
   console.warn(`::warning::Quarantined invalid archive ${file}`);
 }
-for (let i = 0; i < (process.argv.includes('--offline') ? 0 : FETCH_DAYS); i++) {
+for (let i = 1; online && i < FETCH_DAYS; i++) {
   const date = bjDate(-i);
   const cachePath = `data/daily/${date}.json`;
-  // 历史日期已有缓存就不重拉；今天的每次都刷新（当日内容会增长）
-  if (date !== today && existsSync(cachePath)) continue;
-  const data = await fetchDaily(date);
+  if (existsSync(cachePath)) continue;
+  const data = await fetchDaily(date).catch(error => {
+    console.warn('::warning::' + error.message);
+    return null;
+  });
   if (data) {
     writeFileSync(cachePath, JSON.stringify(data, null, 2) + '\n');
     console.log(`fetched ${date}: ${data.sections.reduce((n, s) => n + (s.items?.length || 0), 0)} items`);
@@ -75,6 +95,7 @@ for (let i = 0; i < (process.argv.includes('--offline') ? 0 : FETCH_DAYS); i++) 
 // ── 2. 从缓存渲染所有日报页 ──
 const dates = readdirSync('data/daily').filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f))
   .map((f) => f.slice(0, 10)).sort().reverse();
+if (online && dates[0] !== today) throw new Error("Unexpected archive date " + dates[0]);
 
 const PAGE_CSS = `
   * { margin:0; padding:0; box-sizing:border-box; }
