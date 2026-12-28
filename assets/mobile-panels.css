@@ -284,3 +284,17 @@ html { scroll-padding-bottom:calc(112px + env(safe-area-inset-bottom)); }
 @media (max-width: 365px) {
   .mobile-header:has(.back-to-top.visible) .chronicle-tab span { display:none; }
 }
+
+/* 精选、动态将标签行留给摘要。展开按钮与来源同排，避免遮住正文。 */
+:is(#allListWrap, .main:has(.featured-controls)) .dnp-row .card-tags { display:none; }
+:is(#allListWrap, .main:has(.featured-controls)) .dnp-row:not(.summary-open)
+  :is(.card-desc,.feat-tl-desc):not(.desktop-url) { -webkit-line-clamp:3; }
+:is(#allListWrap, .main:has(.featured-controls)) .dnp-row:has(.summary-toggle:not([hidden])) .card {
+  padding-block:12px;
+}
+:is(#allListWrap, .main:has(.featured-controls)) .dnp-row:has(.summary-toggle:not([hidden])) .card-source {
+  padding-right:76px;
+}
+:is(#allListWrap, .main:has(.featured-controls)) .dnp-row .summary-toggle {
+  position:absolute; top:0; bottom:auto;
+}
