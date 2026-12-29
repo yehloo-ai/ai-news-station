@@ -2447,5 +2447,23 @@
     "summary": "蚂蚁百灵正式发布并开源多模态模型 Ling-3.3-flash，支持原生 1M Token 上下文，总参数约 560B、激活参数约 25B。",
     "sourceUrl": "https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash",
     "sourceName": "蚂蚁百灵：Developer Blog（网页）"
+  },
+  {
+    "observedDate": "2026-12-29",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Sand.ai 开源 482B 参数视频生成基座模型 MAGI-2",
+    "summary": "Sand.ai 宣布 MAGI-2 基座模型开源，这是一个 482B 参数、每 token 约 27B 激活的前沿视频生成模型，权重和推理代码已上架 GitHub 和 Hugging Face。模型支持 T2V、R2V 和带首帧控制的 I2V，可结合图像、视频和音频参考进行原生音视频生成，16 步采样且无需 CFG，支持 540p 与 720p 同步音频视频，帧率为 25 或 12.5 fps。",
+    "sourceUrl": "https://x.com/SandAI_HQ/status/2137579376325886436",
+    "sourceName": "X：Sand.ai (@SandAI_HQ)"
+  },
+  {
+    "observedDate": "2026-12-29",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "蚂蚁数科发布 0.8B 文档 OCR 模型 DT-OCR-1.0",
+    "summary": "蚂蚁数科（Ant Digital Technologies）基于 Qwen3.5 微调发布 0.8B 轻量文档 OCR 模型 DT-OCR-1.0，支持印刷文本识别、数学公式转 LaTeX 和复杂表格结构重建。",
+    "sourceUrl": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+    "sourceName": "蚂蚁 inclusionAI：HuggingFace 新模型"
   }
 ]
