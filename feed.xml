@@ -5,8 +5,16 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 16:30:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:41:50 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic 的道歉，难平Claude“偷窥”的争议</title>
+      <link>https://www.huxiu.com/article/4918229.html?f=rss</link>
+      <description></description>
+      <pubDate>Wed, 30 Dec 2026 02:18:43 +0800</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4918229.html?f=rss</guid>
+      <source url="https://www.huxiu.com/article/4918229.html?f=rss">虎嗅</source>
+    </item>
     <item>
       <title>谷歌披露攻击者窃取 Gemini 4 Hydrogen 和 Carbon 部分代码</title>
       <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
@@ -158,14 +166,6 @@
       <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.41493</guid>
       <source url="https://arxiv.org/abs/2612.41493">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>AutoResearch-SQL: 为文本到SQL 模型改进评价 LLM 代理</title>
-      <link>https://arxiv.org/abs/2612.41495</link>
-      <description>改进文本到SQL模型需要研究人员确定有希望的方法,在计算预算范围内测试这些方法,并随着证据的积累修改其计划。LLM智能体能够有效地做出这些决定吗? 我们引入AutoResearch-SQL来研究</description>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41495</guid>
-      <source url="https://arxiv.org/abs/2612.41495">ArXiv NLP</source>
     </item>
   </channel>
 </rss>
