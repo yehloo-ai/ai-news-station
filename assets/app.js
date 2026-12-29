@@ -1543,7 +1543,6 @@ function renderTab(tab, items, feedErrors = [], aiHotData = null) {
     ? `<div class="error-pill">⚠ ${feedErrors.join('、')} 加载失败</div>`
     : '';
 
-  const sourcePills = '来源：' + tab.feeds.map(f => f.name).join(' | ');
   const actualSources = [...new Map(items.map(item => [item._feed?.name, item._feed])).values()].filter(Boolean);
   const sourceLine = feedSourceLine(actualSources);
 
@@ -1645,9 +1644,14 @@ function renderTab(tab, items, feedErrors = [], aiHotData = null) {
 
 function feedSourceLine(feeds, extraClass = '') {
   const list = feeds || [];
-  const sourceText = window.MobilePanels?.enabled()
-    ? '本页署名 ' + list.length + ' 个'
-    : '来源：' + list.map(feed => feed.name).join(' | ');
+  if (!window.MobilePanels?.enabled()) {
+    if (!list.length) return '';
+    return `<details class="source-pills feed-source-line desktop-sources ${extraClass}">
+      <summary>来源 ${list.length} 个<span class="source-open">展开</span><span class="source-close">收起</span></summary>
+      <div class="feed-source-text">${esc(list.map(feed => feed.name).join(' | '))}</div>
+    </details>`;
+  }
+  const sourceText = '本页署名 ' + list.length + ' 个';
   const sourceItems = list.map(feed => `
     <div class="source-popover-item">
       <span class="source-popover-dot" style="background:${esc(feed.color || '#8b949e')}"></span>
