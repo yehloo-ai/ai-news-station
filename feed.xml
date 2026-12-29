@@ -5,8 +5,56 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:10:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:30:51 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>谷歌披露攻击者窃取 Gemini 4 Hydrogen 和 Carbon 部分代码</title>
+      <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
+      <description>谷歌官方披露，2026年12月24日至25日其托管 Gemini 模型的独立云端测试环境遭网络入侵，攻击者利用涉及员工凭据的漏洞获取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个已公开模型的代码副本。</description>
+      <pubDate>Tue, 29 Dec 2026 14:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</guid>
+      <source url="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Google Blog：AI（RSS）</source>
+    </item>
+    <item>
+      <title>PlayStation 几个月来一直在你的个人数据上训练人工智能</title>
+      <link>https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training</link>
+      <description>索尼可能已经使用它自动从PlayStation账户中收集的个人数据来训练它的人工智能系统,尽管仅仅在上周才通知用户这个变化. 根据一份通知,截至12月2日,它已经发给PlayStation所有者(包括Verge编辑Tom Warren).</description>
+      <pubDate>Tue, 29 Dec 2026 08:57:14 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training</guid>
+      <source url="https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training">The Verge AI</source>
+    </item>
+    <item>
+      <title>Claude的办公室套房是走向工作场所斜坡的合乎逻辑的步骤</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop</link>
+      <description>Claude的Google Docs版本非常有道理。如果你在工作时和Claude一起花了很多时间,我知道谁在工作,那么为什么不有一个方便的地方 来在聊天机旁边建立共享文件呢?</description>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop">The Verge AI</source>
+    </item>
+    <item>
+      <title>国会大科技计划指南</title>
+      <link>https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers</link>
+      <description>民主党在2026年中期选举中谈到大科技和人工智能监管的大游戏. 1月3日来,他们会有机会将这些计划付诸行动. 此次选举以关于问责制和可负担性的信息为主,其中一些信息与对人工智能数据中心的恐惧有关.</description>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers</guid>
+      <source url="https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers">The Verge AI</source>
+    </item>
+    <item>
+      <title>Anthropic 取消了 Claude 的功能, 它静静扫描了您的设备</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
+      <description>Anthropic从Claude桌面应用软件中移除了一个侵入模块,用于静悄悄地收集一些用户设备的信息,此前的反弹将检查功能描述为"间谍软件". 未公开的"Umber Finch"模块被中国开发商WildVariable,w.</description>
+      <pubDate>Tue, 29 Dec 2026 06:11:29 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">The Verge AI</source>
+    </item>
+    <item>
+      <title>社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单</title>
+      <link>https://sspai.com/post/121846</link>
+      <description>除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon查看全文</description>
+      <pubDate>Tue, 29 Dec 2026 17:03:00 +0800</pubDate>
+      <guid isPermaLink="true">https://sspai.com/post/121846</guid>
+      <source url="https://sspai.com/post/121846">少数派</source>
+    </item>
     <item>
       <title>日媒报道称中国 AI 企业向华为昇腾集结，中芯国际代工开工率达 97%</title>
       <link>https://www.ithome.com/1/049/101.htm</link>
@@ -16,156 +64,108 @@
       <source url="https://www.ithome.com/1/049/101.htm">IT之家·人工智能</source>
     </item>
     <item>
-      <title>当 AI 成为密码学「破壁人」，手机安全的底牌是什么？</title>
-      <link>https://www.ifanr.com/1704864?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>全球密码体系加速迁移，移动终端该如何应对？#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Tue, 29 Dec 2026 04:00:51 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1704864?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1704864?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+      <title>ReBound: 为高效的曼巴预补读- 提醒边界运行</title>
+      <link>https://arxiv.org/abs/2612.41482</link>
+      <description>Mamba语言模型使自动回转解码效率高,但预填仍会通过每一层处理每个迅速的符号。我们提议ReBound,一种训练免费的读出-意识边界推算方法,在全伦格特运行选定的 Mamba 层</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41482</guid>
+      <source url="https://arxiv.org/abs/2612.41482">ArXiv AI</source>
     </item>
     <item>
-      <title>建议连夜卸载 Claude，这才叫 AI 安全</title>
-      <link>https://www.ifanr.com/1705064?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>谁允许你偷偷检查我电脑了？？#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Tue, 29 Dec 2026 02:07:36 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1705064?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1705064?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+      <title>佩内洛普国际象棋:两条胜利之路</title>
+      <link>https://arxiv.org/abs/2612.41516</link>
+      <description>佩内洛普国际象棋(Penelope Chess)最初于2013年2月14日作为Kiss国际象棋引入,是一款棋子变体,其中王后最初的位置交换,王后不捕捉且不可侵犯,王后的行动能力取决于其与t的距离.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41516</guid>
+      <source url="https://arxiv.org/abs/2612.41516">ArXiv AI</source>
     </item>
     <item>
-      <title>早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架</title>
-      <link>https://www.ifanr.com/1705017?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>· 消息称英伟达重组 AI 芯片测试团队 · 追觅最高 6000 万美元贷款获批，仍待签约 · 小鹏成立芯片公司极睿智芯，首批合作瞄准 L4 级重载运输#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Tue, 29 Dec 2026 00:41:46 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1705017?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1705017?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+      <title>Positivstellensatz 精确证书,平等特征化和精益4 Cyclic 不平等的正式证明:能力-Driven升级到DMVK核查核心的案例研究</title>
+      <link>https://arxiv.org/abs/2612.41536</link>
+      <description>我们为非负性真象x,y,z满足x^2+y^2+z^2=12的周期性不平等(x+y)/(4+yz)+(y+z)+(4+xz)+(x+z)/(4+xy)→3/2的周期性不平等提供了严格的证明. 证明使用一个受限制的Positivstellensatz证书,在正常化到第一个o后.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41536</guid>
+      <source url="https://arxiv.org/abs/2612.41536">ArXiv AI</source>
     </item>
     <item>
-      <title>派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等</title>
-      <link>https://sspai.com/post/121835</link>
-      <description>少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...查看全文</description>
-      <pubDate>Tue, 29 Dec 2026 08:26:12 +0800</pubDate>
-      <guid isPermaLink="true">https://sspai.com/post/121835</guid>
-      <source url="https://sspai.com/post/121835">少数派</source>
+      <title>人工智能 协助个性化瑜伽----改善个人和公共卫生的挑战和机遇</title>
+      <link>https://arxiv.org/abs/2612.41541</link>
+      <description>在这份蓝天报上,我们找出了人工智能研究者与瑜伽一起在医疗领域产生重大影响的挑战和机会。 瑜伽是一种全球公认的做法,将姿势、呼吸和冥想结合起来,以增进整体福祉。</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41541</guid>
+      <source url="https://arxiv.org/abs/2612.41541">ArXiv AI</source>
     </item>
     <item>
-      <title>数字生命卡兹克分享AI辅助短视频制作全套工作流</title>
-      <link>https://mp.weixin.qq.com/s/XkgIQf1z6OR-Ggl42WWLhQ</link>
-      <description>数字生命卡兹克毫无保留地分享团队折腾一年的AI辅助短视频制作全流程，覆盖脚本设计、粗剪、AI视频素材、代码动效、精剪配乐到成片。</description>
-      <pubDate>Mon, 28 Dec 2026 23:56:00 +0000</pubDate>
-      <guid isPermaLink="true">https://mp.weixin.qq.com/s/XkgIQf1z6OR-Ggl42WWLhQ</guid>
-      <source url="https://mp.weixin.qq.com/s/XkgIQf1z6OR-Ggl42WWLhQ">公众号：数字生命卡兹克</source>
+      <title>在非酒精性脂肪肝病中采用大语言系统文学筛选模式的多层次集成学习: banging and Meta-learning 框架</title>
+      <link>https://arxiv.org/abs/2612.41563</link>
+      <description>背景:系统文学筛选是劳动密集型的,虽然大型语言模型(LLMs)显示有可能使筛选自动化,但跨多个提示和LLMs的聚合策略仍然没有得到充分利用。</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41563</guid>
+      <source url="https://arxiv.org/abs/2612.41563">ArXiv AI</source>
     </item>
     <item>
-      <title>投资者认为 OpenAI 须大幅提高营收才能支撑超万亿美元潜在估值</title>
-      <link>https://www.ithome.com/1/048/825.htm</link>
-      <description>据《金融时报》报道，OpenAI 投资者认为公司须削减成本并证明能靠庞大用户群盈利，才能以超 1 万亿美元估值于 2027 年上半年上市。OpenAI 今年夏季年化营收达 500 亿美元后增速放缓，第四季度未达内部预期；仅上季度就烧掉 135 亿美元现金。</description>
-      <pubDate>Mon, 28 Dec 2026 23:39:56 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ithome.com/1/048/825.htm</guid>
-      <source url="https://www.ithome.com/1/048/825.htm">IT之家·人工智能</source>
+      <title>培训深层网络作为强化学习代理人的团队</title>
+      <link>https://arxiv.org/abs/2612.41475</link>
+      <description>反向传播的力量是现代的深层学习,然而它却需要单独的后向通过不同的激活,将生物动机的规则放在规模后面. 先前的工作引入了Weight Maximization(WM),一种局部的,后向的阶段无.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41475</guid>
+      <source url="https://arxiv.org/abs/2612.41475">ArXiv ML</source>
     </item>
     <item>
-      <title>Waymo 获宾州批准开展完全自动驾驶，费城数周内启动</title>
-      <link>https://x.com/Waymo/status/2137665269296406834</link>
-      <description>Waymo 宣布正式获准在宾夕法尼亚州开展完全自动驾驶。未来数周费城将出现无安全员的 Waymo 车辆，匹兹堡计划 2027 年跟进；公司预计在新的一年面向公众提供乘车服务。</description>
-      <pubDate>Mon, 28 Dec 2026 21:41:30 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Waymo/status/2137665269296406834</guid>
-      <source url="https://x.com/Waymo/status/2137665269296406834">X：Waymo (@Waymo)</source>
+      <title>JETO:异质治疗效果分析处理任务和结果的联合估计</title>
+      <link>https://arxiv.org/abs/2612.41513</link>
+      <description>异质处理效应估计试图说明不同共变物个体之间治疗效果如何不同,尽管每个单位只观察到一个潜在结果。</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41513</guid>
+      <source url="https://arxiv.org/abs/2612.41513">ArXiv ML</source>
     </item>
     <item>
-      <title>Greg Brockman 用手机在 Codex Cloud 上建成首个 iOS 应用</title>
-      <link>https://x.com/gdb/status/2137635018843603293</link>
-      <description>Greg Brockman 分享自己编程近 20 年但从没写过 iOS 应用，当天直接用手机在 Codex Cloud 上建成了第一个 iOS 应用，感叹构建从未如此低门槛。此前 OpenAI 开发者账号介绍，用户在桌面或移动端用 Codex Cloud 描述想要的 iOS 应用，可在聊天旁实时预览并迭代，无需 Xcode 环境。</description>
-      <pubDate>Mon, 28 Dec 2026 19:41:18 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/gdb/status/2137635018843603293</guid>
-      <source url="https://x.com/gdb/status/2137635018843603293">X：Greg Brockman (@gdb)</source>
+      <title>GSAC: 使用异质演示的引导软演员批评</title>
+      <link>https://arxiv.org/abs/2612.41519</link>
+      <description>强化学习(RL)在广泛的决策问题上取得了相当大的成功,但它往往遇到学习缓慢和抽样效率低下的问题。 从示范中学习可以通过纳入知识来缓解这些局限性。</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41519</guid>
+      <source url="https://arxiv.org/abs/2612.41519">ArXiv ML</source>
     </item>
     <item>
-      <title>Sand.ai 开源 482B 参数视频生成基座模型 MAGI-2</title>
-      <link>https://x.com/SandAI_HQ/status/2137579376325886436</link>
-      <description>Sand.ai 宣布 MAGI-2 基座模型开源，这是一个 482B 参数、每 token 约 27B 激活的前沿视频生成模型，权重和推理代码已上架 GitHub 和 Hugging Face。模型支持 T2V、R2V 和带首帧控制的 I2V，可结合图像、视频和音频参考进行原生音视频生成，16 步采样且无需 CFG，支持 540p 与 720p 同步音频视频，帧率为 25 或 12.5 fps。</description>
-      <pubDate>Mon, 28 Dec 2026 16:00:12 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/SandAI_HQ/status/2137579376325886436</guid>
-      <source url="https://x.com/SandAI_HQ/status/2137579376325886436">X：Sand.ai (@SandAI_HQ)</source>
+      <title>回归状态:明确的持续控制实体状态世界模式</title>
+      <link>https://arxiv.org/abs/2612.41525</link>
+      <description>模型预测控制(TD-MPC)及其近期变体的时差学习,通过学习面向任务的潜在动态和完全在潜在空间进行短视规划,实现了强大的连续控制性能。</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41525</guid>
+      <source url="https://arxiv.org/abs/2612.41525">ArXiv ML</source>
     </item>
     <item>
-      <title>特朗普拒绝签署更严厉的人工智能出口管制法案——但会让它成为法律.</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act</link>
-      <description>总统唐纳德·特朗普表示,他不会签署限制中国获取先进人工智能芯片的出口管制法案,而是会让它成为法律,如CNBC早些时候所报道的那样. 特朗普在星期日的"真相社会"一篇文章中写道,新立法是"被误导"的,并将"严重损害我们的相对关系".</description>
-      <pubDate>Mon, 28 Dec 2026 10:13:10 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act">The Verge AI</source>
+      <title>直接通过 SGD 连接到什么? 四舍五入的激活和量化的重量</title>
+      <link>https://arxiv.org/abs/2612.41547</link>
+      <description>数位重量和激活的网络是低廉但很难训练的,因为四舍五入的衍生工具几乎是零的。标准补救措施是直通估计器(STE),这是前传的刻意虚构。</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41547</guid>
+      <source url="https://arxiv.org/abs/2612.41547">ArXiv ML</source>
     </item>
     <item>
-      <title>腾讯混元发布 Hypa 物理智能体框架并训练出 Hy4-Hypa</title>
-      <link>https://mp.weixin.qq.com/s/f3ig9pPR6kwfLw0kiBjuwg</link>
-      <description>腾讯混元发布 Hypa（Hunyuan Physical Agent），复用 Claude Code、Codex 等 Coding Agent 脚手架，仅以 /spec、/status、/observe、/act、/finish 五个极简工具接口连接物理世界，并开源无特权信息的 RUA 运行框架。</description>
-      <pubDate>Mon, 28 Dec 2026 14:19:09 +0000</pubDate>
-      <guid isPermaLink="true">https://mp.weixin.qq.com/s/f3ig9pPR6kwfLw0kiBjuwg</guid>
-      <source url="https://mp.weixin.qq.com/s/f3ig9pPR6kwfLw0kiBjuwg">公众号：腾讯混元</source>
+      <title>南亚和东南亚英语者自动语音识别中的比阿斯语</title>
+      <link>https://arxiv.org/abs/2612.41478</link>
+      <description>自动语音识别(ASR)对一些发言者比对另一些发言者效果更好,然而评价往往将非母语的英语发言者集中到一个小组或集中关注单一口音。 我们调查整个南部和东南部的英语ASR的口音偏差。</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41478</guid>
+      <source url="https://arxiv.org/abs/2612.41478">ArXiv NLP</source>
     </item>
     <item>
-      <title>我准备把我的收件箱交给人工智能</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents</link>
-      <description>我再也不想直接查看我的电子邮件收件箱了。我删除邮件,然后第二天就回来。我不从列表中订阅,然后我又被签了名。管理一个收件箱是很少值得努力的。但是我认为时间已经很近了[......]。</description>
-      <pubDate>Mon, 28 Dec 2026 08:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents">The Verge AI</source>
+      <title>语言模式中的性别组成协会</title>
+      <link>https://arxiv.org/abs/2612.41493</link>
+      <description>性别协会审计通常孤立地评分提示,尽管语言模型表达的关联可能取决于提示是如何结合的。 我们问孤立的提示效应是否足以预测在联合背景下实现的关联。</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41493</guid>
+      <source url="https://arxiv.org/abs/2612.41493">ArXiv NLP</source>
     </item>
     <item>
-      <title>Musk 转发网友整理的 LeCun AI 预测反例网站，逐条列出 18 个例证</title>
-      <link>https://x.com/elonmusk/status/2137530157770404248</link>
-      <description>Musk 转发并配文 lol，引用了网友对 LeCun 预测争议的梳理：一位网友 Mikhail Samin 专门建立网站，翻查过去十年的演讲、采访、论文和推文，逐项验证 LeCun 的公开判断，最初列出 11 个反例，当天增至 18 个，覆盖 GPT-4、DeepSeek-V3.2、Toolformer、o1、Gemini 1.5 Pro、AlphaEvolve 等案例，并附原始出处和实验数据；网站同时保留三条作者认为至今仍成立的判断，如 LLM 仍会产生幻觉。</description>
-      <pubDate>Mon, 28 Dec 2026 12:44:37 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/elonmusk/status/2137530157770404248</guid>
-      <source url="https://x.com/elonmusk/status/2137530157770404248">X：Elon Musk (@elonmusk, xAI)</source>
-    </item>
-    <item>
-      <title>人工智能打破了我们对书面世界的信念</title>
-      <link>https://www.theverge.com/tech/1062023/pangram-ai-writing-2026</link>
-      <description>人工智能写作无所不在:在粉丝小说网站和主要报纸的评分页上,在你从未听说过的小文学杂志上,以及在你拥有的杂志上。 出版商正在取出其作者被可信地指责使用人工智能的书籍;文学奖被授予可能的故事。</description>
-      <pubDate>Mon, 28 Dec 2026 07:30:00 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1062023/pangram-ai-writing-2026</guid>
-      <source url="https://www.theverge.com/tech/1062023/pangram-ai-writing-2026">The Verge AI</source>
-    </item>
-    <item>
-      <title>人工智能比赛到哪里?</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win</link>
-      <description>无论我们用人工智能来达到什么目的, 感觉我们做得不够快。我们听到的很多关于人工智能竞赛的演讲, 是一个非常多才多艺的借口,</description>
-      <pubDate>Mon, 28 Dec 2026 07:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win">The Verge AI</source>
-    </item>
-    <item>
-      <title>一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频</title>
-      <link>https://www.ifanr.com/1704965?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>我们让 Opus 5.6 拍一条全网最有 AI 味的视频，它挑了一把十二块钱的红色塑料凳。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Mon, 28 Dec 2026 11:50:33 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1704965?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1704965?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>强烈推荐开启 ChatGPT 这个功能，提前感受一下 AGI</title>
-      <link>https://www.ifanr.com/1704900?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>这聊天框比我还懂我#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Mon, 28 Dec 2026 08:18:22 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1704900?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1704900?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答</title>
-      <link>https://www.qbitai.com/2026/12/519945.html</link>
-      <description>巨头集体拉闸</description>
-      <pubDate>Mon, 28 Dec 2026 07:32:44 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/519945.html</guid>
-      <source url="https://www.qbitai.com/2026/12/519945.html">量子位</source>
-    </item>
-    <item>
-      <title>蚂蚁数科发布 0.8B 文档 OCR 模型 DT-OCR-1.0</title>
-      <link>https://huggingface.co/inclusionAI/DT-OCR-1.0</link>
-      <description>蚂蚁数科（Ant Digital Technologies）基于 Qwen3.5 微调发布 0.8B 轻量文档 OCR 模型 DT-OCR-1.0，支持印刷文本识别、数学公式转 LaTeX 和复杂表格结构重建。</description>
-      <pubDate>Mon, 28 Dec 2026 06:04:19 +0000</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/inclusionAI/DT-OCR-1.0</guid>
-      <source url="https://huggingface.co/inclusionAI/DT-OCR-1.0">蚂蚁 inclusionAI：HuggingFace 新模型</source>
+      <title>AutoResearch-SQL: 为文本到SQL 模型改进评价 LLM 代理</title>
+      <link>https://arxiv.org/abs/2612.41495</link>
+      <description>改进文本到SQL模型需要研究人员确定有希望的方法,在计算预算范围内测试这些方法,并随着证据的积累修改其计划。LLM智能体能够有效地做出这些决定吗? 我们引入AutoResearch-SQL来研究</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41495</guid>
+      <source url="https://arxiv.org/abs/2612.41495">ArXiv NLP</source>
     </item>
   </channel>
 </rss>
