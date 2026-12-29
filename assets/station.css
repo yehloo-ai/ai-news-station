@@ -165,3 +165,23 @@
   .cat-filter-bar { float: none; margin-right: 0; }
   #allListWrap .tl-group:first-child .tl-date-divider { min-height: 0; }
 }
+
+@media (min-width: 769px) {
+  .desktop-sources > summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 28px;
+    font-size: 12px;
+    white-space: nowrap;
+    cursor: pointer;
+    list-style: none;
+  }
+  .desktop-sources > summary::-webkit-details-marker { display: none; }
+  .desktop-sources > summary span { color: var(--accent); }
+  .desktop-sources > summary:hover span { text-decoration: underline; }
+  .desktop-sources[open] .source-open,
+  .desktop-sources:not([open]) .source-close { display: none; }
+  .desktop-sources .feed-source-text { padding: 4px 0 8px; line-height: 1.9; }
+  .source-and-language:has(.desktop-sources[open]) { align-items: flex-start; }
+}
