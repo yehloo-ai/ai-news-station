@@ -5,15 +5,47 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:41:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:28:16 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Anthropic 的道歉，难平Claude“偷窥”的争议</title>
-      <link>https://www.huxiu.com/article/4918229.html?f=rss</link>
-      <description></description>
-      <pubDate>Wed, 30 Dec 2026 02:18:43 +0800</pubDate>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4918229.html?f=rss</guid>
-      <source url="https://www.huxiu.com/article/4918229.html?f=rss">虎嗅</source>
+      <title>Redwood Research 分析 AI 知识产权安全与前沿模型能力差距</title>
+      <link>https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the</link>
+      <description>Redwood Research 发布分析文章，讨论在模型权重之外，代码、数据管线与算法洞察等 AI 研发知识产权若保护不足，可能如何影响前沿模型训练能力的追赶速度。文章以算力规模、训练集群改造、数据与硬件适配等因素为框架，估算不同安全情景下的追赶时间与稳态滞后，并指出知识产权安全比模型权重安全更难保障，需要人力与物理安全措施。</description>
+      <pubDate>Wed, 30 Dec 2026 01:59:35 +0000</pubDate>
+      <guid isPermaLink="true">https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the</guid>
+      <source url="https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the">Redwood Research：Blog（RSS）</source>
+    </item>
+    <item>
+      <title>真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾</title>
+      <link>https://www.ifanr.com/1705335?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>功夫再高，也怕菜刀#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Wed, 30 Dec 2026 01:04:43 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1705335?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1705335?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体</title>
+      <link>https://www.ifanr.com/1705285?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>· 深圳明年起补贴手机等电子产品，售价超过 6000 元每件补 500 元 · Anthropic 回应 Claude 内置设备检测，确认手机端也曾开展类似测试 · 比亚迪拿到时速 120 公里 L3 测试牌照，现有车型无法 OTA#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Wed, 30 Dec 2026 00:14:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1705285?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1705285?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等</title>
+      <link>https://sspai.com/post/121914</link>
+      <description>腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。查看全文</description>
+      <pubDate>Wed, 30 Dec 2026 07:54:14 +0800</pubDate>
+      <guid isPermaLink="true">https://sspai.com/post/121914</guid>
+      <source url="https://sspai.com/post/121914">少数派</source>
+    </item>
+    <item>
+      <title>Meta的人工智能主管称人类为“愚蠢”,</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</link>
+      <description>Meta29岁的人工智能主管Alexandr Wang在今年的一次私人活动中告诉一个创业创始人的房间,他的公司和其他人正在开发的人工智能会"明显"在某个时候超越他们的能力,他报道了"纽约时报"(The New York Times),他在报纸获得的录音中说:"我们是这样的.</description>
+      <pubDate>Tue, 29 Dec 2026 17:44:41 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording">The Verge AI</source>
     </item>
     <item>
       <title>谷歌披露攻击者窃取 Gemini 4 Hydrogen 和 Carbon 部分代码</title>
@@ -58,10 +90,18 @@
     <item>
       <title>社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单</title>
       <link>https://sspai.com/post/121846</link>
-      <description>除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon查看全文</description>
+      <description>除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文</description>
       <pubDate>Tue, 29 Dec 2026 17:03:00 +0800</pubDate>
       <guid isPermaLink="true">https://sspai.com/post/121846</guid>
       <source url="https://sspai.com/post/121846">少数派</source>
+    </item>
+    <item>
+      <title>96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI</title>
+      <link>https://www.ifanr.com/1705261?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>国产算力的新家底#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Tue, 29 Dec 2026 07:00:11 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1705261?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1705261?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
     </item>
     <item>
       <title>日媒报道称中国 AI 企业向华为昇腾集结，中芯国际代工开工率达 97%</title>
@@ -126,46 +166,6 @@
       <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.41513</guid>
       <source url="https://arxiv.org/abs/2612.41513">ArXiv ML</source>
-    </item>
-    <item>
-      <title>GSAC: 使用异质演示的引导软演员批评</title>
-      <link>https://arxiv.org/abs/2612.41519</link>
-      <description>强化学习(RL)在广泛的决策问题上取得了相当大的成功,但它往往遇到学习缓慢和抽样效率低下的问题。 从示范中学习可以通过纳入知识来缓解这些局限性。</description>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41519</guid>
-      <source url="https://arxiv.org/abs/2612.41519">ArXiv ML</source>
-    </item>
-    <item>
-      <title>回归状态:明确的持续控制实体状态世界模式</title>
-      <link>https://arxiv.org/abs/2612.41525</link>
-      <description>模型预测控制(TD-MPC)及其近期变体的时差学习,通过学习面向任务的潜在动态和完全在潜在空间进行短视规划,实现了强大的连续控制性能。</description>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41525</guid>
-      <source url="https://arxiv.org/abs/2612.41525">ArXiv ML</source>
-    </item>
-    <item>
-      <title>直接通过 SGD 连接到什么? 四舍五入的激活和量化的重量</title>
-      <link>https://arxiv.org/abs/2612.41547</link>
-      <description>数位重量和激活的网络是低廉但很难训练的,因为四舍五入的衍生工具几乎是零的。标准补救措施是直通估计器(STE),这是前传的刻意虚构。</description>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41547</guid>
-      <source url="https://arxiv.org/abs/2612.41547">ArXiv ML</source>
-    </item>
-    <item>
-      <title>南亚和东南亚英语者自动语音识别中的比阿斯语</title>
-      <link>https://arxiv.org/abs/2612.41478</link>
-      <description>自动语音识别(ASR)对一些发言者比对另一些发言者效果更好,然而评价往往将非母语的英语发言者集中到一个小组或集中关注单一口音。 我们调查整个南部和东南部的英语ASR的口音偏差。</description>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41478</guid>
-      <source url="https://arxiv.org/abs/2612.41478">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>语言模式中的性别组成协会</title>
-      <link>https://arxiv.org/abs/2612.41493</link>
-      <description>性别协会审计通常孤立地评分提示,尽管语言模型表达的关联可能取决于提示是如何结合的。 我们问孤立的提示效应是否足以预测在联合背景下实现的关联。</description>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41493</guid>
-      <source url="https://arxiv.org/abs/2612.41493">ArXiv NLP</source>
     </item>
   </channel>
 </rss>
