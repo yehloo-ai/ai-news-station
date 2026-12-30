@@ -5,8 +5,152 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:28:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:47:22 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google 绘制了另一个像素人工智能特征,在发布时被赞美</title>
+      <link>https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</link>
+      <description>Google去年在Pixel 10上首发后, 正在删除用于帮助您拍摄更好照片的相机教练功能。 在发给Pixel用户的电子邮件中, Google 表示相机教练将于1月3日自动从相机应用上移除, 在Pixel 10和Pixel 11设备上.</description>
+      <pubDate>Wed, 30 Dec 2026 06:00:48 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</guid>
+      <source url="https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature">The Verge AI</source>
+    </item>
+    <item>
+      <title>边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5</title>
+      <link>https://www.ifanr.com/1705424?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>国产实时交互 AI 又进化了#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Wed, 30 Dec 2026 09:41:53 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1705424?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1705424?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一</title>
+      <link>https://www.qbitai.com/2026/12/520085.html</link>
+      <description>12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列</description>
+      <pubDate>Wed, 30 Dec 2026 06:06:28 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520085.html</guid>
+      <source url="https://www.qbitai.com/2026/12/520085.html">量子位</source>
+    </item>
+    <item>
+      <title>不采用固定方法的首选方法:推断一种多标准方法及其参数,并采用事先安装的数据网络</title>
+      <link>https://arxiv.org/abs/2612.45468</link>
+      <description>多标准决策中的推理程序有助于从决策者的回答中推断出某种方法的参数,而从几个问题中推断出来。 该方法通常在引出开始前就固定了,而答案只能用来设定其参数。</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45468</guid>
+      <source url="https://arxiv.org/abs/2612.45468">ArXiv AI</source>
+    </item>
+    <item>
+      <title>一个LLM路线能穿过多少代理? 精确度, latency, 以及生产多代理运行系统的成本</title>
+      <link>https://arxiv.org/abs/2612.45484</link>
+      <description>随着子代理(工具,或技能)的迅速增加,规模化的路由成为了建设有效多代理系统的关键瓶颈. 将所有子代理在本地函数调用接口中列出,或者由于有限,提示在规模上失效.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45484</guid>
+      <source url="https://arxiv.org/abs/2612.45484">ArXiv AI</source>
+    </item>
+    <item>
+      <title>《标签不是真相:我们如何重新思考企业代理人的LLM法官的评价》</title>
+      <link>https://arxiv.org/abs/2612.45506</link>
+      <description>可靠的LLM法官是不断演变的企业代理人的审计和更新-释放层的潜在组成部分,我们研究这些法官是否能够区分成功结果和遵守标准作业程序的情况。</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45506</guid>
+      <source url="https://arxiv.org/abs/2612.45506">ArXiv AI</source>
+    </item>
+    <item>
+      <title>ScottSBDD:结构药物设计多比例图分解-强化分解</title>
+      <link>https://arxiv.org/abs/2612.45519</link>
+      <description>DiffSBDD等带条件的传播模型在分配共价键之前生成原子坐标和原子类型。我们引入了ScattSBDD,它使用几何散射来监督去诺时的相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相相接相接相接相相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45519</guid>
+      <source url="https://arxiv.org/abs/2612.45519">ArXiv AI</source>
+    </item>
+    <item>
+      <title>人工智能强化的建筑物维护综合方法</title>
+      <link>https://arxiv.org/abs/2612.45553</link>
+      <description>在商业建筑中,预防性维护计划是将技术资产基础知识转化为预定干预的人工活体,其质量取决于很少一起检查的链接:设备、要求、维护</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45553</guid>
+      <source url="https://arxiv.org/abs/2612.45553">ArXiv AI</source>
+    </item>
+    <item>
+      <title>在小Transformer和 Mamba-2 语言模型中选择固定调值和时间预算的优化器</title>
+      <link>https://arxiv.org/abs/2612.45397</link>
+      <description>语言模型预训的优化比较取决于调试协议、培训预算,以及成本是按符号计算还是按时计算。我们比较了AdamW、Muon、Shampoo和在Transformer和Mamba-2语言mod上取样的-Fisher K-FAC。</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45397</guid>
+      <source url="https://arxiv.org/abs/2612.45397">ArXiv ML</source>
+    </item>
+    <item>
+      <title>Beyond Warm Starts:当更好的发现 翻译为更好的自我改善?.</title>
+      <link>https://arxiv.org/abs/2612.45398</link>
+      <description>arXiv:2612.45398v1 Announce Type: new Abstract: Evaluating self-improving agents by best-so-far candidates hides whether finite feedback can deploy discoveries or select useful parents. Under exact expressivity parity ($\mathcal{F}_{\mathcal{L}}=\mathcal{F}_0$) across ten multifidelity physics tasks</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45398</guid>
+      <source url="https://arxiv.org/abs/2612.45398">ArXiv ML</source>
+    </item>
+    <item>
+      <title>财务时序生成:分类学、评价、数据集和公开挑战的系统调查</title>
+      <link>https://arxiv.org/abs/2612.45402</link>
+      <description>生成式人工智能的快速发展催化了量化金融的范式转变,从传统的点预测向全面的金融时间序列生成(FTSG)的过渡,跨越了外推,冲出.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45402</guid>
+      <source url="https://arxiv.org/abs/2612.45402">ArXiv ML</source>
+    </item>
+    <item>
+      <title>压缩空气系统的数据有效预报:再培训取而代之的是更多数据</title>
+      <link>https://arxiv.org/abs/2612.45444</link>
+      <description>压缩空气是工业中广泛使用但耗能密集的公用事业,使需求预测成为能源效率和智能系统控制的重要杠杆。</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45444</guid>
+      <source url="https://arxiv.org/abs/2612.45444">ArXiv ML</source>
+    </item>
+    <item>
+      <title>机器学习放射性监测系统</title>
+      <link>https://arxiv.org/abs/2612.45478</link>
+      <description>Radon(Rn)是细胞因其放射性而面临的生物威胁,它能够穿透人体并破坏细胞DNA,引起突变并干扰细胞的分泌。</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45478</guid>
+      <source url="https://arxiv.org/abs/2612.45478">ArXiv ML</source>
+    </item>
+    <item>
+      <title>对有能力的法学硕士的有天赋的教育:当每个答案都是正确的时,如何改进教学</title>
+      <link>https://arxiv.org/abs/2612.45520</link>
+      <description>当学生已经得到正确的答案时,教师还能有什么改进呢?我们利用天赋的教育,研究在精准度接近时,内容简洁的教学如何改变大语言模型(LLMs)的效率和解决方案策略。</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45520</guid>
+      <source url="https://arxiv.org/abs/2612.45520">ArXiv NLP</source>
+    </item>
+    <item>
+      <title>使用单托肯 Can 来引导改变语言模型的策略选择</title>
+      <link>https://arxiv.org/abs/2612.45557</link>
+      <description>使用单个符号引导可以改变语言模型对策略的选择,而不规定一种方法吗? 我们选择30个向导通道,通过它们与符号输出向量的对接,并只在思考时应用固定的抵消。</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45557</guid>
+      <source url="https://arxiv.org/abs/2612.45557">ArXiv NLP</source>
+    </item>
+    <item>
+      <title>BRACE-KV: KV- Cache 压缩的风险控制预算选择</title>
+      <link>https://arxiv.org/abs/2612.45573</link>
+      <description>KV- cache 内存是长文 LLM 推论的一个主要瓶颈。 大多数现有的 KV- cache 压缩方法会为所有请求分配固定的缓存预算, 导致过度分配, KV 缓存被浪费, 或者分配不足, 可能导致</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45573</guid>
+      <source url="https://arxiv.org/abs/2612.45573">ArXiv NLP</source>
+    </item>
+    <item>
+      <title>是什么使得在协作导航中的对话成功?</title>
+      <link>https://arxiv.org/abs/2612.45603</link>
+      <description>当人们一起航行时,他们从环境中获得知识,并通过语言进行交流,以建立一个共同的精神模式。 当他们不知道对方在哪里,特别是在户外学习不足时,他们是如何这样做的。</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45603</guid>
+      <source url="https://arxiv.org/abs/2612.45603">ArXiv NLP</source>
+    </item>
+    <item>
+      <title>AEO和地球观测组织人工智能源选择:一个模型的控制测量</title>
+      <link>https://arxiv.org/abs/2612.45621</link>
+      <description>当一个人工智能解答引擎从几个检索来源中生成一个答案时,这些来源在模型上下文中的顺序可能会影响它引用的哪个。 对于解答引擎优化(AEO)和基因引擎优化(GEO)来说,这个 c</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45621</guid>
+      <source url="https://arxiv.org/abs/2612.45621">ArXiv NLP</source>
+    </item>
     <item>
       <title>Redwood Research 分析 AI 知识产权安全与前沿模型能力差距</title>
       <link>https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the</link>
@@ -22,150 +166,6 @@
       <pubDate>Wed, 30 Dec 2026 01:04:43 +0000</pubDate>
       <guid isPermaLink="true">https://www.ifanr.com/1705335?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
       <source url="https://www.ifanr.com/1705335?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体</title>
-      <link>https://www.ifanr.com/1705285?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>· 深圳明年起补贴手机等电子产品，售价超过 6000 元每件补 500 元 · Anthropic 回应 Claude 内置设备检测，确认手机端也曾开展类似测试 · 比亚迪拿到时速 120 公里 L3 测试牌照，现有车型无法 OTA#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Wed, 30 Dec 2026 00:14:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1705285?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1705285?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等</title>
-      <link>https://sspai.com/post/121914</link>
-      <description>腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。查看全文</description>
-      <pubDate>Wed, 30 Dec 2026 07:54:14 +0800</pubDate>
-      <guid isPermaLink="true">https://sspai.com/post/121914</guid>
-      <source url="https://sspai.com/post/121914">少数派</source>
-    </item>
-    <item>
-      <title>Meta的人工智能主管称人类为“愚蠢”,</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</link>
-      <description>Meta29岁的人工智能主管Alexandr Wang在今年的一次私人活动中告诉一个创业创始人的房间,他的公司和其他人正在开发的人工智能会"明显"在某个时候超越他们的能力,他报道了"纽约时报"(The New York Times),他在报纸获得的录音中说:"我们是这样的.</description>
-      <pubDate>Tue, 29 Dec 2026 17:44:41 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording">The Verge AI</source>
-    </item>
-    <item>
-      <title>谷歌披露攻击者窃取 Gemini 4 Hydrogen 和 Carbon 部分代码</title>
-      <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
-      <description>谷歌官方披露，2026年12月24日至25日其托管 Gemini 模型的独立云端测试环境遭网络入侵，攻击者利用涉及员工凭据的漏洞获取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两个已公开模型的代码副本。</description>
-      <pubDate>Tue, 29 Dec 2026 14:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</guid>
-      <source url="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Google Blog：AI（RSS）</source>
-    </item>
-    <item>
-      <title>PlayStation 几个月来一直在你的个人数据上训练人工智能</title>
-      <link>https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training</link>
-      <description>索尼可能已经使用它自动从PlayStation账户中收集的个人数据来训练它的人工智能系统,尽管仅仅在上周才通知用户这个变化. 根据一份通知,截至12月2日,它已经发给PlayStation所有者(包括Verge编辑Tom Warren).</description>
-      <pubDate>Tue, 29 Dec 2026 08:57:14 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training</guid>
-      <source url="https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training">The Verge AI</source>
-    </item>
-    <item>
-      <title>Claude的办公室套房是走向工作场所斜坡的合乎逻辑的步骤</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop</link>
-      <description>Claude的Google Docs版本非常有道理。如果你在工作时和Claude一起花了很多时间,我知道谁在工作,那么为什么不有一个方便的地方 来在聊天机旁边建立共享文件呢?</description>
-      <pubDate>Tue, 29 Dec 2026 08:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop">The Verge AI</source>
-    </item>
-    <item>
-      <title>国会大科技计划指南</title>
-      <link>https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers</link>
-      <description>民主党在2026年中期选举中谈到大科技和人工智能监管的大游戏. 1月3日来,他们会有机会将这些计划付诸行动. 此次选举以关于问责制和可负担性的信息为主,其中一些信息与对人工智能数据中心的恐惧有关.</description>
-      <pubDate>Tue, 29 Dec 2026 08:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers</guid>
-      <source url="https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers">The Verge AI</source>
-    </item>
-    <item>
-      <title>Anthropic 取消了 Claude 的功能, 它静静扫描了您的设备</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
-      <description>Anthropic从Claude桌面应用软件中移除了一个侵入模块,用于静悄悄地收集一些用户设备的信息,此前的反弹将检查功能描述为"间谍软件". 未公开的"Umber Finch"模块被中国开发商WildVariable,w.</description>
-      <pubDate>Tue, 29 Dec 2026 06:11:29 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">The Verge AI</source>
-    </item>
-    <item>
-      <title>社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单</title>
-      <link>https://sspai.com/post/121846</link>
-      <description>除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文</description>
-      <pubDate>Tue, 29 Dec 2026 17:03:00 +0800</pubDate>
-      <guid isPermaLink="true">https://sspai.com/post/121846</guid>
-      <source url="https://sspai.com/post/121846">少数派</source>
-    </item>
-    <item>
-      <title>96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI</title>
-      <link>https://www.ifanr.com/1705261?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>国产算力的新家底#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Tue, 29 Dec 2026 07:00:11 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1705261?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1705261?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>日媒报道称中国 AI 企业向华为昇腾集结，中芯国际代工开工率达 97%</title>
-      <link>https://www.ithome.com/1/049/101.htm</link>
-      <description>《日经中文网》报道称 DeepSeek、月之暗面、稀宇科技等中国 AI 企业围绕华为昇腾芯片深化合作，通过技术共享应对美国管制，其中 DeepSeek 的 V4.1 Flash 训练环节同时使用英伟达和华为芯片。</description>
-      <pubDate>Tue, 29 Dec 2026 06:59:24 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ithome.com/1/049/101.htm</guid>
-      <source url="https://www.ithome.com/1/049/101.htm">IT之家·人工智能</source>
-    </item>
-    <item>
-      <title>ReBound: 为高效的曼巴预补读- 提醒边界运行</title>
-      <link>https://arxiv.org/abs/2612.41482</link>
-      <description>Mamba语言模型使自动回转解码效率高,但预填仍会通过每一层处理每个迅速的符号。我们提议ReBound,一种训练免费的读出-意识边界推算方法,在全伦格特运行选定的 Mamba 层</description>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41482</guid>
-      <source url="https://arxiv.org/abs/2612.41482">ArXiv AI</source>
-    </item>
-    <item>
-      <title>佩内洛普国际象棋:两条胜利之路</title>
-      <link>https://arxiv.org/abs/2612.41516</link>
-      <description>佩内洛普国际象棋(Penelope Chess)最初于2013年2月14日作为Kiss国际象棋引入,是一款棋子变体,其中王后最初的位置交换,王后不捕捉且不可侵犯,王后的行动能力取决于其与t的距离.</description>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41516</guid>
-      <source url="https://arxiv.org/abs/2612.41516">ArXiv AI</source>
-    </item>
-    <item>
-      <title>Positivstellensatz 精确证书,平等特征化和精益4 Cyclic 不平等的正式证明:能力-Driven升级到DMVK核查核心的案例研究</title>
-      <link>https://arxiv.org/abs/2612.41536</link>
-      <description>我们为非负性真象x,y,z满足x^2+y^2+z^2=12的周期性不平等(x+y)/(4+yz)+(y+z)+(4+xz)+(x+z)/(4+xy)→3/2的周期性不平等提供了严格的证明. 证明使用一个受限制的Positivstellensatz证书,在正常化到第一个o后.</description>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41536</guid>
-      <source url="https://arxiv.org/abs/2612.41536">ArXiv AI</source>
-    </item>
-    <item>
-      <title>人工智能 协助个性化瑜伽----改善个人和公共卫生的挑战和机遇</title>
-      <link>https://arxiv.org/abs/2612.41541</link>
-      <description>在这份蓝天报上,我们找出了人工智能研究者与瑜伽一起在医疗领域产生重大影响的挑战和机会。 瑜伽是一种全球公认的做法,将姿势、呼吸和冥想结合起来,以增进整体福祉。</description>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41541</guid>
-      <source url="https://arxiv.org/abs/2612.41541">ArXiv AI</source>
-    </item>
-    <item>
-      <title>在非酒精性脂肪肝病中采用大语言系统文学筛选模式的多层次集成学习: banging and Meta-learning 框架</title>
-      <link>https://arxiv.org/abs/2612.41563</link>
-      <description>背景:系统文学筛选是劳动密集型的,虽然大型语言模型(LLMs)显示有可能使筛选自动化,但跨多个提示和LLMs的聚合策略仍然没有得到充分利用。</description>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41563</guid>
-      <source url="https://arxiv.org/abs/2612.41563">ArXiv AI</source>
-    </item>
-    <item>
-      <title>培训深层网络作为强化学习代理人的团队</title>
-      <link>https://arxiv.org/abs/2612.41475</link>
-      <description>反向传播的力量是现代的深层学习,然而它却需要单独的后向通过不同的激活,将生物动机的规则放在规模后面. 先前的工作引入了Weight Maximization(WM),一种局部的,后向的阶段无.</description>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41475</guid>
-      <source url="https://arxiv.org/abs/2612.41475">ArXiv ML</source>
-    </item>
-    <item>
-      <title>JETO:异质治疗效果分析处理任务和结果的联合估计</title>
-      <link>https://arxiv.org/abs/2612.41513</link>
-      <description>异质处理效应估计试图说明不同共变物个体之间治疗效果如何不同,尽管每个单位只观察到一个潜在结果。</description>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.41513</guid>
-      <source url="https://arxiv.org/abs/2612.41513">ArXiv ML</source>
     </item>
   </channel>
 </rss>
