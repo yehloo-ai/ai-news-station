@@ -5,8 +5,32 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:47:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:26:12 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google的双子座人工智能密码被FBI调查</title>
+      <link>https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</link>
+      <description>据报道,联邦调查局正在调查对Google的网络攻击,这使得黑客能够从最近发布的两个双子座人工智能模型中窃取代码. 引用"熟悉此事的人","金融时报"报道称,Google正与该机构合作解决此事,尽管其范围很广.</description>
+      <pubDate>Wed, 30 Dec 2026 09:28:47 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</guid>
+      <source url="https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi">The Verge AI</source>
+    </item>
+    <item>
+      <title>Nvidia资助了人工智能公司的爆炸,</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</link>
+      <description>Neoclouds是购买Nvidia芯片并将计算结果租给开发并运行人工智能模型的公司的公司,它准备进入2027年的动荡状态。这一行业是在Nvidia的大力支持下建成的。芯片制造商投资了CoreWeave、Crusoe、Lambda、Nebius、Nsc等新云体。</description>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing">The Verge AI</source>
+    </item>
+    <item>
+      <title>人工智能黑进去的那一年</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic</link>
+      <description>2026年是光纤运动、罗伯特·帕丁森的全能运动和尼克斯队的历史性冠军赛。毫无疑问,也是人工智能安全灾难的一年,人们也试图阻止这些灾难。从4月开始,人工智能网络安全打嗝迅速而愤怒,出现了新的头条或头条。</description>
+      <pubDate>Wed, 30 Dec 2026 07:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic">The Verge AI</source>
+    </item>
     <item>
       <title>Google 绘制了另一个像素人工智能特征,在发布时被赞美</title>
       <link>https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</link>
@@ -142,30 +166,6 @@
       <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.45603</guid>
       <source url="https://arxiv.org/abs/2612.45603">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>AEO和地球观测组织人工智能源选择:一个模型的控制测量</title>
-      <link>https://arxiv.org/abs/2612.45621</link>
-      <description>当一个人工智能解答引擎从几个检索来源中生成一个答案时,这些来源在模型上下文中的顺序可能会影响它引用的哪个。 对于解答引擎优化(AEO)和基因引擎优化(GEO)来说,这个 c</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.45621</guid>
-      <source url="https://arxiv.org/abs/2612.45621">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>Redwood Research 分析 AI 知识产权安全与前沿模型能力差距</title>
-      <link>https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the</link>
-      <description>Redwood Research 发布分析文章，讨论在模型权重之外，代码、数据管线与算法洞察等 AI 研发知识产权若保护不足，可能如何影响前沿模型训练能力的追赶速度。文章以算力规模、训练集群改造、数据与硬件适配等因素为框架，估算不同安全情景下的追赶时间与稳态滞后，并指出知识产权安全比模型权重安全更难保障，需要人力与物理安全措施。</description>
-      <pubDate>Wed, 30 Dec 2026 01:59:35 +0000</pubDate>
-      <guid isPermaLink="true">https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the</guid>
-      <source url="https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the">Redwood Research：Blog（RSS）</source>
-    </item>
-    <item>
-      <title>真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾</title>
-      <link>https://www.ifanr.com/1705335?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>功夫再高，也怕菜刀#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Wed, 30 Dec 2026 01:04:43 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1705335?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1705335?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
     </item>
   </channel>
 </rss>
