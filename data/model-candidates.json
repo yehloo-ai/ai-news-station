@@ -2465,5 +2465,14 @@
     "summary": "蚂蚁数科（Ant Digital Technologies）基于 Qwen3.5 微调发布 0.8B 轻量文档 OCR 模型 DT-OCR-1.0，支持印刷文本识别、数学公式转 LaTeX 和复杂表格结构重建。",
     "sourceUrl": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
     "sourceName": "蚂蚁 inclusionAI：HuggingFace 新模型"
+  },
+  {
+    "observedDate": "2026-12-30",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "字节 Seed 发布 SeedWorld 1.0 Preview 世界模型",
+    "summary": "字节 Seed 正式推出 SeedWorld 世界模型，SeedWorld 1.0 Preview 已面向受邀企业合作伙伴开放，并提供候补名单。",
+    "sourceUrl": "https://seed.bytedance.com/zh/blog/seedworld-%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83",
+    "sourceName": "字节 Seed 研究动态"
   }
 ]
