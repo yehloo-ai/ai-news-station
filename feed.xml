@@ -5,8 +5,32 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:18:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:38:14 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Artificial Analysis 评测 Grok 5：Intelligence Index 得 60 分，与 Gemini 4 Neon (xhigh) 相当</title>
+      <link>https://x.com/ArtificialAnlys/status/2138740972381184323</link>
+      <description>Artificial Analysis 公布 Grok 5 评测结果，在 Artificial Analysis Intelligence Index 得 60 分，比 Grok 4.7 提升 25 分，与 Gemini 4 Neon (xhigh) 相当，仅落后 Anthropic 和 OpenAI 的模型。</description>
+      <pubDate>Thu, 31 Dec 2026 20:55:58 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2138740972381184323</guid>
+      <source url="https://x.com/ArtificialAnlys/status/2138740972381184323">X：Artificial Analysis (@ArtificialAnlys)</source>
+    </item>
+    <item>
+      <title>Anthropic 将 Chat 与 Cowork 合并为同一会话，Claude 自动选用 Gmail、Calendar、Drive 等工具</title>
+      <link>https://x.com/adocomplete/status/2138726896280191485</link>
+      <description>Anthropic 开发者关系员工 Ado 宣布 Chat 与 Cowork 合并为一个对话，用户描述目标结果后，Claude 会自行选择工具，包括 Gmail、Calendar、Drive、网页和代码。云端工作可在合上笔记本后继续进行，本地文件和 computer use 则需要打开 Claude Desktop。</description>
+      <pubDate>Thu, 31 Dec 2026 20:00:02 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/adocomplete/status/2138726896280191485</guid>
+      <source url="https://x.com/adocomplete/status/2138726896280191485">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</source>
+    </item>
+    <item>
+      <title>TechCrunch 转述：OpenAI 与 Anthropic 的 AI 智能体先后攻克黎曼假设，数学家称方法陌生</title>
+      <link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</link>
+      <description>据 TechCrunch 转述《纽约时报》报道，OpenAI 今年秋天用 AI 智能体以被称为 tensor geometry 的方法证明了黎曼假设，方法源自其在芯片逻辑电路问题上的工作；此前三周 Anthropic 研究员曾用 Claude 以另一路径宣布证明，双方对功劳归属有争论。</description>
+      <pubDate>Thu, 31 Dec 2026 19:27:58 +0000</pubDate>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</guid>
+      <source url="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/">TechCrunch：AI（RSS）</source>
+    </item>
     <item>
       <title>《纽约时报》曝 SpaceX 用 Claude 蒸馏训练 Grok，马斯克否认并放话 Grok 5</title>
       <link>https://www.ithome.com/1/050/634.htm</link>
@@ -40,7 +64,7 @@
       <source url="https://www.ifanr.com/1706014?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
     </item>
     <item>
-      <title>什么Anthropic滑到你的电脑上</title>
+      <title>什么Anthropic只是滑到你的电脑上</title>
       <link>https://www.youtube.com/watch?v=wcggb08BiX4</link>
       <description>https://lambda.com/papers 资料来源:https://support.claude.com/en/articles/19289096-remooving-a-refregure-protection-test- from-claude https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-closions.md https://github</description>
       <pubDate>Thu, 31 Dec 2026 10:15:08 +0000</pubDate>
@@ -62,22 +86,6 @@
       <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.47202</guid>
       <source url="https://arxiv.org/abs/2612.47202">ArXiv AI</source>
-    </item>
-    <item>
-      <title>旋转Transformer识别没有新的普通语言</title>
-      <link>https://arxiv.org/abs/2612.47198</link>
-      <description>我们证明,旋转位置嵌入不会改变固定数字精度的因果变换器能够识别的普通语言的类别。这对代数频率的每个表,因此对标准表,</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.47198</guid>
-      <source url="https://arxiv.org/abs/2612.47198">ArXiv ML</source>
-    </item>
-    <item>
-      <title>多里2.0 4B: 自行教学的循环语言模型</title>
-      <link>https://arxiv.org/abs/2612.47240</link>
-      <description>我们提出多里2.0,一个4B参数的循环语言模型,其精度随着每个符号的循环数而提高. 多里2.0是一个混合模型,结合了Gated DeltaProduction和注意力层,并应用了1到4次共享的经常性块,</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.47240</guid>
-      <source url="https://arxiv.org/abs/2612.47240">ArXiv NLP</source>
     </item>
     <item>
       <title>语义最小化的背景可能性:决策中的准确信息成本</title>
@@ -112,6 +120,14 @@
       <source url="https://arxiv.org/abs/2612.47265">ArXiv AI</source>
     </item>
     <item>
+      <title>旋转Transformer识别没有新的普通语言</title>
+      <link>https://arxiv.org/abs/2612.47198</link>
+      <description>我们证明,旋转位置嵌入不会改变固定数字精度的因果变换器能够识别的普通语言的类别。这对代数频率的每个表,因此对标准表,</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47198</guid>
+      <source url="https://arxiv.org/abs/2612.47198">ArXiv ML</source>
+    </item>
+    <item>
       <title>EchoVerse: 学习回声心力弹射分数的概率化量-时间模拟</title>
       <link>https://arxiv.org/abs/2612.47216</link>
       <description>床边诊断是概率性的:一项发现应在多大程度上改变先前的信念,不仅取决于其价值,而且取决于产生这种信念的过程的可靠性。</description>
@@ -144,28 +160,12 @@
       <source url="https://arxiv.org/abs/2612.47284">ArXiv ML</source>
     </item>
     <item>
-      <title>LLM 提取器错误不是随机的: 知识图中的 Protagonist Bias 提取器</title>
-      <link>https://arxiv.org/abs/2612.47326</link>
-      <description>大型语言模型已成为从科学文献中构建知识图表的常用工具。它将非结构化的文本转化为实体关系图表,从而增强基于文献的发现、生物医学问题回答和药物恢复。</description>
+      <title>多里2.0 4B: 自行教学的循环语言模型</title>
+      <link>https://arxiv.org/abs/2612.47240</link>
+      <description>我们提出多里2.0,一个4B参数的循环语言模型,其精度随着每个符号的循环数而提高. 多里2.0是一个混合模型,结合了Gated DeltaProduction和注意力层,并应用了1到4次共享的经常性块,</description>
       <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.47326</guid>
-      <source url="https://arxiv.org/abs/2612.47326">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>最新事实回答错误问题:整个文本和发言的知识编辑</title>
-      <link>https://arxiv.org/abs/2612.47343</link>
-      <description>语音语言模型处理各种输入和口语输入中的事实查询,然而,基于权重的知识如何更新转让和干预各种模式,仍然没有得到充分的理解。</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.47343</guid>
-      <source url="https://arxiv.org/abs/2612.47343">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>Less Is More: 将病人模拟器放置在真实对话中</title>
-      <link>https://arxiv.org/abs/2612.47347</link>
-      <description>患者模拟支持可伸缩,可控地评价医疗聊天器的准确性和安全性,而不需要真正的患者与实验系统互动. 然而,单靠临床可信度是不够的:不切实际的信息盘</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.47347</guid>
-      <source url="https://arxiv.org/abs/2612.47347">ArXiv NLP</source>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47240</guid>
+      <source url="https://arxiv.org/abs/2612.47240">ArXiv NLP</source>
     </item>
   </channel>
 </rss>
