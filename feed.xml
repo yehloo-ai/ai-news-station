@@ -5,8 +5,40 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 19:26:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:00:13 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI 作弊攻防战：我们到底在防什么？</title>
+      <link>https://www.huxiu.com/article/4918634.html?f=rss</link>
+      <description></description>
+      <pubDate>Thu, 31 Dec 2026 08:55:00 +0800</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4918634.html?f=rss</guid>
+      <source url="https://www.huxiu.com/article/4918634.html?f=rss">虎嗅</source>
+    </item>
+    <item>
+      <title>早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可</title>
+      <link>https://www.ifanr.com/1705509?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>· 曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗 · Counterpoint 预计 2035 年全球物理 AI 设备出货量将突破 3500 万台 · 高盛预计，AI 相关安全支出年增速或达 45% 至 50%#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Thu, 31 Dec 2026 00:13:44 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1705509?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1705509?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>在 Codex Cloud 中预览 iOS 应用程序</title>
+      <link>https://www.youtube.com/watch?v=jL8TOX4IxLQ</link>
+      <description>您可以从您的 iPhone 中创建并预览 iPhone 应用。 在桌面或移动中, 在 Codex Cloud 中描述您的 iOS 应用想法, 在聊天的同时与现场预览交互, 并随时间推移。 不需要 Xcode 设置 。 预览会支持 iPhone 和 iPad 应用开发 。 在 ChatGPT Plus 中,</description>
+      <pubDate>Wed, 30 Dec 2026 22:48:47 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=jL8TOX4IxLQ</guid>
+      <source url="https://www.youtube.com/watch?v=jL8TOX4IxLQ">OpenAI</source>
+    </item>
+    <item>
+      <title>纽约时报报道 SpaceX 用 Claude 回答训练 Grok，Anthropic 封禁后双方仍保持算力合作</title>
+      <link>https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/</link>
+      <description>据纽约时报采访十余名现职和前 SpaceX 员工并查阅内部备忘录的报道，SpaceX 团队花超过一年对比 Grok 与 Anthropic 模型的回答，有时直接把 Claude 的回复用作 Grok 的训练数据，违反 Anthropic 服务条款；被封后员工改用个人账号和第三方提供商，Anthropic 高管投诉后 SpaceX 切断访问并关停涉及数百人的训练项目。</description>
+      <pubDate>Wed, 30 Dec 2026 17:35:15 +0000</pubDate>
+      <guid isPermaLink="true">https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/</guid>
+      <source url="https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/">The Decoder：AI News（RSS）</source>
+    </item>
     <item>
       <title>Google的双子座人工智能密码被FBI调查</title>
       <link>https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</link>
@@ -32,6 +64,14 @@
       <source url="https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic">The Verge AI</source>
     </item>
     <item>
+      <title>Qwen-Image-3.5 在 Artificial Analysis 图像编辑榜单升至第 5</title>
+      <link>https://x.com/Alibaba_Qwen/status/2138230079004327947</link>
+      <description>Qwen 官方转发 Artificial Analysis 榜单结果：Qwen-Image-3.5 在图像编辑榜排名第 5，较 Qwen-Image-3.0-Pro 的第 31 大幅上升，添加、移除或替换对象分项升至第 1。文生图排名第 8，较第 28 上升，物理分项从第 30 升至第 3；价格为 $12 每 1k 输出图像，低于上代的 $40，编辑输入图像额外 $8 每 1k，支持最多 10 张参考图和透明背景生成。</description>
+      <pubDate>Wed, 30 Dec 2026 11:05:51 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Alibaba_Qwen/status/2138230079004327947</guid>
+      <source url="https://x.com/Alibaba_Qwen/status/2138230079004327947">X：通义千问 / Qwen (@Alibaba_Qwen)</source>
+    </item>
+    <item>
       <title>Google 绘制了另一个像素人工智能特征,在发布时被赞美</title>
       <link>https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</link>
       <description>Google去年在Pixel 10上首发后, 正在删除用于帮助您拍摄更好照片的相机教练功能。 在发给Pixel用户的电子邮件中, Google 表示相机教练将于1月3日自动从相机应用上移除, 在Pixel 10和Pixel 11设备上.</description>
@@ -46,6 +86,38 @@
       <pubDate>Wed, 30 Dec 2026 09:41:53 +0000</pubDate>
       <guid isPermaLink="true">https://www.ifanr.com/1705424?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
       <source url="https://www.ifanr.com/1705424?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>面壁智能发布并开源全双工全模态智能体模型 MiniCPM-o 5.5</title>
+      <link>https://mp.weixin.qq.com/s/x-itVUgK63lHckFGfgbkSw</link>
+      <description>面壁智能发布并开源 MiniCPM-o 5.5，称其为首个原生全双工全模态智能体模型，采用 35B-A3B MoE 架构，将实时视听流、语音表达、深度思考与工具调用统一在同一时间线上，刷新开源全双工全模态 SOTA，为 100B 参数以下最强全模态模型。</description>
+      <pubDate>Wed, 30 Dec 2026 08:43:41 +0000</pubDate>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s/x-itVUgK63lHckFGfgbkSw</guid>
+      <source url="https://mp.weixin.qq.com/s/x-itVUgK63lHckFGfgbkSw">公众号：面壁智能（MiniCPM）</source>
+    </item>
+    <item>
+      <title>Qwen-Image-3.5 以 1481 分进入 Image Edit Arena，助力 Alibaba 升至总榜第 2 实验室</title>
+      <link>https://x.com/Alibaba_Qwen/status/2138191457811054765</link>
+      <description>Qwen 官方宣布 Qwen-Image-3.5 在 Image Edit Arena 拿到 1481 分，按模型并列第 3，使 Alibaba 成为总榜第 2 实验室。据引用的 Arena 内容，该模型较前代 Qwen-Image-2.1（1363 分、第 26）提升 118 分，各分类均有进步，其中文本渲染 +167 分列第 3，卡通动漫奇幻 +126 分列第 2，Multi Image Edit 以 1476 分列第 4，单次编辑中位成本 $0.01。</description>
+      <pubDate>Wed, 30 Dec 2026 08:32:23 +0000</pubDate>
+      <guid isPermaLink="true">https://x.com/Alibaba_Qwen/status/2138191457811054765</guid>
+      <source url="https://x.com/Alibaba_Qwen/status/2138191457811054765">X：通义千问 / Qwen (@Alibaba_Qwen)</source>
+    </item>
+    <item>
+      <title>蚂蚁 inclusionAI 发布 LLaDA3.0-Air-Preview 千亿参数视觉语言模型</title>
+      <link>https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview</link>
+      <description>蚂蚁 inclusionAI 在 HuggingFace 发布 LLaDA3.0-Air-Preview，一个超过 1000 亿参数的视觉语言模型，采用 Self-Spec 自投机解码：用块扩散并行起草 token，再用单次自回归验证，无需独立草稿模型。</description>
+      <pubDate>Wed, 30 Dec 2026 08:16:34 +0000</pubDate>
+      <guid isPermaLink="true">https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview</guid>
+      <source url="https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview">蚂蚁 inclusionAI：HuggingFace 新模型</source>
+    </item>
+    <item>
+      <title>阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型</title>
+      <link>https://qwen.ai/blog?id=qwen-image-3.5</link>
+      <description>阿里巴巴 Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑。相比前代生成更快、指令遵循更准、细节保留更好，可承受超过一百轮编辑仍保持像素级一致（演示中最高达 500 次换装编辑），单次请求支持最多 10 张参考图，原生生成带 alpha 通道的 RGBA 透明图像，并原生渲染数十种语言的文字以适配不同市场的排版设计。</description>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://qwen.ai/blog?id=qwen-image-3.5</guid>
+      <source url="https://qwen.ai/blog?id=qwen-image-3.5">Qwen 官方博客</source>
     </item>
     <item>
       <title>阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一</title>
@@ -94,78 +166,6 @@
       <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.45553</guid>
       <source url="https://arxiv.org/abs/2612.45553">ArXiv AI</source>
-    </item>
-    <item>
-      <title>在小Transformer和 Mamba-2 语言模型中选择固定调值和时间预算的优化器</title>
-      <link>https://arxiv.org/abs/2612.45397</link>
-      <description>语言模型预训的优化比较取决于调试协议、培训预算,以及成本是按符号计算还是按时计算。我们比较了AdamW、Muon、Shampoo和在Transformer和Mamba-2语言mod上取样的-Fisher K-FAC。</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.45397</guid>
-      <source url="https://arxiv.org/abs/2612.45397">ArXiv ML</source>
-    </item>
-    <item>
-      <title>Beyond Warm Starts:当更好的发现 翻译为更好的自我改善?.</title>
-      <link>https://arxiv.org/abs/2612.45398</link>
-      <description>arXiv:2612.45398v1 Announce Type: new Abstract: Evaluating self-improving agents by best-so-far candidates hides whether finite feedback can deploy discoveries or select useful parents. Under exact expressivity parity ($\mathcal{F}_{\mathcal{L}}=\mathcal{F}_0$) across ten multifidelity physics tasks</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.45398</guid>
-      <source url="https://arxiv.org/abs/2612.45398">ArXiv ML</source>
-    </item>
-    <item>
-      <title>财务时序生成:分类学、评价、数据集和公开挑战的系统调查</title>
-      <link>https://arxiv.org/abs/2612.45402</link>
-      <description>生成式人工智能的快速发展催化了量化金融的范式转变,从传统的点预测向全面的金融时间序列生成(FTSG)的过渡,跨越了外推,冲出.</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.45402</guid>
-      <source url="https://arxiv.org/abs/2612.45402">ArXiv ML</source>
-    </item>
-    <item>
-      <title>压缩空气系统的数据有效预报:再培训取而代之的是更多数据</title>
-      <link>https://arxiv.org/abs/2612.45444</link>
-      <description>压缩空气是工业中广泛使用但耗能密集的公用事业,使需求预测成为能源效率和智能系统控制的重要杠杆。</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.45444</guid>
-      <source url="https://arxiv.org/abs/2612.45444">ArXiv ML</source>
-    </item>
-    <item>
-      <title>机器学习放射性监测系统</title>
-      <link>https://arxiv.org/abs/2612.45478</link>
-      <description>Radon(Rn)是细胞因其放射性而面临的生物威胁,它能够穿透人体并破坏细胞DNA,引起突变并干扰细胞的分泌。</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.45478</guid>
-      <source url="https://arxiv.org/abs/2612.45478">ArXiv ML</source>
-    </item>
-    <item>
-      <title>对有能力的法学硕士的有天赋的教育:当每个答案都是正确的时,如何改进教学</title>
-      <link>https://arxiv.org/abs/2612.45520</link>
-      <description>当学生已经得到正确的答案时,教师还能有什么改进呢?我们利用天赋的教育,研究在精准度接近时,内容简洁的教学如何改变大语言模型(LLMs)的效率和解决方案策略。</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.45520</guid>
-      <source url="https://arxiv.org/abs/2612.45520">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>使用单托肯 Can 来引导改变语言模型的策略选择</title>
-      <link>https://arxiv.org/abs/2612.45557</link>
-      <description>使用单个符号引导可以改变语言模型对策略的选择,而不规定一种方法吗? 我们选择30个向导通道,通过它们与符号输出向量的对接,并只在思考时应用固定的抵消。</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.45557</guid>
-      <source url="https://arxiv.org/abs/2612.45557">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>BRACE-KV: KV- Cache 压缩的风险控制预算选择</title>
-      <link>https://arxiv.org/abs/2612.45573</link>
-      <description>KV- cache 内存是长文 LLM 推论的一个主要瓶颈。 大多数现有的 KV- cache 压缩方法会为所有请求分配固定的缓存预算, 导致过度分配, KV 缓存被浪费, 或者分配不足, 可能导致</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.45573</guid>
-      <source url="https://arxiv.org/abs/2612.45573">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>是什么使得在协作导航中的对话成功?</title>
-      <link>https://arxiv.org/abs/2612.45603</link>
-      <description>当人们一起航行时,他们从环境中获得知识,并通过语言进行交流,以建立一个共同的精神模式。 当他们不知道对方在哪里,特别是在户外学习不足时,他们是如何这样做的。</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.45603</guid>
-      <source url="https://arxiv.org/abs/2612.45603">ArXiv NLP</source>
     </item>
   </channel>
 </rss>
