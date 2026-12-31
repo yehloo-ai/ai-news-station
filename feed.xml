@@ -5,8 +5,48 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 07:54:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:18:49 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>《纽约时报》曝 SpaceX 用 Claude 蒸馏训练 Grok，马斯克否认并放话 Grok 5</title>
+      <link>https://www.ithome.com/1/050/634.htm</link>
+      <description>《纽约时报》12 月 30 日报道，SpaceX 工程师过去一年多把 Claude 的回答喂给 Grok 做蒸馏训练，Anthropic 今年 1 月切断其访问权限，员工随后改用个人账号和 Blackbox AI 等第三方服务继续。</description>
+      <pubDate>Thu, 31 Dec 2026 12:15:18 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ithome.com/1/050/634.htm</guid>
+      <source url="https://www.ithome.com/1/050/634.htm">IT之家·人工智能</source>
+    </item>
+    <item>
+      <title>2026年最大的权力游戏</title>
+      <link>https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</link>
+      <description>年初,梅塔在路易斯安那州农村新建的人工智能数据中心预计将消耗新奥尔良市每年使用的电量的三倍. 当地公用事业Entergy打算新建三座燃气厂,以满足270亿美元项目的能源需求. 这些计划.</description>
+      <pubDate>Thu, 31 Dec 2026 07:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</guid>
+      <source url="https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids">The Verge AI</source>
+    </item>
+    <item>
+      <title>AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里</title>
+      <link>https://www.ifanr.com/1706048?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>逃离数字，买回「麻烦」#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Thu, 31 Dec 2026 11:20:30 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1706048?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1706048?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>荷兰拒绝 AI 眼镜</title>
+      <link>https://www.ifanr.com/1706014?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>一副好的智能眼镜，该让戴着它的人感到自在，也该让坐在他对面的人感到自在#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Thu, 31 Dec 2026 11:10:08 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1706014?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1706014?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>什么Anthropic滑到你的电脑上</title>
+      <link>https://www.youtube.com/watch?v=wcggb08BiX4</link>
+      <description>https://lambda.com/papers 资料来源:https://support.claude.com/en/articles/19289096-remooving-a-refregure-protection-test- from-claude https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-closions.md https://github</description>
+      <pubDate>Thu, 31 Dec 2026 10:15:08 +0000</pubDate>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=wcggb08BiX4</guid>
+      <source url="https://www.youtube.com/watch?v=wcggb08BiX4">Two Minute Papers</source>
+    </item>
     <item>
       <title>实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画</title>
       <link>https://www.ifanr.com/1705670?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
@@ -126,46 +166,6 @@
       <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.47347</guid>
       <source url="https://arxiv.org/abs/2612.47347">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>ATLAS - 可操作主题学习:将 LLM 专门知识分解到可操作视角</title>
-      <link>https://arxiv.org/abs/2612.47363</link>
-      <description>保健、法律、金融、客户分析等各领域的从业人员需要与其词汇和颗粒性相匹配的专题模型,然而,未经监督的方法会产生通用标签,而给每个文件贴上LLM标签则昂贵且无</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.47363</guid>
-      <source url="https://arxiv.org/abs/2612.47363">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>千问发布 Qwen-Audio-4 系列语音模型，含 Live、TTS、ASR 三款</title>
-      <link>https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA</link>
-      <description>通义实验室发布 Qwen-Audio-4 系列模型，沿实时交互、语音合成和语音识别推出 Qwen-Audio-4-Live、Qwen-Audio-4-TTS 和 Qwen-Audio-4-ASR 三款专项模型。</description>
-      <pubDate>Thu, 31 Dec 2026 03:12:24 +0000</pubDate>
-      <guid isPermaLink="true">https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA</guid>
-      <source url="https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA">公众号：通义实验室（千问）</source>
-    </item>
-    <item>
-      <title>AI 作弊攻防战：我们到底在防什么？</title>
-      <link>https://www.huxiu.com/article/4918634.html?f=rss</link>
-      <description></description>
-      <pubDate>Thu, 31 Dec 2026 08:55:00 +0800</pubDate>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4918634.html?f=rss</guid>
-      <source url="https://www.huxiu.com/article/4918634.html?f=rss">虎嗅</source>
-    </item>
-    <item>
-      <title>派早报：阿里巴巴推出 Qwen 系列新款模型等</title>
-      <link>https://sspai.com/post/121983</link>
-      <description>deepin 27 正式版发布、Pixel 系列将移除 AI 拍摄指导功能等。查看全文</description>
-      <pubDate>Thu, 31 Dec 2026 08:41:56 +0800</pubDate>
-      <guid isPermaLink="true">https://sspai.com/post/121983</guid>
-      <source url="https://sspai.com/post/121983">少数派</source>
-    </item>
-    <item>
-      <title>早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可</title>
-      <link>https://www.ifanr.com/1705509?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>· 曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗 · Counterpoint 预计 2035 年全球物理 AI 设备出货量将突破 3500 万台 · 高盛预计，AI 相关安全支出年增速或达 45% 至 50%#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Thu, 31 Dec 2026 00:13:44 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1705509?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1705509?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
     </item>
   </channel>
 </rss>
