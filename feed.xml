@@ -5,8 +5,144 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 01:00:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:54:34 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画</title>
+      <link>https://www.ifanr.com/1705670?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>MAGI-2.5 拍戏，Agent 导演，2027 我们负责睡大觉#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Thu, 31 Dec 2026 06:27:24 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1705670?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1705670?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
+    <item>
+      <title>基准、技能和工作流程:材料模拟的代理人工智能</title>
+      <link>https://arxiv.org/abs/2612.47202</link>
+      <description>人工智能(artifical intelligence)代理人现在可以自主地执行复杂程度不一的任务,从高级软件工程任务到前沿数学问题。 我们评估计算压缩物质物理和 ma 所需的能力。</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47202</guid>
+      <source url="https://arxiv.org/abs/2612.47202">ArXiv AI</source>
+    </item>
+    <item>
+      <title>旋转Transformer识别没有新的普通语言</title>
+      <link>https://arxiv.org/abs/2612.47198</link>
+      <description>我们证明,旋转位置嵌入不会改变固定数字精度的因果变换器能够识别的普通语言的类别。这对代数频率的每个表,因此对标准表,</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47198</guid>
+      <source url="https://arxiv.org/abs/2612.47198">ArXiv ML</source>
+    </item>
+    <item>
+      <title>多里2.0 4B: 自行教学的循环语言模型</title>
+      <link>https://arxiv.org/abs/2612.47240</link>
+      <description>我们提出多里2.0,一个4B参数的循环语言模型,其精度随着每个符号的循环数而提高. 多里2.0是一个混合模型,结合了Gated DeltaProduction和注意力层,并应用了1到4次共享的经常性块,</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47240</guid>
+      <source url="https://arxiv.org/abs/2612.47240">ArXiv NLP</source>
+    </item>
+    <item>
+      <title>语义最小化的背景可能性:决策中的准确信息成本</title>
+      <link>https://arxiv.org/abs/2612.47203</link>
+      <description>最低语义要求如何限制决策系统的概率代表性?我们利用共享资源决定模式来调查这一问题,在这个模式中,不同的编制程序可以具有相同的操作性。</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47203</guid>
+      <source url="https://arxiv.org/abs/2612.47203">ArXiv AI</source>
+    </item>
+    <item>
+      <title>可执行准则图表改进急性血球白血病的大型语言模型决策</title>
+      <link>https://arxiv.org/abs/2612.47207</link>
+      <description>目标:评估大型语言模型如何将临床知识转化为个案评估和管理建议,以及可执行准则支助是否改善了这种知识对行动的忠诚。</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47207</guid>
+      <source url="https://arxiv.org/abs/2612.47207">ArXiv AI</source>
+    </item>
+    <item>
+      <title>机器学习</title>
+      <link>https://arxiv.org/abs/2612.47254</link>
+      <description>我们引入了机器研究(Machine Studying),这个问题是AI 智能体准备在新领域工作,只使用原始体,然后被测试开本。 智能体们总是可以使用推论缩放来把计算更精确化,所以我们去除</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47254</guid>
+      <source url="https://arxiv.org/abs/2612.47254">ArXiv AI</source>
+    </item>
+    <item>
+      <title>循环-RSI:当综合整体大于其各部分的总和时</title>
+      <link>https://arxiv.org/abs/2612.47265</link>
+      <description>自我改进(RSI)越来越依赖在自我改造剂种群上进行分支搜索。我们确定了这一范式的两个结构限制。 首先,有益的进展可能变得支离破碎:一个种群可能是一种支离破碎的现象。</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47265</guid>
+      <source url="https://arxiv.org/abs/2612.47265">ArXiv AI</source>
+    </item>
+    <item>
+      <title>EchoVerse: 学习回声心力弹射分数的概率化量-时间模拟</title>
+      <link>https://arxiv.org/abs/2612.47216</link>
+      <description>床边诊断是概率性的:一项发现应在多大程度上改变先前的信念,不仅取决于其价值,而且取决于产生这种信念的过程的可靠性。</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47216</guid>
+      <source url="https://arxiv.org/abs/2612.47216">ArXiv ML</source>
+    </item>
+    <item>
+      <title>CrashBoxNet 和 CrashBoxSim: 一个神经全场代理和一个用于渐进碾碎的开放数据集</title>
+      <link>https://arxiv.org/abs/2612.47239</link>
+      <description>对模拟和数据驱动模型而言,轴压下瞬态动态结构反应的资源高效表现具有挑战性。 非线性变形、渐进式折叠和接触对全场代体来说是困难的,whi</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47239</guid>
+      <source url="https://arxiv.org/abs/2612.47239">ArXiv ML</source>
+    </item>
+    <item>
+      <title>迷失在分裂中:哪些保护法则存活的渐进步骤?</title>
+      <link>https://arxiv.org/abs/2612.47272</link>
+      <description>一个深线性网络上的渐变流保持了相邻层之间的格拉姆差异,叫做平衡。我们证明平衡决定了产品中所有平滑损失所共有的每一个连续局部保护法。</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47272</guid>
+      <source url="https://arxiv.org/abs/2612.47272">ArXiv ML</source>
+    </item>
+    <item>
+      <title>教育RL: 教授以保密信息教育自己模式</title>
+      <link>https://arxiv.org/abs/2612.47284</link>
+      <description>典型的 LLM 培训后算法运行 $\ textit{on- policy} $, 因此在 LLM 能力之外的任务上可能会出名的样本效率低下。 它们依赖于 $\ textit{ previlected information} $( 例如, 贴标签的最终答案或执行 feedb) 。</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47284</guid>
+      <source url="https://arxiv.org/abs/2612.47284">ArXiv ML</source>
+    </item>
+    <item>
+      <title>LLM 提取器错误不是随机的: 知识图中的 Protagonist Bias 提取器</title>
+      <link>https://arxiv.org/abs/2612.47326</link>
+      <description>大型语言模型已成为从科学文献中构建知识图表的常用工具。它将非结构化的文本转化为实体关系图表,从而增强基于文献的发现、生物医学问题回答和药物恢复。</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47326</guid>
+      <source url="https://arxiv.org/abs/2612.47326">ArXiv NLP</source>
+    </item>
+    <item>
+      <title>最新事实回答错误问题:整个文本和发言的知识编辑</title>
+      <link>https://arxiv.org/abs/2612.47343</link>
+      <description>语音语言模型处理各种输入和口语输入中的事实查询,然而,基于权重的知识如何更新转让和干预各种模式,仍然没有得到充分的理解。</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47343</guid>
+      <source url="https://arxiv.org/abs/2612.47343">ArXiv NLP</source>
+    </item>
+    <item>
+      <title>Less Is More: 将病人模拟器放置在真实对话中</title>
+      <link>https://arxiv.org/abs/2612.47347</link>
+      <description>患者模拟支持可伸缩,可控地评价医疗聊天器的准确性和安全性,而不需要真正的患者与实验系统互动. 然而,单靠临床可信度是不够的:不切实际的信息盘</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47347</guid>
+      <source url="https://arxiv.org/abs/2612.47347">ArXiv NLP</source>
+    </item>
+    <item>
+      <title>ATLAS - 可操作主题学习:将 LLM 专门知识分解到可操作视角</title>
+      <link>https://arxiv.org/abs/2612.47363</link>
+      <description>保健、法律、金融、客户分析等各领域的从业人员需要与其词汇和颗粒性相匹配的专题模型,然而,未经监督的方法会产生通用标签,而给每个文件贴上LLM标签则昂贵且无</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47363</guid>
+      <source url="https://arxiv.org/abs/2612.47363">ArXiv NLP</source>
+    </item>
+    <item>
+      <title>千问发布 Qwen-Audio-4 系列语音模型，含 Live、TTS、ASR 三款</title>
+      <link>https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA</link>
+      <description>通义实验室发布 Qwen-Audio-4 系列模型，沿实时交互、语音合成和语音识别推出 Qwen-Audio-4-Live、Qwen-Audio-4-TTS 和 Qwen-Audio-4-ASR 三款专项模型。</description>
+      <pubDate>Thu, 31 Dec 2026 03:12:24 +0000</pubDate>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA</guid>
+      <source url="https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA">公众号：通义实验室（千问）</source>
+    </item>
     <item>
       <title>AI 作弊攻防战：我们到底在防什么？</title>
       <link>https://www.huxiu.com/article/4918634.html?f=rss</link>
@@ -16,156 +152,20 @@
       <source url="https://www.huxiu.com/article/4918634.html?f=rss">虎嗅</source>
     </item>
     <item>
+      <title>派早报：阿里巴巴推出 Qwen 系列新款模型等</title>
+      <link>https://sspai.com/post/121983</link>
+      <description>deepin 27 正式版发布、Pixel 系列将移除 AI 拍摄指导功能等。查看全文</description>
+      <pubDate>Thu, 31 Dec 2026 08:41:56 +0800</pubDate>
+      <guid isPermaLink="true">https://sspai.com/post/121983</guid>
+      <source url="https://sspai.com/post/121983">少数派</source>
+    </item>
+    <item>
       <title>早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可</title>
       <link>https://www.ifanr.com/1705509?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
       <description>· 曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗 · Counterpoint 预计 2035 年全球物理 AI 设备出货量将突破 3500 万台 · 高盛预计，AI 相关安全支出年增速或达 45% 至 50%#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
       <pubDate>Thu, 31 Dec 2026 00:13:44 +0000</pubDate>
       <guid isPermaLink="true">https://www.ifanr.com/1705509?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
       <source url="https://www.ifanr.com/1705509?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>在 Codex Cloud 中预览 iOS 应用程序</title>
-      <link>https://www.youtube.com/watch?v=jL8TOX4IxLQ</link>
-      <description>您可以从您的 iPhone 中创建并预览 iPhone 应用。 在桌面或移动中, 在 Codex Cloud 中描述您的 iOS 应用想法, 在聊天的同时与现场预览交互, 并随时间推移。 不需要 Xcode 设置 。 预览会支持 iPhone 和 iPad 应用开发 。 在 ChatGPT Plus 中,</description>
-      <pubDate>Wed, 30 Dec 2026 22:48:47 +0000</pubDate>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=jL8TOX4IxLQ</guid>
-      <source url="https://www.youtube.com/watch?v=jL8TOX4IxLQ">OpenAI</source>
-    </item>
-    <item>
-      <title>纽约时报报道 SpaceX 用 Claude 回答训练 Grok，Anthropic 封禁后双方仍保持算力合作</title>
-      <link>https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/</link>
-      <description>据纽约时报采访十余名现职和前 SpaceX 员工并查阅内部备忘录的报道，SpaceX 团队花超过一年对比 Grok 与 Anthropic 模型的回答，有时直接把 Claude 的回复用作 Grok 的训练数据，违反 Anthropic 服务条款；被封后员工改用个人账号和第三方提供商，Anthropic 高管投诉后 SpaceX 切断访问并关停涉及数百人的训练项目。</description>
-      <pubDate>Wed, 30 Dec 2026 17:35:15 +0000</pubDate>
-      <guid isPermaLink="true">https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/</guid>
-      <source url="https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/">The Decoder：AI News（RSS）</source>
-    </item>
-    <item>
-      <title>Google的双子座人工智能密码被FBI调查</title>
-      <link>https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</link>
-      <description>据报道,联邦调查局正在调查对Google的网络攻击,这使得黑客能够从最近发布的两个双子座人工智能模型中窃取代码. 引用"熟悉此事的人","金融时报"报道称,Google正与该机构合作解决此事,尽管其范围很广.</description>
-      <pubDate>Wed, 30 Dec 2026 09:28:47 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</guid>
-      <source url="https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi">The Verge AI</source>
-    </item>
-    <item>
-      <title>Nvidia资助了人工智能公司的爆炸,</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</link>
-      <description>Neoclouds是购买Nvidia芯片并将计算结果租给开发并运行人工智能模型的公司的公司,它准备进入2027年的动荡状态。这一行业是在Nvidia的大力支持下建成的。芯片制造商投资了CoreWeave、Crusoe、Lambda、Nebius、Nsc等新云体。</description>
-      <pubDate>Wed, 30 Dec 2026 08:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing">The Verge AI</source>
-    </item>
-    <item>
-      <title>人工智能黑进去的那一年</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic</link>
-      <description>2026年是光纤运动、罗伯特·帕丁森的全能运动和尼克斯队的历史性冠军赛。毫无疑问,也是人工智能安全灾难的一年,人们也试图阻止这些灾难。从4月开始,人工智能网络安全打嗝迅速而愤怒,出现了新的头条或头条。</description>
-      <pubDate>Wed, 30 Dec 2026 07:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic</guid>
-      <source url="https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic">The Verge AI</source>
-    </item>
-    <item>
-      <title>Qwen-Image-3.5 在 Artificial Analysis 图像编辑榜单升至第 5</title>
-      <link>https://x.com/Alibaba_Qwen/status/2138230079004327947</link>
-      <description>Qwen 官方转发 Artificial Analysis 榜单结果：Qwen-Image-3.5 在图像编辑榜排名第 5，较 Qwen-Image-3.0-Pro 的第 31 大幅上升，添加、移除或替换对象分项升至第 1。文生图排名第 8，较第 28 上升，物理分项从第 30 升至第 3；价格为 $12 每 1k 输出图像，低于上代的 $40，编辑输入图像额外 $8 每 1k，支持最多 10 张参考图和透明背景生成。</description>
-      <pubDate>Wed, 30 Dec 2026 11:05:51 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Alibaba_Qwen/status/2138230079004327947</guid>
-      <source url="https://x.com/Alibaba_Qwen/status/2138230079004327947">X：通义千问 / Qwen (@Alibaba_Qwen)</source>
-    </item>
-    <item>
-      <title>Google 绘制了另一个像素人工智能特征,在发布时被赞美</title>
-      <link>https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</link>
-      <description>Google去年在Pixel 10上首发后, 正在删除用于帮助您拍摄更好照片的相机教练功能。 在发给Pixel用户的电子邮件中, Google 表示相机教练将于1月3日自动从相机应用上移除, 在Pixel 10和Pixel 11设备上.</description>
-      <pubDate>Wed, 30 Dec 2026 06:00:48 -0500</pubDate>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</guid>
-      <source url="https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature">The Verge AI</source>
-    </item>
-    <item>
-      <title>边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5</title>
-      <link>https://www.ifanr.com/1705424?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>国产实时交互 AI 又进化了#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Wed, 30 Dec 2026 09:41:53 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1705424?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1705424?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>面壁智能发布并开源全双工全模态智能体模型 MiniCPM-o 5.5</title>
-      <link>https://mp.weixin.qq.com/s/x-itVUgK63lHckFGfgbkSw</link>
-      <description>面壁智能发布并开源 MiniCPM-o 5.5，称其为首个原生全双工全模态智能体模型，采用 35B-A3B MoE 架构，将实时视听流、语音表达、深度思考与工具调用统一在同一时间线上，刷新开源全双工全模态 SOTA，为 100B 参数以下最强全模态模型。</description>
-      <pubDate>Wed, 30 Dec 2026 08:43:41 +0000</pubDate>
-      <guid isPermaLink="true">https://mp.weixin.qq.com/s/x-itVUgK63lHckFGfgbkSw</guid>
-      <source url="https://mp.weixin.qq.com/s/x-itVUgK63lHckFGfgbkSw">公众号：面壁智能（MiniCPM）</source>
-    </item>
-    <item>
-      <title>Qwen-Image-3.5 以 1481 分进入 Image Edit Arena，助力 Alibaba 升至总榜第 2 实验室</title>
-      <link>https://x.com/Alibaba_Qwen/status/2138191457811054765</link>
-      <description>Qwen 官方宣布 Qwen-Image-3.5 在 Image Edit Arena 拿到 1481 分，按模型并列第 3，使 Alibaba 成为总榜第 2 实验室。据引用的 Arena 内容，该模型较前代 Qwen-Image-2.1（1363 分、第 26）提升 118 分，各分类均有进步，其中文本渲染 +167 分列第 3，卡通动漫奇幻 +126 分列第 2，Multi Image Edit 以 1476 分列第 4，单次编辑中位成本 $0.01。</description>
-      <pubDate>Wed, 30 Dec 2026 08:32:23 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/Alibaba_Qwen/status/2138191457811054765</guid>
-      <source url="https://x.com/Alibaba_Qwen/status/2138191457811054765">X：通义千问 / Qwen (@Alibaba_Qwen)</source>
-    </item>
-    <item>
-      <title>蚂蚁 inclusionAI 发布 LLaDA3.0-Air-Preview 千亿参数视觉语言模型</title>
-      <link>https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview</link>
-      <description>蚂蚁 inclusionAI 在 HuggingFace 发布 LLaDA3.0-Air-Preview，一个超过 1000 亿参数的视觉语言模型，采用 Self-Spec 自投机解码：用块扩散并行起草 token，再用单次自回归验证，无需独立草稿模型。</description>
-      <pubDate>Wed, 30 Dec 2026 08:16:34 +0000</pubDate>
-      <guid isPermaLink="true">https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview</guid>
-      <source url="https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview">蚂蚁 inclusionAI：HuggingFace 新模型</source>
-    </item>
-    <item>
-      <title>阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型</title>
-      <link>https://qwen.ai/blog?id=qwen-image-3.5</link>
-      <description>阿里巴巴 Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑。相比前代生成更快、指令遵循更准、细节保留更好，可承受超过一百轮编辑仍保持像素级一致（演示中最高达 500 次换装编辑），单次请求支持最多 10 张参考图，原生生成带 alpha 通道的 RGBA 透明图像，并原生渲染数十种语言的文字以适配不同市场的排版设计。</description>
-      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://qwen.ai/blog?id=qwen-image-3.5</guid>
-      <source url="https://qwen.ai/blog?id=qwen-image-3.5">Qwen 官方博客</source>
-    </item>
-    <item>
-      <title>阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一</title>
-      <link>https://www.qbitai.com/2026/12/520085.html</link>
-      <description>12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列</description>
-      <pubDate>Wed, 30 Dec 2026 06:06:28 +0000</pubDate>
-      <guid isPermaLink="true">https://www.qbitai.com/2026/12/520085.html</guid>
-      <source url="https://www.qbitai.com/2026/12/520085.html">量子位</source>
-    </item>
-    <item>
-      <title>不采用固定方法的首选方法:推断一种多标准方法及其参数,并采用事先安装的数据网络</title>
-      <link>https://arxiv.org/abs/2612.45468</link>
-      <description>多标准决策中的推理程序有助于从决策者的回答中推断出某种方法的参数,而从几个问题中推断出来。 该方法通常在引出开始前就固定了,而答案只能用来设定其参数。</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.45468</guid>
-      <source url="https://arxiv.org/abs/2612.45468">ArXiv AI</source>
-    </item>
-    <item>
-      <title>一个LLM路线能穿过多少代理? 精确度, latency, 以及生产多代理运行系统的成本</title>
-      <link>https://arxiv.org/abs/2612.45484</link>
-      <description>随着子代理(工具,或技能)的迅速增加,规模化的路由成为了建设有效多代理系统的关键瓶颈. 将所有子代理在本地函数调用接口中列出,或者由于有限,提示在规模上失效.</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.45484</guid>
-      <source url="https://arxiv.org/abs/2612.45484">ArXiv AI</source>
-    </item>
-    <item>
-      <title>《标签不是真相:我们如何重新思考企业代理人的LLM法官的评价》</title>
-      <link>https://arxiv.org/abs/2612.45506</link>
-      <description>可靠的LLM法官是不断演变的企业代理人的审计和更新-释放层的潜在组成部分,我们研究这些法官是否能够区分成功结果和遵守标准作业程序的情况。</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.45506</guid>
-      <source url="https://arxiv.org/abs/2612.45506">ArXiv AI</source>
-    </item>
-    <item>
-      <title>ScottSBDD:结构药物设计多比例图分解-强化分解</title>
-      <link>https://arxiv.org/abs/2612.45519</link>
-      <description>DiffSBDD等带条件的传播模型在分配共价键之前生成原子坐标和原子类型。我们引入了ScattSBDD,它使用几何散射来监督去诺时的相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相相接相接相接相相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.45519</guid>
-      <source url="https://arxiv.org/abs/2612.45519">ArXiv AI</source>
-    </item>
-    <item>
-      <title>人工智能强化的建筑物维护综合方法</title>
-      <link>https://arxiv.org/abs/2612.45553</link>
-      <description>在商业建筑中,预防性维护计划是将技术资产基础知识转化为预定干预的人工活体,其质量取决于很少一起检查的链接:设备、要求、维护</description>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.45553</guid>
-      <source url="https://arxiv.org/abs/2612.45553">ArXiv AI</source>
     </item>
   </channel>
 </rss>
