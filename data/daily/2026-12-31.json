@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T00:00:00.277Z",
+  "windowStart": "2026-12-30T00:00:00.000Z",
+  "windowEnd": "2026-12-31T00:00:00.000Z",
+  "links": {
+    "aihot": "https://aihot.news/daily/2026-12-31"
+  },
+  "attribution": {
+    "name": "AIHOT",
+    "url": "https://aihot.news/daily/2026-12-31"
+  },
+  "lead": {
+    "title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型",
+    "leadParagraph": "阿里巴巴 Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑。相比前代生成更快、指令遵循更准、细节保留更好，可承受超过一百轮编辑仍保持像素级一致（演示中最高达 500 次换装编辑），单次请求支持最多 10 张参考图，原生生成带 alpha 通道的 RGBA 透明图像，并原生渲染数十种语言的文字以适配不同市场的排版设计。"
+  },
+  "sections": [
+    {
+      "label": "模型发布/更新",
+      "items": [
+        {
+          "id": "z8lm7o7bg4mrtkf71o04uf91n",
+          "title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型",
+          "summary": "阿里巴巴 Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑。相比前代生成更快、指令遵循更准、细节保留更好，可承受超过一百轮编辑仍保持像素级一致（演示中最高达 500 次换装编辑），单次请求支持最多 10 张参考图，原生生成带 alpha 通道的 RGBA 透明图像，并原生渲染数十种语言的文字以适配不同市场的排版设计。",
+          "source": {
+            "id": "external-qwen-blog-retrieval",
+            "name": "Qwen 官方博客"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/z8lm7o7bg4mrtkf71o04uf91n",
+            "original": "https://qwen.ai/blog?id=qwen-image-3.5"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/z8lm7o7bg4mrtkf71o04uf91n"
+          },
+          "sourceUrl": "https://qwen.ai/blog?id=qwen-image-3.5",
+          "sourceName": "Qwen 官方博客",
+          "permalink": "https://aihot.news/items/z8lm7o7bg4mrtkf71o04uf91n"
+        },
+        {
+          "id": "tvbzozjbetq1x5qccrsou9myx",
+          "title": "面壁智能发布并开源全双工全模态智能体模型 MiniCPM-o 5.5",
+          "summary": "面壁智能发布并开源 MiniCPM-o 5.5，称其为首个原生全双工全模态智能体模型，采用 35B-A3B MoE 架构，将实时视听流、语音表达、深度思考与工具调用统一在同一时间线上，刷新开源全双工全模态 SOTA，为 100B 参数以下最强全模态模型。",
+          "source": {
+            "id": "mp-account-mianbi",
+            "name": "公众号：面壁智能（MiniCPM）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/tvbzozjbetq1x5qccrsou9myx",
+            "original": "https://mp.weixin.qq.com/s/x-itVUgK63lHckFGfgbkSw"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/tvbzozjbetq1x5qccrsou9myx"
+          },
+          "sourceUrl": "https://mp.weixin.qq.com/s/x-itVUgK63lHckFGfgbkSw",
+          "sourceName": "公众号：面壁智能（MiniCPM）",
+          "permalink": "https://aihot.news/items/tvbzozjbetq1x5qccrsou9myx"
+        },
+        {
+          "id": "mzti8kcgslisw4ahi68natth8",
+          "title": "蚂蚁 inclusionAI 发布 LLaDA3.0-Air-Preview 千亿参数视觉语言模型",
+          "summary": "蚂蚁 inclusionAI 在 HuggingFace 发布 LLaDA3.0-Air-Preview，一个超过 1000 亿参数的视觉语言模型，采用 Self-Spec 自投机解码：用块扩散并行起草 token，再用单次自回归验证，无需独立草稿模型。",
+          "source": {
+            "id": "json-inclusion-ai-hf",
+            "name": "蚂蚁 inclusionAI：HuggingFace 新模型"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/mzti8kcgslisw4ahi68natth8",
+            "original": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/mzti8kcgslisw4ahi68natth8"
+          },
+          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "sourceName": "蚂蚁 inclusionAI：HuggingFace 新模型",
+          "permalink": "https://aihot.news/items/mzti8kcgslisw4ahi68natth8"
+        },
+        {
+          "id": "m4i6sdwo9kool7dr5cmnz7uim",
+          "title": "Kimi K3.2 Flash 上线 Fireworks：在 Harvey LAB: Contracts 排名第一",
+          "summary": "Moonshot AI 的 Kimi K3.2 Flash 上线 Fireworks serverless，支持 1M-token 上下文、图文输入和工具调用。",
+          "source": {
+            "id": "web-fireworks-blog",
+            "name": "Fireworks AI（网页）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/m4i6sdwo9kool7dr5cmnz7uim",
+            "original": "https://fireworks.ai/blog/kimi-k3-2-flash-fireworks/"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/m4i6sdwo9kool7dr5cmnz7uim"
+          },
+          "sourceUrl": "https://fireworks.ai/blog/kimi-k3-2-flash-fireworks/",
+          "sourceName": "Fireworks AI（网页）",
+          "permalink": "https://aihot.news/items/m4i6sdwo9kool7dr5cmnz7uim"
+        }
+      ]
+    },
+    {
+      "label": "行业动态",
+      "items": [
+        {
+          "id": "dg6k2mbxim94urdp4dbep230k",
+          "title": "纽约时报报道 SpaceX 用 Claude 回答训练 Grok，Anthropic 封禁后双方仍保持算力合作",
+          "summary": "据纽约时报采访十余名现职和前 SpaceX 员工并查阅内部备忘录的报道，SpaceX 团队花超过一年对比 Grok 与 Anthropic 模型的回答，有时直接把 Claude 的回复用作 Grok 的训练数据，违反 Anthropic 服务条款；被封后员工改用个人账号和第三方提供商，Anthropic 高管投诉后 SpaceX 切断访问并关停涉及数百人的训练项目。",
+          "source": {
+            "id": "rss-the-decoder",
+            "name": "The Decoder：AI News（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/dg6k2mbxim94urdp4dbep230k",
+            "original": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/dg6k2mbxim94urdp4dbep230k"
+          },
+          "sourceUrl": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+          "sourceName": "The Decoder：AI News（RSS）",
+          "permalink": "https://aihot.news/items/dg6k2mbxim94urdp4dbep230k"
+        }
+      ]
+    },
+    {
+      "label": "技巧与观点",
+      "items": [
+        {
+          "id": "zlwrepw8293fqyoxp0jnn5ywr",
+          "title": "Redwood Research 分析 AI 训练知识产权泄露对前沿模型追赶时间的影响",
+          "summary": "Redwood Research 发布分析文章，讨论在模型权重安全的前提下，代码、数据管线和算法洞察等训练相关知识产权若发生泄露，对前沿模型追赶时间与稳态差距的影响。文章估计美国前沿训练约需 3e26 FLOPs，中国开发者合计算力约为最富算力美国开发者的 40%；在高严重度情景下追赶时间仅需数月且几乎无稳态滞后，仅靠口头泄露时追赶增加约三个月、稳态滞后约一个月。",
+          "source": {
+            "id": "rss-redwood-research",
+            "name": "Redwood Research：Blog（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/zlwrepw8293fqyoxp0jnn5ywr",
+            "original": "https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/zlwrepw8293fqyoxp0jnn5ywr"
+          },
+          "sourceUrl": "https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the",
+          "sourceName": "Redwood Research：Blog（RSS）",
+          "permalink": "https://aihot.news/items/zlwrepw8293fqyoxp0jnn5ywr"
+        }
+      ]
+    }
+  ],
+  "flashes": [],
+  "highlights": [
+    {
+      "id": "dg6k2mbxim94urdp4dbep230k",
+      "title": "纽约时报报道 SpaceX 用 Claude 回答训练 Grok，Anthropic 封禁后双方仍保持算力合作",
+      "summary": "据纽约时报采访十余名现职和前 SpaceX 员工并查阅内部备忘录的报道，SpaceX 团队花超过一年对比 Grok 与 Anthropic 模型的回答，有时直接把 Claude 的回复用作 Grok 的训练数据，违反 Anthropic 服务条款；被封后员工改用个人账号和第三方提供商，Anthropic 高管投诉后 SpaceX 切断访问并关停涉及数百人的训练项目。",
+      "source": {
+        "id": "rss-the-decoder",
+        "name": "The Decoder：AI News（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/dg6k2mbxim94urdp4dbep230k",
+        "original": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/dg6k2mbxim94urdp4dbep230k"
+      }
+    },
+    {
+      "id": "tvbzozjbetq1x5qccrsou9myx",
+      "title": "面壁智能发布并开源全双工全模态智能体模型 MiniCPM-o 5.5",
+      "summary": "面壁智能发布并开源 MiniCPM-o 5.5，称其为首个原生全双工全模态智能体模型，采用 35B-A3B MoE 架构，将实时视听流、语音表达、深度思考与工具调用统一在同一时间线上，刷新开源全双工全模态 SOTA，为 100B 参数以下最强全模态模型。",
+      "source": {
+        "id": "mp-account-mianbi",
+        "name": "公众号：面壁智能（MiniCPM）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/tvbzozjbetq1x5qccrsou9myx",
+        "original": "https://mp.weixin.qq.com/s/x-itVUgK63lHckFGfgbkSw"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/tvbzozjbetq1x5qccrsou9myx"
+      }
+    },
+    {
+      "id": "mzti8kcgslisw4ahi68natth8",
+      "title": "蚂蚁 inclusionAI 发布 LLaDA3.0-Air-Preview 千亿参数视觉语言模型",
+      "summary": "蚂蚁 inclusionAI 在 HuggingFace 发布 LLaDA3.0-Air-Preview，一个超过 1000 亿参数的视觉语言模型，采用 Self-Spec 自投机解码：用块扩散并行起草 token，再用单次自回归验证，无需独立草稿模型。",
+      "source": {
+        "id": "json-inclusion-ai-hf",
+        "name": "蚂蚁 inclusionAI：HuggingFace 新模型"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/mzti8kcgslisw4ahi68natth8",
+        "original": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/mzti8kcgslisw4ahi68natth8"
+      }
+    }
+  ]
+}

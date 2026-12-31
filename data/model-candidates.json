@@ -2474,5 +2474,41 @@
     "summary": "字节 Seed 正式推出 SeedWorld 世界模型，SeedWorld 1.0 Preview 已面向受邀企业合作伙伴开放，并提供候补名单。",
     "sourceUrl": "https://seed.bytedance.com/zh/blog/seedworld-%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83",
     "sourceName": "字节 Seed 研究动态"
+  },
+  {
+    "observedDate": "2026-12-31",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型",
+    "summary": "阿里巴巴 Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑。相比前代生成更快、指令遵循更准、细节保留更好，可承受超过一百轮编辑仍保持像素级一致（演示中最高达 500 次换装编辑），单次请求支持最多 10 张参考图，原生生成带 alpha 通道的 RGBA 透明图像，并原生渲染数十种语言的文字以适配不同市场的排版设计。",
+    "sourceUrl": "https://qwen.ai/blog?id=qwen-image-3.5",
+    "sourceName": "Qwen 官方博客"
+  },
+  {
+    "observedDate": "2026-12-31",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "面壁智能发布并开源全双工全模态智能体模型 MiniCPM-o 5.5",
+    "summary": "面壁智能发布并开源 MiniCPM-o 5.5，称其为首个原生全双工全模态智能体模型，采用 35B-A3B MoE 架构，将实时视听流、语音表达、深度思考与工具调用统一在同一时间线上，刷新开源全双工全模态 SOTA，为 100B 参数以下最强全模态模型。",
+    "sourceUrl": "https://mp.weixin.qq.com/s/x-itVUgK63lHckFGfgbkSw",
+    "sourceName": "公众号：面壁智能（MiniCPM）"
+  },
+  {
+    "observedDate": "2026-12-31",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "蚂蚁 inclusionAI 发布 LLaDA3.0-Air-Preview 千亿参数视觉语言模型",
+    "summary": "蚂蚁 inclusionAI 在 HuggingFace 发布 LLaDA3.0-Air-Preview，一个超过 1000 亿参数的视觉语言模型，采用 Self-Spec 自投机解码：用块扩散并行起草 token，再用单次自回归验证，无需独立草稿模型。",
+    "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+    "sourceName": "蚂蚁 inclusionAI：HuggingFace 新模型"
+  },
+  {
+    "observedDate": "2026-12-31",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Kimi K3.2 Flash 上线 Fireworks：在 Harvey LAB: Contracts 排名第一",
+    "summary": "Moonshot AI 的 Kimi K3.2 Flash 上线 Fireworks serverless，支持 1M-token 上下文、图文输入和工具调用。",
+    "sourceUrl": "https://fireworks.ai/blog/kimi-k3-2-flash-fireworks/",
+    "sourceName": "Fireworks AI（网页）"
   }
 ]
