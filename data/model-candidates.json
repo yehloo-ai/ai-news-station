@@ -2510,5 +2510,41 @@
     "summary": "Moonshot AI 的 Kimi K3.2 Flash 上线 Fireworks serverless，支持 1M-token 上下文、图文输入和工具调用。",
     "sourceUrl": "https://fireworks.ai/blog/kimi-k3-2-flash-fireworks/",
     "sourceName": "Fireworks AI（网页）"
+  },
+  {
+    "observedDate": "2027-01-01",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "xAI 以 beta 形式发布 Grok 5，主打工程、编程与知识工作",
+    "summary": "xAI 发布 Grok 5 beta，定位为面向编程、工程和知识工作的前沿模型，称在 SpaceX 与 Tesla 真实工程基准上超过所有公开模型。模型为 1.8 万亿参数 looped transformer，训练使用 100 万亿 token 和 220,000 块 NVIDIA GPU，历时 11 天。",
+    "sourceUrl": "https://spacexsi.com/news/grok-5",
+    "sourceName": "xAI：News（网页）"
+  },
+  {
+    "observedDate": "2027-01-01",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "千问发布 Qwen-Audio-4 系列语音模型，含 Live、TTS、ASR 三款",
+    "summary": "通义实验室发布 Qwen-Audio-4 系列模型，沿实时交互、语音合成和语音识别推出 Qwen-Audio-4-Live、Qwen-Audio-4-TTS 和 Qwen-Audio-4-ASR 三款专项模型。",
+    "sourceUrl": "https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA",
+    "sourceName": "公众号：通义实验室（千问）"
+  },
+  {
+    "observedDate": "2027-01-01",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "Artificial Analysis 评测 Grok 5：Intelligence Index 得 60 分，与 Gemini 4 Neon (xhigh) 相当",
+    "summary": "Artificial Analysis 公布 Grok 5 评测结果，在 Artificial Analysis Intelligence Index 得 60 分，比 Grok 4.7 提升 25 分，与 Gemini 4 Neon (xhigh) 相当，仅落后 Anthropic 和 OpenAI 的模型。",
+    "sourceUrl": "https://x.com/ArtificialAnlys/status/2138740972381184323",
+    "sourceName": "X：Artificial Analysis (@ArtificialAnlys)"
+  },
+  {
+    "observedDate": "2027-01-01",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "蚂蚁 inclusionAI 发布 LLaDA3.0-Live 的 GGUF 量化权重，支持本地边听边说语音对话",
+    "summary": "蚂蚁 inclusionAI 在 HuggingFace 发布 LLaDA3.0-Live 的 GGUF 权重仓库，支持用 llama.cpp 本地运行可边听边说的实时语音对话，模型能在播放中识别打断并调整回复。",
+    "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Live-GUFF",
+    "sourceName": "蚂蚁 inclusionAI：HuggingFace 新模型"
   }
 ]
