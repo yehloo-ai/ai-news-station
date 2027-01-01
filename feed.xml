@@ -5,15 +5,31 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 12:39:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:48:59 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>智能体卖的是结果，还是账期？</title>
-      <link>https://www.huxiu.com/article/4919133.html?f=rss</link>
-      <description></description>
-      <pubDate>Fri, 01 Jan 2027 18:45:43 +0800</pubDate>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4919133.html?f=rss</guid>
-      <source url="https://www.huxiu.com/article/4919133.html?f=rss">虎嗅</source>
+      <title>Anthropic说,它“无意”向第三方发送聊天和位置数据。</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
+      <description>Anthropic说它"无意地"将克劳德聊天标题和位置数据发送给第三方防欺诈平台Sift,超过两年. Anthropic在星期五的更新中写道,"Sift不需要所有这些数据,我们不应该发送这些数据",如Axios和B早些时候报道的那样.</description>
+      <pubDate>Fri, 01 Jan 2027 11:56:47 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</guid>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift">The Verge AI</source>
+    </item>
+    <item>
+      <title>SpaceXSI 开启 Grok 5 测试，缩小与 OpenAI 和 Anthropic 的差距</title>
+      <link>https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/</link>
+      <description>SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请。在 Artificial Analysis Intelligence Index 上比 Grok 4.7 提升 25 分至 60 分，仅次于 GPT-6.3 Astra 和 Claude Opus 5.6；Terminal-Bench 4.1 任务解决率从 25% 升至 68%。</description>
+      <pubDate>Fri, 01 Jan 2027 13:23:51 +0000</pubDate>
+      <guid isPermaLink="true">https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/</guid>
+      <source url="https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/">The Decoder：AI News（RSS）</source>
+    </item>
+    <item>
+      <title>满足2027年新的技术法</title>
+      <link>https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</link>
+      <description>截至今天,许多州的人工智能和社交媒体用户都生活在旨在限制在线心理健康危害的新规则之下,能源成本不断上升,未公开的人工智能深层假象,以及更多的新规则之下。 这些法律包括禁止为孩子提供算法社交媒体素材,要求边境人工智能模型comp的透明度。</description>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</guid>
+      <source url="https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027">The Verge AI</source>
     </item>
     <item>
       <title>OpenAI 桌面版被曝在隐私选项关闭时仍以明文上传本地代码，官方确认并已关闭该功能</title>
@@ -150,22 +166,6 @@
       <pubDate>Thu, 31 Dec 2026 23:50:41 +0000</pubDate>
       <guid isPermaLink="true">https://www.ifanr.com/1706080?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
       <source url="https://www.ifanr.com/1706080?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
-    </item>
-    <item>
-      <title>Artificial Analysis 评测 Grok 5：Intelligence Index 得 60 分，与 Gemini 4 Neon (xhigh) 相当</title>
-      <link>https://x.com/ArtificialAnlys/status/2138740972381184323</link>
-      <description>Artificial Analysis 公布 Grok 5 评测结果，在 Artificial Analysis Intelligence Index 得 60 分，比 Grok 4.7 提升 25 分，与 Gemini 4 Neon (xhigh) 相当，仅落后 Anthropic 和 OpenAI 的模型。</description>
-      <pubDate>Thu, 31 Dec 2026 20:55:58 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/ArtificialAnlys/status/2138740972381184323</guid>
-      <source url="https://x.com/ArtificialAnlys/status/2138740972381184323">X：Artificial Analysis (@ArtificialAnlys)</source>
-    </item>
-    <item>
-      <title>Anthropic 将 Chat 与 Cowork 合并为同一会话，Claude 自动选用 Gmail、Calendar、Drive 等工具</title>
-      <link>https://x.com/adocomplete/status/2138726896280191485</link>
-      <description>Anthropic 开发者关系员工 Ado 宣布 Chat 与 Cowork 合并为一个对话，用户描述目标结果后，Claude 会自行选择工具，包括 Gmail、Calendar、Drive、网页和代码。云端工作可在合上笔记本后继续进行，本地文件和 computer use 则需要打开 Claude Desktop。</description>
-      <pubDate>Thu, 31 Dec 2026 20:00:02 +0000</pubDate>
-      <guid isPermaLink="true">https://x.com/adocomplete/status/2138726896280191485</guid>
-      <source url="https://x.com/adocomplete/status/2138726896280191485">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</source>
     </item>
   </channel>
 </rss>
