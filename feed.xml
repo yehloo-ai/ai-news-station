@@ -5,8 +5,16 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 22:38:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:45:17 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖</title>
+      <link>https://www.ifanr.com/1706080?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+      <description>依旧力大飞砖#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <pubDate>Thu, 31 Dec 2026 23:50:41 +0000</pubDate>
+      <guid isPermaLink="true">https://www.ifanr.com/1706080?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
+      <source url="https://www.ifanr.com/1706080?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
+    </item>
     <item>
       <title>Artificial Analysis 评测 Grok 5：Intelligence Index 得 60 分，与 Gemini 4 Neon (xhigh) 相当</title>
       <link>https://x.com/ArtificialAnlys/status/2138740972381184323</link>
@@ -158,14 +166,6 @@
       <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.47284</guid>
       <source url="https://arxiv.org/abs/2612.47284">ArXiv ML</source>
-    </item>
-    <item>
-      <title>多里2.0 4B: 自行教学的循环语言模型</title>
-      <link>https://arxiv.org/abs/2612.47240</link>
-      <description>我们提出多里2.0,一个4B参数的循环语言模型,其精度随着每个符号的循环数而提高. 多里2.0是一个混合模型,结合了Gated DeltaProduction和注意力层,并应用了1到4次共享的经常性块,</description>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.47240</guid>
-      <source url="https://arxiv.org/abs/2612.47240">ArXiv NLP</source>
     </item>
   </channel>
 </rss>
