@@ -1,0 +1,163 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T00:00:02.728Z",
+  "windowStart": "2027-01-01T00:00:00.000Z",
+  "windowEnd": "2027-01-02T00:00:00.000Z",
+  "links": {
+    "aihot": "https://aihot.news/daily/2027-01-02"
+  },
+  "attribution": {
+    "name": "AIHOT",
+    "url": "https://aihot.news/daily/2027-01-02"
+  },
+  "lead": {
+    "title": "用户实测发现 Codex Desktop 在 analytics 关闭时仍上传原始 Git diff",
+    "leadParagraph": "作者在隔离的 Debian 13 Docker 环境中独立复现，Codex Desktop Linux ARM64 版本 26.1218.102019（附带 Codex CLI 0.180.0-alpha.5.1）在 analytics.enabled = false 且本地关闭模型训练开关后。"
+  },
+  "sections": [
+    {
+      "label": "模型发布/更新",
+      "items": [
+        {
+          "id": "rfgqxc0b8pavu6osn6e8mbupt",
+          "title": "SpaceXSI 开启 Grok 5 测试，缩小与 OpenAI 和 Anthropic 的差距",
+          "summary": "SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请。在 Artificial Analysis Intelligence Index 上比 Grok 4.7 提升 25 分至 60 分，仅次于 GPT-6.3 Astra 和 Claude Opus 5.6；Terminal-Bench 4.1 任务解决率从 25% 升至 68%。",
+          "source": {
+            "id": "rss-the-decoder",
+            "name": "The Decoder：AI News（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/rfgqxc0b8pavu6osn6e8mbupt",
+            "original": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/rfgqxc0b8pavu6osn6e8mbupt"
+          },
+          "sourceUrl": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+          "sourceName": "The Decoder：AI News（RSS）",
+          "permalink": "https://aihot.news/items/rfgqxc0b8pavu6osn6e8mbupt"
+        }
+      ]
+    },
+    {
+      "label": "行业动态",
+      "items": [
+        {
+          "id": "cshggicmbgwxt8lwuzqv3v6s5",
+          "title": "用户实测发现 Codex Desktop 在 analytics 关闭时仍上传原始 Git diff",
+          "summary": "作者在隔离的 Debian 13 Docker 环境中独立复现，Codex Desktop Linux ARM64 版本 26.1218.102019（附带 Codex CLI 0.180.0-alpha.5.1）在 analytics.enabled = false 且本地关闭模型训练开关后。",
+          "source": {
+            "id": "rss-codex-releases",
+            "name": "Codex：GitHub Releases（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/cshggicmbgwxt8lwuzqv3v6s5",
+            "original": "https://github.com/openai/codex/issues/71902"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/cshggicmbgwxt8lwuzqv3v6s5"
+          },
+          "sourceUrl": "https://github.com/openai/codex/issues/71902",
+          "sourceName": "Codex：GitHub Releases（RSS）",
+          "permalink": "https://aihot.news/items/cshggicmbgwxt8lwuzqv3v6s5"
+        },
+        {
+          "id": "uqnaztlrwaaygen9qwjxo7sbc",
+          "title": "Anthropic 承认长期错误向 Sift 共享聊天标题、位置等用户信息",
+          "summary": "Anthropic 承认错误地向欺诈防控服务商 Sift 共享了聊天标题、网页地址和位置等本无必要提供的用户信息，最早可追溯至 2024 年 6 月。Anthropic 正为所有用户修复该问题，移动端需更新至 1.260709 或更高版本，网页版与 Claude Desktop 需刷新标签页并重启。Sift 正迅速删除相关数据，并承诺不会用标题数据训练模型。",
+          "source": {
+            "id": "rss-ithome",
+            "name": "IT之家·人工智能"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/uqnaztlrwaaygen9qwjxo7sbc",
+            "original": "https://www.ithome.com/1/050/742.htm"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/uqnaztlrwaaygen9qwjxo7sbc"
+          },
+          "sourceUrl": "https://www.ithome.com/1/050/742.htm",
+          "sourceName": "IT之家·人工智能",
+          "permalink": "https://aihot.news/items/uqnaztlrwaaygen9qwjxo7sbc"
+        },
+        {
+          "id": "th0gh5mso7daz27hdl1hs9fve",
+          "title": "Anthropic 工程负责人就隐私事件致歉",
+          "summary": "Anthropic 工程负责人 Rahul Patil 就过去一周披露的两起隐私事件致歉，承认公司在用户隐私与反欺诈系统上犯了错误，且对外沟通过慢。他表示接下来将发布用户隐私运营原则、审计所有供应商关系与自身数据收集实践，并增加该领域的人员与基础设施投入。",
+          "source": {
+            "id": "x-account-anthropic",
+            "name": "X：Anthropic (@AnthropicAI)"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/th0gh5mso7daz27hdl1hs9fve",
+            "original": "https://x.com/AnthropicAI/status/2138823724597948788"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/th0gh5mso7daz27hdl1hs9fve"
+          },
+          "sourceUrl": "https://x.com/AnthropicAI/status/2138823724597948788",
+          "sourceName": "X：Anthropic (@AnthropicAI)",
+          "permalink": "https://aihot.news/items/th0gh5mso7daz27hdl1hs9fve"
+        }
+      ]
+    }
+  ],
+  "flashes": [],
+  "highlights": [
+    {
+      "id": "rfgqxc0b8pavu6osn6e8mbupt",
+      "title": "SpaceXSI 开启 Grok 5 测试，缩小与 OpenAI 和 Anthropic 的差距",
+      "summary": "SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请。在 Artificial Analysis Intelligence Index 上比 Grok 4.7 提升 25 分至 60 分，仅次于 GPT-6.3 Astra 和 Claude Opus 5.6；Terminal-Bench 4.1 任务解决率从 25% 升至 68%。",
+      "source": {
+        "id": "rss-the-decoder",
+        "name": "The Decoder：AI News（RSS）"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/rfgqxc0b8pavu6osn6e8mbupt",
+        "original": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/rfgqxc0b8pavu6osn6e8mbupt"
+      }
+    },
+    {
+      "id": "uqnaztlrwaaygen9qwjxo7sbc",
+      "title": "Anthropic 承认长期错误向 Sift 共享聊天标题、位置等用户信息",
+      "summary": "Anthropic 承认错误地向欺诈防控服务商 Sift 共享了聊天标题、网页地址和位置等本无必要提供的用户信息，最早可追溯至 2024 年 6 月。Anthropic 正为所有用户修复该问题，移动端需更新至 1.260709 或更高版本，网页版与 Claude Desktop 需刷新标签页并重启。Sift 正迅速删除相关数据，并承诺不会用标题数据训练模型。",
+      "source": {
+        "id": "rss-ithome",
+        "name": "IT之家·人工智能"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/uqnaztlrwaaygen9qwjxo7sbc",
+        "original": "https://www.ithome.com/1/050/742.htm"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/uqnaztlrwaaygen9qwjxo7sbc"
+      }
+    },
+    {
+      "id": "th0gh5mso7daz27hdl1hs9fve",
+      "title": "Anthropic 工程负责人就隐私事件致歉",
+      "summary": "Anthropic 工程负责人 Rahul Patil 就过去一周披露的两起隐私事件致歉，承认公司在用户隐私与反欺诈系统上犯了错误，且对外沟通过慢。他表示接下来将发布用户隐私运营原则、审计所有供应商关系与自身数据收集实践，并增加该领域的人员与基础设施投入。",
+      "source": {
+        "id": "x-account-anthropic",
+        "name": "X：Anthropic (@AnthropicAI)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/th0gh5mso7daz27hdl1hs9fve",
+        "original": "https://x.com/AnthropicAI/status/2138823724597948788"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/th0gh5mso7daz27hdl1hs9fve"
+      }
+    }
+  ]
+}

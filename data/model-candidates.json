@@ -2546,5 +2546,14 @@
     "summary": "蚂蚁 inclusionAI 在 HuggingFace 发布 LLaDA3.0-Live 的 GGUF 权重仓库，支持用 llama.cpp 本地运行可边听边说的实时语音对话，模型能在播放中识别打断并调整回复。",
     "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Live-GUFF",
     "sourceName": "蚂蚁 inclusionAI：HuggingFace 新模型"
+  },
+  {
+    "observedDate": "2027-01-02",
+    "status": "pending",
+    "reviewReason": "awaiting-review",
+    "title": "SpaceXSI 开启 Grok 5 测试，缩小与 OpenAI 和 Anthropic 的差距",
+    "summary": "SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请。在 Artificial Analysis Intelligence Index 上比 Grok 4.7 提升 25 分至 60 分，仅次于 GPT-6.3 Astra 和 Claude Opus 5.6；Terminal-Bench 4.1 任务解决率从 25% 升至 68%。",
+    "sourceUrl": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+    "sourceName": "The Decoder：AI News（RSS）"
   }
 ]

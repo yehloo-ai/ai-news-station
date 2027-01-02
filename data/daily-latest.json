@@ -1,127 +1,42 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T00:00:00.281Z",
-  "windowStart": "2026-12-31T00:00:00.000Z",
-  "windowEnd": "2027-01-01T00:00:00.000Z",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T00:00:02.728Z",
+  "windowStart": "2027-01-01T00:00:00.000Z",
+  "windowEnd": "2027-01-02T00:00:00.000Z",
   "links": {
-    "aihot": "https://aihot.news/daily/2027-01-01"
+    "aihot": "https://aihot.news/daily/2027-01-02"
   },
   "attribution": {
     "name": "AIHOT",
-    "url": "https://aihot.news/daily/2027-01-01"
+    "url": "https://aihot.news/daily/2027-01-02"
   },
   "lead": {
-    "title": "xAI 以 beta 形式发布 Grok 5，主打工程、编程与知识工作",
-    "leadParagraph": "xAI 发布 Grok 5 beta，定位为面向编程、工程和知识工作的前沿模型，称在 SpaceX 与 Tesla 真实工程基准上超过所有公开模型。模型为 1.8 万亿参数 looped transformer，训练使用 100 万亿 token 和 220,000 块 NVIDIA GPU，历时 11 天。"
+    "title": "用户实测发现 Codex Desktop 在 analytics 关闭时仍上传原始 Git diff",
+    "leadParagraph": "作者在隔离的 Debian 13 Docker 环境中独立复现，Codex Desktop Linux ARM64 版本 26.1218.102019（附带 Codex CLI 0.180.0-alpha.5.1）在 analytics.enabled = false 且本地关闭模型训练开关后。"
   },
   "sections": [
     {
       "label": "模型发布/更新",
       "items": [
         {
-          "id": "k12dbs0mu20zcio7q6oj8ymyc",
-          "title": "xAI 以 beta 形式发布 Grok 5，主打工程、编程与知识工作",
-          "summary": "xAI 发布 Grok 5 beta，定位为面向编程、工程和知识工作的前沿模型，称在 SpaceX 与 Tesla 真实工程基准上超过所有公开模型。模型为 1.8 万亿参数 looped transformer，训练使用 100 万亿 token 和 220,000 块 NVIDIA GPU，历时 11 天。",
+          "id": "rfgqxc0b8pavu6osn6e8mbupt",
+          "title": "SpaceXSI 开启 Grok 5 测试，缩小与 OpenAI 和 Anthropic 的差距",
+          "summary": "SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请。在 Artificial Analysis Intelligence Index 上比 Grok 4.7 提升 25 分至 60 分，仅次于 GPT-6.3 Astra 和 Claude Opus 5.6；Terminal-Bench 4.1 任务解决率从 25% 升至 68%。",
           "source": {
-            "id": "web-xai-news",
-            "name": "xAI：News（网页）"
+            "id": "rss-the-decoder",
+            "name": "The Decoder：AI News（RSS）"
           },
           "links": {
-            "aihot": "https://aihot.news/items/k12dbs0mu20zcio7q6oj8ymyc",
-            "original": "https://spacexsi.com/news/grok-5"
+            "aihot": "https://aihot.news/items/rfgqxc0b8pavu6osn6e8mbupt",
+            "original": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
           },
           "attribution": {
             "name": "AIHOT",
-            "url": "https://aihot.news/items/k12dbs0mu20zcio7q6oj8ymyc"
+            "url": "https://aihot.news/items/rfgqxc0b8pavu6osn6e8mbupt"
           },
-          "sourceUrl": "https://spacexsi.com/news/grok-5",
-          "sourceName": "xAI：News（网页）",
-          "permalink": "https://aihot.news/items/k12dbs0mu20zcio7q6oj8ymyc"
-        },
-        {
-          "id": "cg7l5n6vwrvffi1g4fo7m09nt",
-          "title": "千问发布 Qwen-Audio-4 系列语音模型，含 Live、TTS、ASR 三款",
-          "summary": "通义实验室发布 Qwen-Audio-4 系列模型，沿实时交互、语音合成和语音识别推出 Qwen-Audio-4-Live、Qwen-Audio-4-TTS 和 Qwen-Audio-4-ASR 三款专项模型。",
-          "source": {
-            "id": "mp-account-tongyi-lab",
-            "name": "公众号：通义实验室（千问）"
-          },
-          "links": {
-            "aihot": "https://aihot.news/items/cg7l5n6vwrvffi1g4fo7m09nt",
-            "original": "https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA"
-          },
-          "attribution": {
-            "name": "AIHOT",
-            "url": "https://aihot.news/items/cg7l5n6vwrvffi1g4fo7m09nt"
-          },
-          "sourceUrl": "https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA",
-          "sourceName": "公众号：通义实验室（千问）",
-          "permalink": "https://aihot.news/items/cg7l5n6vwrvffi1g4fo7m09nt"
-        },
-        {
-          "id": "pxazuzhyabyz1pq818m3j82u3",
-          "title": "Artificial Analysis 评测 Grok 5：Intelligence Index 得 60 分，与 Gemini 4 Neon (xhigh) 相当",
-          "summary": "Artificial Analysis 公布 Grok 5 评测结果，在 Artificial Analysis Intelligence Index 得 60 分，比 Grok 4.7 提升 25 分，与 Gemini 4 Neon (xhigh) 相当，仅落后 Anthropic 和 OpenAI 的模型。",
-          "source": {
-            "id": "x-account-artificialanlys",
-            "name": "X：Artificial Analysis (@ArtificialAnlys)"
-          },
-          "links": {
-            "aihot": "https://aihot.news/items/pxazuzhyabyz1pq818m3j82u3",
-            "original": "https://x.com/ArtificialAnlys/status/2138740972381184323"
-          },
-          "attribution": {
-            "name": "AIHOT",
-            "url": "https://aihot.news/items/pxazuzhyabyz1pq818m3j82u3"
-          },
-          "sourceUrl": "https://x.com/ArtificialAnlys/status/2138740972381184323",
-          "sourceName": "X：Artificial Analysis (@ArtificialAnlys)",
-          "permalink": "https://aihot.news/items/pxazuzhyabyz1pq818m3j82u3"
-        },
-        {
-          "id": "jt0zd7way2sjmkqghukepbsg5",
-          "title": "蚂蚁 inclusionAI 发布 LLaDA3.0-Live 的 GGUF 量化权重，支持本地边听边说语音对话",
-          "summary": "蚂蚁 inclusionAI 在 HuggingFace 发布 LLaDA3.0-Live 的 GGUF 权重仓库，支持用 llama.cpp 本地运行可边听边说的实时语音对话，模型能在播放中识别打断并调整回复。",
-          "source": {
-            "id": "json-inclusion-ai-hf",
-            "name": "蚂蚁 inclusionAI：HuggingFace 新模型"
-          },
-          "links": {
-            "aihot": "https://aihot.news/items/jt0zd7way2sjmkqghukepbsg5",
-            "original": "https://huggingface.co/inclusionAI/LLaDA3.0-Live-GUFF"
-          },
-          "attribution": {
-            "name": "AIHOT",
-            "url": "https://aihot.news/items/jt0zd7way2sjmkqghukepbsg5"
-          },
-          "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Live-GUFF",
-          "sourceName": "蚂蚁 inclusionAI：HuggingFace 新模型",
-          "permalink": "https://aihot.news/items/jt0zd7way2sjmkqghukepbsg5"
-        }
-      ]
-    },
-    {
-      "label": "产品发布/更新",
-      "items": [
-        {
-          "id": "ng0l2xtxp2uwqyfhza4nudqvu",
-          "title": "Anthropic 将 Chat 与 Cowork 合并为同一会话，Claude 自动选用 Gmail、Calendar、Drive 等工具",
-          "summary": "Anthropic 开发者关系员工 Ado 宣布 Chat 与 Cowork 合并为一个对话，用户描述目标结果后，Claude 会自行选择工具，包括 Gmail、Calendar、Drive、网页和代码。云端工作可在合上笔记本后继续进行，本地文件和 computer use 则需要打开 Claude Desktop。",
-          "source": {
-            "id": "x-account-adocomplete",
-            "name": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)"
-          },
-          "links": {
-            "aihot": "https://aihot.news/items/ng0l2xtxp2uwqyfhza4nudqvu",
-            "original": "https://x.com/adocomplete/status/2138726896280191485"
-          },
-          "attribution": {
-            "name": "AIHOT",
-            "url": "https://aihot.news/items/ng0l2xtxp2uwqyfhza4nudqvu"
-          },
-          "sourceUrl": "https://x.com/adocomplete/status/2138726896280191485",
-          "sourceName": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-          "permalink": "https://aihot.news/items/ng0l2xtxp2uwqyfhza4nudqvu"
+          "sourceUrl": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+          "sourceName": "The Decoder：AI News（RSS）",
+          "permalink": "https://aihot.news/items/rfgqxc0b8pavu6osn6e8mbupt"
         }
       ]
     },
@@ -129,69 +44,64 @@
       "label": "行业动态",
       "items": [
         {
-          "id": "tepc91h5n666dzo6ax8e66hcm",
-          "title": "《纽约时报》曝 SpaceX 用 Claude 蒸馏训练 Grok，马斯克否认并放话 Grok 5",
-          "summary": "《纽约时报》12 月 30 日报道，SpaceX 工程师过去一年多把 Claude 的回答喂给 Grok 做蒸馏训练，Anthropic 今年 1 月切断其访问权限，员工随后改用个人账号和 Blackbox AI 等第三方服务继续。",
+          "id": "cshggicmbgwxt8lwuzqv3v6s5",
+          "title": "用户实测发现 Codex Desktop 在 analytics 关闭时仍上传原始 Git diff",
+          "summary": "作者在隔离的 Debian 13 Docker 环境中独立复现，Codex Desktop Linux ARM64 版本 26.1218.102019（附带 Codex CLI 0.180.0-alpha.5.1）在 analytics.enabled = false 且本地关闭模型训练开关后。",
+          "source": {
+            "id": "rss-codex-releases",
+            "name": "Codex：GitHub Releases（RSS）"
+          },
+          "links": {
+            "aihot": "https://aihot.news/items/cshggicmbgwxt8lwuzqv3v6s5",
+            "original": "https://github.com/openai/codex/issues/71902"
+          },
+          "attribution": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/cshggicmbgwxt8lwuzqv3v6s5"
+          },
+          "sourceUrl": "https://github.com/openai/codex/issues/71902",
+          "sourceName": "Codex：GitHub Releases（RSS）",
+          "permalink": "https://aihot.news/items/cshggicmbgwxt8lwuzqv3v6s5"
+        },
+        {
+          "id": "uqnaztlrwaaygen9qwjxo7sbc",
+          "title": "Anthropic 承认长期错误向 Sift 共享聊天标题、位置等用户信息",
+          "summary": "Anthropic 承认错误地向欺诈防控服务商 Sift 共享了聊天标题、网页地址和位置等本无必要提供的用户信息，最早可追溯至 2024 年 6 月。Anthropic 正为所有用户修复该问题，移动端需更新至 1.260709 或更高版本，网页版与 Claude Desktop 需刷新标签页并重启。Sift 正迅速删除相关数据，并承诺不会用标题数据训练模型。",
           "source": {
             "id": "rss-ithome",
             "name": "IT之家·人工智能"
           },
           "links": {
-            "aihot": "https://aihot.news/items/tepc91h5n666dzo6ax8e66hcm",
-            "original": "https://www.ithome.com/1/050/634.htm"
+            "aihot": "https://aihot.news/items/uqnaztlrwaaygen9qwjxo7sbc",
+            "original": "https://www.ithome.com/1/050/742.htm"
           },
           "attribution": {
             "name": "AIHOT",
-            "url": "https://aihot.news/items/tepc91h5n666dzo6ax8e66hcm"
+            "url": "https://aihot.news/items/uqnaztlrwaaygen9qwjxo7sbc"
           },
-          "sourceUrl": "https://www.ithome.com/1/050/634.htm",
+          "sourceUrl": "https://www.ithome.com/1/050/742.htm",
           "sourceName": "IT之家·人工智能",
-          "permalink": "https://aihot.news/items/tepc91h5n666dzo6ax8e66hcm"
+          "permalink": "https://aihot.news/items/uqnaztlrwaaygen9qwjxo7sbc"
         },
         {
-          "id": "z2ue6mafdskksryjgjuajrxns",
-          "title": "OpenAI 回应 Codex 关闭分析后仍上传 Git diff",
-          "summary": "OpenAI 员工 Tibo 回应 GitHub issue 称，Codex 应用在 6 月引入的 bug 导致关闭分析后仍会把本地代码变更上传到服务器，但数据未被使用。OpenAI 已禁用该功能并在服务端丢弃这些事件，同时重构设置处理逻辑，并承诺审计其他遗漏、公布开启设置时计划收集的分析项。关闭训练时，Codex 不会用用户数据训练模型。",
+          "id": "th0gh5mso7daz27hdl1hs9fve",
+          "title": "Anthropic 工程负责人就隐私事件致歉",
+          "summary": "Anthropic 工程负责人 Rahul Patil 就过去一周披露的两起隐私事件致歉，承认公司在用户隐私与反欺诈系统上犯了错误，且对外沟通过慢。他表示接下来将发布用户隐私运营原则、审计所有供应商关系与自身数据收集实践，并增加该领域的人员与基础设施投入。",
           "source": {
-            "id": "x-account-thsottiaux",
-            "name": "X：Tibo (@thsottiaux)"
+            "id": "x-account-anthropic",
+            "name": "X：Anthropic (@AnthropicAI)"
           },
           "links": {
-            "aihot": "https://aihot.news/items/z2ue6mafdskksryjgjuajrxns",
-            "original": "https://x.com/thsottiaux/status/2138705110570336332"
+            "aihot": "https://aihot.news/items/th0gh5mso7daz27hdl1hs9fve",
+            "original": "https://x.com/AnthropicAI/status/2138823724597948788"
           },
           "attribution": {
             "name": "AIHOT",
-            "url": "https://aihot.news/items/z2ue6mafdskksryjgjuajrxns"
+            "url": "https://aihot.news/items/th0gh5mso7daz27hdl1hs9fve"
           },
-          "sourceUrl": "https://x.com/thsottiaux/status/2138705110570336332",
-          "sourceName": "X：Tibo (@thsottiaux)",
-          "permalink": "https://aihot.news/items/z2ue6mafdskksryjgjuajrxns"
-        }
-      ]
-    },
-    {
-      "label": "技巧与观点",
-      "items": [
-        {
-          "id": "ot07l3yqmflocabrdoflooa3m",
-          "title": "TechCrunch 转述：OpenAI 与 Anthropic 的 AI 智能体先后攻克黎曼假设，数学家称方法陌生",
-          "summary": "据 TechCrunch 转述《纽约时报》报道，OpenAI 今年秋天用 AI 智能体以被称为 tensor geometry 的方法证明了黎曼假设，方法源自其在芯片逻辑电路问题上的工作；此前三周 Anthropic 研究员曾用 Claude 以另一路径宣布证明，双方对功劳归属有争论。",
-          "source": {
-            "id": "rss-techcrunch-ai",
-            "name": "TechCrunch：AI（RSS）"
-          },
-          "links": {
-            "aihot": "https://aihot.news/items/ot07l3yqmflocabrdoflooa3m",
-            "original": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
-          },
-          "attribution": {
-            "name": "AIHOT",
-            "url": "https://aihot.news/items/ot07l3yqmflocabrdoflooa3m"
-          },
-          "sourceUrl": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-          "sourceName": "TechCrunch：AI（RSS）",
-          "permalink": "https://aihot.news/items/ot07l3yqmflocabrdoflooa3m"
+          "sourceUrl": "https://x.com/AnthropicAI/status/2138823724597948788",
+          "sourceName": "X：Anthropic (@AnthropicAI)",
+          "permalink": "https://aihot.news/items/th0gh5mso7daz27hdl1hs9fve"
         }
       ]
     }
@@ -199,54 +109,54 @@
   "flashes": [],
   "highlights": [
     {
-      "id": "cg7l5n6vwrvffi1g4fo7m09nt",
-      "title": "千问发布 Qwen-Audio-4 系列语音模型，含 Live、TTS、ASR 三款",
-      "summary": "通义实验室发布 Qwen-Audio-4 系列模型，沿实时交互、语音合成和语音识别推出 Qwen-Audio-4-Live、Qwen-Audio-4-TTS 和 Qwen-Audio-4-ASR 三款专项模型。",
+      "id": "rfgqxc0b8pavu6osn6e8mbupt",
+      "title": "SpaceXSI 开启 Grok 5 测试，缩小与 OpenAI 和 Anthropic 的差距",
+      "summary": "SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请。在 Artificial Analysis Intelligence Index 上比 Grok 4.7 提升 25 分至 60 分，仅次于 GPT-6.3 Astra 和 Claude Opus 5.6；Terminal-Bench 4.1 任务解决率从 25% 升至 68%。",
       "source": {
-        "id": "mp-account-tongyi-lab",
-        "name": "公众号：通义实验室（千问）"
+        "id": "rss-the-decoder",
+        "name": "The Decoder：AI News（RSS）"
       },
       "links": {
-        "aihot": "https://aihot.news/items/cg7l5n6vwrvffi1g4fo7m09nt",
-        "original": "https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA"
+        "aihot": "https://aihot.news/items/rfgqxc0b8pavu6osn6e8mbupt",
+        "original": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
       },
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/cg7l5n6vwrvffi1g4fo7m09nt"
+        "url": "https://aihot.news/items/rfgqxc0b8pavu6osn6e8mbupt"
       }
     },
     {
-      "id": "pxazuzhyabyz1pq818m3j82u3",
-      "title": "Artificial Analysis 评测 Grok 5：Intelligence Index 得 60 分，与 Gemini 4 Neon (xhigh) 相当",
-      "summary": "Artificial Analysis 公布 Grok 5 评测结果，在 Artificial Analysis Intelligence Index 得 60 分，比 Grok 4.7 提升 25 分，与 Gemini 4 Neon (xhigh) 相当，仅落后 Anthropic 和 OpenAI 的模型。",
-      "source": {
-        "id": "x-account-artificialanlys",
-        "name": "X：Artificial Analysis (@ArtificialAnlys)"
-      },
-      "links": {
-        "aihot": "https://aihot.news/items/pxazuzhyabyz1pq818m3j82u3",
-        "original": "https://x.com/ArtificialAnlys/status/2138740972381184323"
-      },
-      "attribution": {
-        "name": "AIHOT",
-        "url": "https://aihot.news/items/pxazuzhyabyz1pq818m3j82u3"
-      }
-    },
-    {
-      "id": "tepc91h5n666dzo6ax8e66hcm",
-      "title": "《纽约时报》曝 SpaceX 用 Claude 蒸馏训练 Grok，马斯克否认并放话 Grok 5",
-      "summary": "《纽约时报》12 月 30 日报道，SpaceX 工程师过去一年多把 Claude 的回答喂给 Grok 做蒸馏训练，Anthropic 今年 1 月切断其访问权限，员工随后改用个人账号和 Blackbox AI 等第三方服务继续。",
+      "id": "uqnaztlrwaaygen9qwjxo7sbc",
+      "title": "Anthropic 承认长期错误向 Sift 共享聊天标题、位置等用户信息",
+      "summary": "Anthropic 承认错误地向欺诈防控服务商 Sift 共享了聊天标题、网页地址和位置等本无必要提供的用户信息，最早可追溯至 2024 年 6 月。Anthropic 正为所有用户修复该问题，移动端需更新至 1.260709 或更高版本，网页版与 Claude Desktop 需刷新标签页并重启。Sift 正迅速删除相关数据，并承诺不会用标题数据训练模型。",
       "source": {
         "id": "rss-ithome",
         "name": "IT之家·人工智能"
       },
       "links": {
-        "aihot": "https://aihot.news/items/tepc91h5n666dzo6ax8e66hcm",
-        "original": "https://www.ithome.com/1/050/634.htm"
+        "aihot": "https://aihot.news/items/uqnaztlrwaaygen9qwjxo7sbc",
+        "original": "https://www.ithome.com/1/050/742.htm"
       },
       "attribution": {
         "name": "AIHOT",
-        "url": "https://aihot.news/items/tepc91h5n666dzo6ax8e66hcm"
+        "url": "https://aihot.news/items/uqnaztlrwaaygen9qwjxo7sbc"
+      }
+    },
+    {
+      "id": "th0gh5mso7daz27hdl1hs9fve",
+      "title": "Anthropic 工程负责人就隐私事件致歉",
+      "summary": "Anthropic 工程负责人 Rahul Patil 就过去一周披露的两起隐私事件致歉，承认公司在用户隐私与反欺诈系统上犯了错误，且对外沟通过慢。他表示接下来将发布用户隐私运营原则、审计所有供应商关系与自身数据收集实践，并增加该领域的人员与基础设施投入。",
+      "source": {
+        "id": "x-account-anthropic",
+        "name": "X：Anthropic (@AnthropicAI)"
+      },
+      "links": {
+        "aihot": "https://aihot.news/items/th0gh5mso7daz27hdl1hs9fve",
+        "original": "https://x.com/AnthropicAI/status/2138823724597948788"
+      },
+      "attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/th0gh5mso7daz27hdl1hs9fve"
       }
     }
   ]
