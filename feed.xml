@@ -5,8 +5,24 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 20:48:59 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:56:43 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2027年AI 往哪走？三强分立，OpenAI 迎生死年</title>
+      <link>https://www.huxiu.com/article/4919178.html?f=rss</link>
+      <description></description>
+      <pubDate>Sat, 02 Jan 2027 09:13:22 +0800</pubDate>
+      <guid isPermaLink="true">https://www.huxiu.com/article/4919178.html?f=rss</guid>
+      <source url="https://www.huxiu.com/article/4919178.html?f=rss">虎嗅</source>
+    </item>
+    <item>
+      <title>Plaud说,一个黑客 可能已经访问你的私人录音和谈话</title>
+      <link>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</link>
+      <description>是否有人用Plaud的人工智能语音录音机记录你?现在黑客有可能有完整的录音、抄录和/或人工智能摘要记录你所说的话。Plaud刚刚宣布了一个数据漏洞,一个黑客实际访问数据的地方。Plaud是最受欢迎的品牌之一。</description>
+      <pubDate>Fri, 01 Jan 2027 16:08:31 -0500</pubDate>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</guid>
+      <source url="https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder">The Verge AI</source>
+    </item>
     <item>
       <title>Anthropic说,它“无意”向第三方发送聊天和位置数据。</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
@@ -150,22 +166,6 @@
       <pubDate>Fri, 01 Jan 2027 00:00:00 -0500</pubDate>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.49345</guid>
       <source url="https://arxiv.org/abs/2612.49345">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>在大语言模型中如何形成和使用推论的问题</title>
-      <link>https://arxiv.org/abs/2612.49349</link>
-      <description>大语言模型(LLMs)中推理的哪些部分取决于所询问的问题?这一过程既涉及从文本中推断出来,又涉及将它们变成一个答案。我们利用规则应用任务,将因果干预应用到th上。</description>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.49349</guid>
-      <source url="https://arxiv.org/abs/2612.49349">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖</title>
-      <link>https://www.ifanr.com/1706080?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-      <description>依旧力大飞砖#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <pubDate>Thu, 31 Dec 2026 23:50:41 +0000</pubDate>
-      <guid isPermaLink="true">https://www.ifanr.com/1706080?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</guid>
-      <source url="https://www.ifanr.com/1706080?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">爱范儿</source>
     </item>
   </channel>
 </rss>
