@@ -5,15 +5,87 @@
     <link>https://yehloo-ai.github.io/ai-news-station/</link>
     <description>每 2 小时自动更新的 AI 行业精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 02 Jan 2027 01:56:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:00:59 +0000</lastBuildDate>
     <atom:link href="https://yehloo-ai.github.io/ai-news-station/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>2027年AI 往哪走？三强分立，OpenAI 迎生死年</title>
-      <link>https://www.huxiu.com/article/4919178.html?f=rss</link>
-      <description></description>
-      <pubDate>Sat, 02 Jan 2027 09:13:22 +0800</pubDate>
-      <guid isPermaLink="true">https://www.huxiu.com/article/4919178.html?f=rss</guid>
-      <source url="https://www.huxiu.com/article/4919178.html?f=rss">虎嗅</source>
+      <title>SLMCoach:上下文辅助LM-头部缓存,用于高效的小型语言模型推论</title>
+      <link>https://arxiv.org/abs/2612.49216</link>
+      <description>小型语言模型(SLMS)已成为保护隐私、在边缘设备上使用低常态人工智能的有希望的解决办法。 然而,SLM推论仍然受到内存足迹和数据移动高空的制约,其中的可移动性很强。</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49216</guid>
+      <source url="https://arxiv.org/abs/2612.49216">ArXiv AI</source>
+    </item>
+    <item>
+      <title>两个中心的故事:理解和改进对流动模式的奖励</title>
+      <link>https://arxiv.org/abs/2612.49175</link>
+      <description>基于奖励的微调是调整流量模型和少步模型的核心,可以提高它们在下游任务上的性能。 实际使用需要支持推出无分级指导(CFG ) 、 非策略性推出和少步模式。</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49175</guid>
+      <source url="https://arxiv.org/abs/2612.49175">ArXiv ML</source>
+    </item>
+    <item>
+      <title>根据欧盟《人工智能法》、DORA和GDPR对人工智能代理的核查记录、Erasure和监督</title>
+      <link>https://arxiv.org/abs/2612.49247</link>
+      <description>在受管制工作中经营AI 智能体的组织必须自动记录智能体的行为(欧盟人工智能法第12条),保护他们免遭篡改和删除(DORA),应请求删除个人数据(GDPR第17条),控制人员的行为。</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49247</guid>
+      <source url="https://arxiv.org/abs/2612.49247">ArXiv AI</source>
+    </item>
+    <item>
+      <title>Akili: 识别在受约束语言模型内存下的先前接触</title>
+      <link>https://arxiv.org/abs/2612.49257</link>
+      <description>当一个语言模型无法复制一个事实时,它应该搜索其历史,还是报告用户从未提供过这个事实? 我们在一个上下文中正式将先前的曝光作为地址的成员,并将其与确切召回相关价值分开。</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49257</guid>
+      <source url="https://arxiv.org/abs/2612.49257">ArXiv AI</source>
+    </item>
+    <item>
+      <title>科学调查协议对评价真菌电态的大型语言模型剂的依赖性效应</title>
+      <link>https://arxiv.org/abs/2612.49295</link>
+      <description>在真菌菌菌目中反复出现的电波形态可以类似于控制信号或记录文物。我们利用这种模糊性来测试语言模型代理人如何在得出结论之前收集证据。我们确定了69种来源模式,分布在四个区域。</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49295</guid>
+      <source url="https://arxiv.org/abs/2612.49295">ArXiv AI</source>
+    </item>
+    <item>
+      <title>关于语言模型中的内向自我报告的可靠性</title>
+      <link>https://arxiv.org/abs/2612.49305</link>
+      <description>语言模型可以报告其内部状态,但不清楚这些报告是反映内部表述,还是通过即时表达期望。 本研究通过比较对比行动来评价这些报告的有效性。</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49305</guid>
+      <source url="https://arxiv.org/abs/2612.49305">ArXiv AI</source>
+    </item>
+    <item>
+      <title>反馈在衡量模型回归中的价值</title>
+      <link>https://arxiv.org/abs/2612.49212</link>
+      <description>一个模型可以整体改善,同时在某些问题上变得不那么可靠。 我们询问有多少个电话足以估计成功概率的平均下降,计算收益为零。让美元将旧成功频率与新法挂钩。</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49212</guid>
+      <source url="https://arxiv.org/abs/2612.49212">ArXiv ML</source>
+    </item>
+    <item>
+      <title>冷冻 Reflexes and Episodic 次级目标:与契约性JEPA进行零热级控制</title>
+      <link>https://arxiv.org/abs/2612.49238</link>
+      <description>我们能否在不牺牲零射转机的情况下,将潜在的紧凑预测、学会的运动反射和突发性规划脱钩? 我们与OS-JEPA一起研究这一问题。 OS-JEPA是一个在MiniGrid训练的模块化剂,完全在空房中训练,没有演示</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49238</guid>
+      <source url="https://arxiv.org/abs/2612.49238">ArXiv ML</source>
+    </item>
+    <item>
+      <title>动力系统非技术损失检测的可解释机器学习</title>
+      <link>https://arxiv.org/abs/2612.49254</link>
+      <description>非技术损失(NTLs),如偷电或计量不规范,仍然是电力分配系统面临的持续挑战,导致大量财政损失和业务效率低下。</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49254</guid>
+      <source url="https://arxiv.org/abs/2612.49254">ArXiv ML</source>
+    </item>
+    <item>
+      <title>传感器故障下的多模式生理信号的可靠性- 智能神经- 富兹齐学习</title>
+      <link>https://arxiv.org/abs/2612.49263</link>
+      <description>当可穿戴的传感器失效时,模糊的机器学习会如何改变影响预测? 我们利用心电图、电极活性、呼吸和电学分析来自15个WESAD参与者的1 060个窗口。</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 -0500</pubDate>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49263</guid>
+      <source url="https://arxiv.org/abs/2612.49263">ArXiv ML</source>
     </item>
     <item>
       <title>Plaud说,一个黑客 可能已经访问你的私人录音和谈话</title>
@@ -30,6 +102,14 @@
       <pubDate>Fri, 01 Jan 2027 11:56:47 -0500</pubDate>
       <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</guid>
       <source url="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift">The Verge AI</source>
+    </item>
+    <item>
+      <title>爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力</title>
+      <link>https://www.qbitai.com/2027/01/520632.html</link>
+      <description>全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型</description>
+      <pubDate>Fri, 01 Jan 2027 14:33:22 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2027/01/520632.html</guid>
+      <source url="https://www.qbitai.com/2027/01/520632.html">量子位</source>
     </item>
     <item>
       <title>SpaceXSI 开启 Grok 5 测试，缩小与 OpenAI 和 Anthropic 的差距</title>
@@ -56,84 +136,28 @@
       <source url="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/">The Decoder：AI News（RSS）</source>
     </item>
     <item>
-      <title>SLMCoach:上下文辅助LM-头部缓存,用于高效的小型语言模型推论</title>
-      <link>https://arxiv.org/abs/2612.49216</link>
-      <description>小型语言模型(SLMS)已成为保护隐私、在边缘设备上使用低常态人工智能的有希望的解决办法。 然而,SLM推论仍然受到内存足迹和数据移动高空的制约,其中的可移动性很强。</description>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.49216</guid>
-      <source url="https://arxiv.org/abs/2612.49216">ArXiv AI</source>
+      <title>把AI训疯的研究，顶会ICLR给全满分</title>
+      <link>https://www.qbitai.com/2027/01/520618.html</link>
+      <description>岁月静好的数据也能训出“降临派”AI。</description>
+      <pubDate>Fri, 01 Jan 2027 08:24:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2027/01/520618.html</guid>
+      <source url="https://www.qbitai.com/2027/01/520618.html">量子位</source>
     </item>
     <item>
-      <title>根据欧盟《人工智能法》、DORA和GDPR对人工智能代理的核查记录、Erasure和监督</title>
-      <link>https://arxiv.org/abs/2612.49247</link>
-      <description>在受管制工作中经营AI 智能体的组织必须自动记录智能体的行为(欧盟人工智能法第12条),保护他们免遭篡改和删除(DORA),应请求删除个人数据(GDPR第17条),控制人员的行为。</description>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.49247</guid>
-      <source url="https://arxiv.org/abs/2612.49247">ArXiv AI</source>
+      <title>越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器</title>
+      <link>https://www.qbitai.com/2027/01/520542.html</link>
+      <description>刚道歉又翻车了……</description>
+      <pubDate>Fri, 01 Jan 2027 07:36:24 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2027/01/520542.html</guid>
+      <source url="https://www.qbitai.com/2027/01/520542.html">量子位</source>
     </item>
     <item>
-      <title>Akili: 识别在受约束语言模型内存下的先前接触</title>
-      <link>https://arxiv.org/abs/2612.49257</link>
-      <description>当一个语言模型无法复制一个事实时,它应该搜索其历史,还是报告用户从未提供过这个事实? 我们在一个上下文中正式将先前的曝光作为地址的成员,并将其与确切召回相关价值分开。</description>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.49257</guid>
-      <source url="https://arxiv.org/abs/2612.49257">ArXiv AI</source>
-    </item>
-    <item>
-      <title>科学调查协议对评价真菌电态的大型语言模型剂的依赖性效应</title>
-      <link>https://arxiv.org/abs/2612.49295</link>
-      <description>在真菌菌菌目中反复出现的电波形态可以类似于控制信号或记录文物。我们利用这种模糊性来测试语言模型代理人如何在得出结论之前收集证据。我们确定了69种来源模式,分布在四个区域。</description>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.49295</guid>
-      <source url="https://arxiv.org/abs/2612.49295">ArXiv AI</source>
-    </item>
-    <item>
-      <title>关于语言模型中的内向自我报告的可靠性</title>
-      <link>https://arxiv.org/abs/2612.49305</link>
-      <description>语言模型可以报告其内部状态,但不清楚这些报告是反映内部表述,还是通过即时表达期望。 本研究通过比较对比行动来评价这些报告的有效性。</description>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.49305</guid>
-      <source url="https://arxiv.org/abs/2612.49305">ArXiv AI</source>
-    </item>
-    <item>
-      <title>两个中心的故事:理解和改进对流动模式的奖励</title>
-      <link>https://arxiv.org/abs/2612.49175</link>
-      <description>基于奖励的微调是调整流量模型和少步模型的核心,可以提高它们在下游任务上的性能。 实际使用需要支持推出无分级指导(CFG ) 、 非策略性推出和少步模式。</description>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.49175</guid>
-      <source url="https://arxiv.org/abs/2612.49175">ArXiv ML</source>
-    </item>
-    <item>
-      <title>反馈在衡量模型回归中的价值</title>
-      <link>https://arxiv.org/abs/2612.49212</link>
-      <description>一个模型可以整体改善,同时在某些问题上变得不那么可靠。 我们询问有多少个电话足以估计成功概率的平均下降,计算收益为零。让美元将旧成功频率与新法挂钩。</description>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.49212</guid>
-      <source url="https://arxiv.org/abs/2612.49212">ArXiv ML</source>
-    </item>
-    <item>
-      <title>冷冻 Reflexes and Episodic 次级目标:与契约性JEPA进行零热级控制</title>
-      <link>https://arxiv.org/abs/2612.49238</link>
-      <description>我们能否在不牺牲零射转机的情况下,将潜在的紧凑预测、学会的运动反射和突发性规划脱钩? 我们与OS-JEPA一起研究这一问题。 OS-JEPA是一个在MiniGrid训练的模块化剂,完全在空房中训练,没有演示</description>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.49238</guid>
-      <source url="https://arxiv.org/abs/2612.49238">ArXiv ML</source>
-    </item>
-    <item>
-      <title>动力系统非技术损失检测的可解释机器学习</title>
-      <link>https://arxiv.org/abs/2612.49254</link>
-      <description>非技术损失(NTLs),如偷电或计量不规范,仍然是电力分配系统面临的持续挑战,导致大量财政损失和业务效率低下。</description>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.49254</guid>
-      <source url="https://arxiv.org/abs/2612.49254">ArXiv ML</source>
-    </item>
-    <item>
-      <title>传感器故障下的多模式生理信号的可靠性- 智能神经- 富兹齐学习</title>
-      <link>https://arxiv.org/abs/2612.49263</link>
-      <description>当可穿戴的传感器失效时,模糊的机器学习会如何改变影响预测? 我们利用心电图、电极活性、呼吸和电学分析来自15个WESAD参与者的1 060个窗口。</description>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.49263</guid>
-      <source url="https://arxiv.org/abs/2612.49263">ArXiv ML</source>
+      <title>OpenAI也在偷偷回传用户隐私数据……</title>
+      <link>https://www.qbitai.com/2027/01/520518.html</link>
+      <description>敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。</description>
+      <pubDate>Fri, 01 Jan 2027 07:35:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.qbitai.com/2027/01/520518.html</guid>
+      <source url="https://www.qbitai.com/2027/01/520518.html">量子位</source>
     </item>
     <item>
       <title>结构化理由提示是否改善概率估计? 追溯性元数据研究</title>
@@ -142,30 +166,6 @@
       <pubDate>Fri, 01 Jan 2027 00:00:00 -0500</pubDate>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.49225</guid>
       <source url="https://arxiv.org/abs/2612.49225">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>TokenDSP:通过光谱残余和信息-理论分析Token嵌入法进行的自由快速压缩</title>
-      <link>https://arxiv.org/abs/2612.49230</link>
-      <description>减少输入符的数量 一个大型语言模型必须经过处理,才能控制推论成本和耐久性. 引领选择性压缩器如LLMLingua-2依赖于一个受监督的符号分类器,其成本为数百毫秒,并且</description>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.49230</guid>
-      <source url="https://arxiv.org/abs/2612.49230">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>CIMA: 巡回调查和模型分析工具包</title>
-      <link>https://arxiv.org/abs/2612.49266</link>
-      <description>对语言模型的机械化调查需要跨任务构建、电路发现、因果验证和表示分析之间的协调。</description>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.49266</guid>
-      <source url="https://arxiv.org/abs/2612.49266">ArXiv NLP</source>
-    </item>
-    <item>
-      <title>自我批评强化学习:学习向代际转移</title>
-      <link>https://arxiv.org/abs/2612.49345</link>
-      <description>对大语言模型(LLMS)的培训后通常依赖于来自更强大的师范模型、奖励模型或输出验证器的外部监督信号。 在本文中,我们询问一个$\pi\theta$是否能够通过judgin推动其自身的改进。</description>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 -0500</pubDate>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.49345</guid>
-      <source url="https://arxiv.org/abs/2612.49345">ArXiv NLP</source>
     </item>
   </channel>
 </rss>
